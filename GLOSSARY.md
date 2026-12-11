@@ -13,15 +13,16 @@ An open question with many accepted answers, like "Name an item from the origina
 One typed attempt at a Rarity Prompt. A wrong Guess costs one second; the first accepted Guess locks in and awards its Treat.
 
 **Tier**
-How rare an accepted answer is, which sets the size of its Treat:
-- Crumb: Pickle Chip, 10 cal
-- Snack: Cookie, 40 cal
-- Side: Nugget Pair, 80 cal
-- Main: Small Fries, 130 cal
-- Feast: Hamburger, 170 cal
+How rare an accepted answer is. Its Treat is its name everywhere (feedback, the Answer Key, the receipt), so there is one word for each Tier:
+- Pickle Chip, 10 cal
+- Mini Cookie, 40 cal
+- Nugget Pair, 80 cal
+- Fry Scoop, 130 cal
+- Mini Burger, 170 cal
+- Golden Stack, 200 cal (the Golden Answer)
 
 **Golden Answer**
-The single hand-picked answer per Rarity Prompt that awards the biggest Treat, the Golden Stack (200 cal). It's chosen for fun, not only rarity.
+The single hand-picked answer per Rarity Prompt that awards the biggest Treat, the Golden Stack. It's chosen for fun, not only rarity.
 
 **Treat**
 The food a Rarity Prompt awards. The rarer the answer, the bigger the Treat (10 to 200 calories). Treats can't be bought and always go to the Buddy.
@@ -56,7 +57,7 @@ A hat or shirt for the Buddy, bought in the Shop. Owned Cosmetics are kept on th
 Every accepted answer for the Day's Rarity Prompts, with Tiers. Shown only once the player's Run is over.
 
 **Wall**
-The shared board of today's Orders, each shown as a bubble.
+The shared board of today's Orders, each shown as a bubble named after the player's username and sized by the day's total calories.
 
 **Buddy**
 The player's character. Each Day the player may feed their Order (Treats plus bought food) to the Buddy, which gains weight from the food's calories and never loses it. Its Title rises with its weight, from Skeleton to Absolute Unit (Chud sits on the heavy end).

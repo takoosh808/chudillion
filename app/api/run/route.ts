@@ -1,6 +1,6 @@
 import { rejectUnsafe } from "@/lib/guard";
 import { advance, RuleError, TRIVIA_AFTER, TRIVIA_PAY, TIME_LIMIT_MS, WRONG_GUESS_MS, type RunEvent, newRun } from "@/lib/run";
-import { isPlayableDay, loadDay, tierName, type DayContent } from "@/lib/content";
+import { isPlayableDay, loadDay, type DayContent } from "@/lib/content";
 import { treatFor } from "@/lib/menu";
 import { matchAnswer } from "@/lib/match";
 import { currentPlayer } from "@/lib/auth";
@@ -94,7 +94,7 @@ export async function POST(request: Request) {
     const hit = matchAnswer(typed, prompt.answers);
     const treat = hit && treatFor(hit.tier, hit.text === prompt.golden);
     event = { type: "guess", hit: hit && treat && { treat: treat.id, cal: treat.cal, golden: hit.text === prompt.golden, text: hit.text }, at: now };
-    result = { matched: hit?.text ?? null, tier: hit ? tierName(prompt, hit) : null };
+    result = { matched: hit?.text ?? null };
   } else if (body.action === "trivia" && run.phase === "trivia") {
     const q = content!.checkouts[TRIVIA_AFTER.indexOf(run.answered)];
     event = { type: "trivia", pass: !!matchAnswer(typed, q.answers), at: now };

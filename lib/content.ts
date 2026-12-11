@@ -9,8 +9,6 @@ export type Prompt = { text: string; answers: Answer[]; golden: string };
 export type Checkout = { text: string; answers: Acceptable[] };
 export type DayContent = { prompts: Prompt[]; checkouts: Checkout[] };
 
-export const TIER_NAMES = ["", "Crumb", "Snack", "Side", "Main", "Feast"];
-
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
 const utcDate = (ms: number) => new Date(ms).toISOString().slice(0, 10);
 
@@ -28,6 +26,3 @@ export async function loadDay(day: string): Promise<DayContent | null> {
     return null;
   }
 }
-
-export const tierName = (prompt: Prompt, answer: Answer) =>
-  answer.text === prompt.golden ? "Golden" : TIER_NAMES[answer.tier];

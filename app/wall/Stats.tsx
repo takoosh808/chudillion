@@ -2,6 +2,7 @@
 import { useEffect, useRef } from "react";
 import { byId } from "@/lib/menu";
 import { Marks } from "../components/MarkSprite";
+import { caloriesOf } from "./Field";
 import type { WallOrder } from "./Wall";
 import s from "./wall.module.css";
 
@@ -40,14 +41,14 @@ export function Stats({ order, onBack }: { order: WallOrder; onBack: () => void 
         <section className="receipt">
           <h2 className="display">{order.nickname}&apos;s order</h2>
           <ol>
-            {order.items.length === 0 && <li className="line"><span className="what">Cup of water</span><span>$0</span></li>}
+            {order.items.length === 0 && <li className="line"><span className="what">Cup of water</span><span>0 cal</span></li>}
             {order.items.map((id, i) => {
               const m = byId.get(id);
-              return <li key={i} className="line"><span className="what">{m?.name ?? id}</span><span>{m?.price ? `$${m.price}` : `${m?.cal ?? 0} cal`}</span></li>;
+              return <li key={i} className="line"><span className="what">{m?.name ?? id}</span><span>{m?.cal ?? 0} cal</span></li>;
             })}
           </ol>
           <div className="rule" />
-          <p className="line total"><span className="what">Total</span><span>${order.total}</span></p>
+          <p className="line total"><span className="what">Total calories</span><span>{caloriesOf(order.items)} cal</span></p>
         </section>
       </div>
     </div>

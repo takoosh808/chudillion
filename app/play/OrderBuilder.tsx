@@ -16,7 +16,6 @@ export function OrderBuilder({ day, bank, onPlaced }: { day: string; bank: numbe
   const [dress, setDress] = useState<string[]>([]);
   const { me } = useMe();
   const owned = me?.buddy.owned ?? [];
-  const [nickname, setNickname] = useState(() => localStorage.getItem("mcd-nick") ?? me?.username ?? "");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
   const spent = ids.reduce((sum, id) => sum + byId.get(id)!.price, 0) + dress.reduce((sum, id) => sum + cosmeticById.get(id)!.price, 0);
@@ -30,12 +29,11 @@ export function OrderBuilder({ day, bank, onPlaced }: { day: string; bank: numbe
       const res = await fetch("/api/order", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ day, nickname, items: ids, cosmetics: dress }),
+        body: JSON.stringify({ day, items: ids, cosmetics: dress }),
       });
       const data = await res.json().catch(() => ({}));
       if (res.status === 503) return setError("The Wall is busy right now. Your order is still here, so try placing it again.");
       if (!res.ok) return setError(data.message ?? "That order couldn't be placed. Check it and try again.");
-      localStorage.setItem("mcd-nick", data.nickname);
       setMe({ username: me?.username ?? "", cash: data.cash, buddy: data.buddy });
       const all: string[] = data.items; // the treats earned plus what was bought
       onPlaced({
@@ -104,10 +102,7 @@ export function OrderBuilder({ day, bank, onPlaced }: { day: string; bank: numbe
         </div>
       ))}
 
-      <label className="field">
-        <span>Name on the Wall</span>
-        <input value={nickname} onChange={(e) => setNickname(e.target.value)} maxLength={16} required autoComplete="nickname" placeholder="e.g. FryGuy" />
-      </label>
+      <p className="hint">Your name on the Wall: {me?.username}</p>
       {error && <p className="error" role="alert">{error}</p>}
       <button className="btn big" disabled={busy}>{busy ? "Placing…" : "Place order"}</button>
     </form>

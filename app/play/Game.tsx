@@ -17,7 +17,7 @@ type Question = { kind: "prompt" | "trivia"; number: number; text?: string; rema
 type Phase = "prompt" | "trivia" | "order" | "done";
 type View = { day: string; step: number; phase: Phase; answered: number; bank: number; wallet: number; question: Question | null };
 type Outcome =
-  | { kind: "prompt"; matched: string | null; tier: string | null; treat: string | null; cal: number; timeUp: boolean }
+  | { kind: "prompt"; matched: string | null; treat: string | null; cal: number; timeUp: boolean }
   | { kind: "trivia"; pass: boolean; amount: number; correct: string; late: boolean };
 
 const LIMIT_MS = 25_000;
@@ -138,7 +138,7 @@ function Run({ day }: { day: string }) {
     if (!value || busy || ending.current) return;
     const r = await act("guess", value);
     if (!r) return;
-    const res = r as { done: boolean; matched: string | null; tier: string | null; treat: string | null; cal: number; late: boolean };
+    const res = r as { done: boolean; matched: string | null; treat: string | null; cal: number; late: boolean };
     if (!res.done) {
       // Wrong: keep the prompt open, knock a second off, clear the box for the next try.
       setMisses((m) => [...m, value]);
@@ -150,15 +150,16 @@ function Run({ day }: { day: string }) {
       return;
     }
     ending.current = true;
-    finishPrompt({ matched: res.matched, tier: res.tier, treat: res.treat, cal: res.cal, timeUp: res.late });
+    finishPrompt({ matched: res.matched, treat: res.treat, cal: res.cal, timeUp: res.late });
   };
 
-  const finishPrompt = (o: { matched: string | null; tier: string | null; treat: string | null; cal: number; timeUp: boolean }) => {
+  const finishPrompt = (o: { matched: string | null; treat: string | null; cal: number; timeUp: boolean }) => {
     setOutcome({ kind: "prompt", ...o });
-    const golden = o.tier === "Golden";
+    const golden = o.treat === "treat-g";
+    const name = o.treat ? byId.get(o.treat)?.name : null;
     addLine({ kind: "prompt", text: o.matched ?? "Time's up", cal: o.cal, treat: o.treat, golden, guesses: misses.length + (o.matched ? 1 : 0) });
     if (o.cal > 0) {
-      fx.add({ kind: "stamp", text: `${o.cal} cal!`, tone: golden ? "gold" : "good" });
+      fx.add({ kind: "stamp", text: `${name}!`, tone: golden ? "gold" : "good" });
       fx.add({ kind: "coins", from: centre(input.current), to: centre(trayEl.current), n: Math.max(1, Math.min(8, Math.round(o.cal / 25))) });
       if (golden) { fx.add({ kind: "stars" }); fx.add({ kind: "flash", tone: "gold" }); }
       sfx(golden ? "golden" : "good");
@@ -197,7 +198,7 @@ function Run({ day }: { day: string }) {
       return trivia("");
     }
     const r = await act("timeout");
-    if (r) finishPrompt({ matched: null, tier: null, treat: null, cal: 0, timeUp: true });
+    if (r) finishPrompt({ matched: null, treat: null, cal: 0, timeUp: true });
   }, [view, act]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const live = !!view?.question?.text && !outcome && !intro;
@@ -306,7 +307,7 @@ function Run({ day }: { day: string }) {
 function OutcomeView({ o }: { o: Outcome }) {
   if (o.kind === "prompt") {
     const treat = o.treat ? byId.get(o.treat) : null;
-    if (treat) return <p className="verdict good" role="status">{o.matched}: {o.tier}! You got a {treat.name} (+{treat.cal} cal)</p>;
+    if (treat) return <p className="verdict good" role="status">{o.matched}: {treat.name}! +{treat.cal} cal</p>;
     return <p className="verdict bad" role="status">Time&apos;s up. No treat this round. The full answer list unlocks at the end.</p>;
   }
   if (o.pass) return <p className="verdict good" role="status">Correct! +${o.amount} for the shop.</p>;

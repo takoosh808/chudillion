@@ -44,7 +44,7 @@ export function AnswerKey({ day }: { day: string }) {
                   {shown.map((a) => (
                     <li key={a.text} className={`${a.golden ? "golden" : ""}${a.text === p.yours ? " yours" : ""}`}>
                       <span>{a.golden && <Sprite name="star" size={16} />}{a.text}</span>
-                      <span>{a.tier} {a.value} cal</span>
+                      <span>{a.tier}, {a.value} cal</span>
                     </li>
                   ))}
                 </ul>

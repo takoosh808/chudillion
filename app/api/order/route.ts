@@ -2,7 +2,6 @@ import { advance } from "@/lib/run";
 import { byId, priceOrder } from "@/lib/menu";
 import { cosmeticById, priceCosmetics } from "@/lib/cosmetics";
 import { addCosmetics, feed } from "@/lib/buddy";
-import { cleanNickname, NICKNAME_RULE } from "@/lib/nickname";
 import { currentPlayer } from "@/lib/auth";
 import { rejectUnsafe } from "@/lib/guard";
 import { settleDay } from "@/lib/players";
@@ -25,8 +24,7 @@ export async function POST(request: Request) {
   if (s.run.phase !== "order") return json({ error: "not_allowed" }, 409);
   if (player.lastDay && player.lastDay >= s.run.day) return json({ error: "played" }, 409);
 
-  const nickname = cleanNickname(body.nickname);
-  if (!nickname) return json({ error: "bad_nickname", message: `Nickname: ${NICKNAME_RULE}, nothing rude.` }, 400);
+  const nickname = player.username; // the Wall shows the account's username (already length- and language-checked at signup)
   // Never trust a client total: price it from the menu and check it against the wallet plus today's signed winnings.
   const food = priceOrder(body.items);
   const dressed: string[] = body.cosmetics ?? [];
@@ -41,15 +39,16 @@ export async function POST(request: Request) {
   const items: string[] = [...treats, ...body.items];
   const calories = items.map((id) => byId.get(id)?.cal ?? 0);
   const buddy = addCosmetics(feed(player.buddy, s.run.day, calories), dressed.map((id) => ({ id, kind: cosmeticById.get(id)!.kind })));
-  const cash = budget - food - cosmetics;
+  // Testers spend pretend cash, so their real wallet is left exactly as it was (see lib/auth.ts).
+  const cash = player.tester ? player.savedCash : budget - food - cosmetics;
 
   try {
     // Run stats come from the signed log, so the Wall can't be fed made-up scores. Safe to retry: one Order per player per Day.
-    await postOrder({ day: s.run.day, device_id: player.id, nickname, items, total: food, run: summarize(s.run.log, s.run.bank) });
+    await postOrder({ day: s.run.day, device_id: player.id, nickname, items, total: player.tester ? Math.min(food, 70) : food, run: summarize(s.run.log, s.run.bank) });
     if (!(await settleDay(player.id, s.run.day, cash, buddy))) return json({ error: "played" }, 409);
   } catch {
     return json({ error: "wall_busy" }, 503); // nothing was charged yet, so the order is safe to resubmit
   }
   await writeSession({ ...s, step: s.step + 1, run: advance(s.run, { type: "ordered" }) });
-  return json({ ok: true, nickname, items, total: food, cosmetics: dressed, cash, weightBefore: player.buddy.weight, buddy });
+  return json({ ok: true, nickname, items, total: food, cosmetics: dressed, cash: player.tester ? budget - food - cosmetics : cash, weightBefore: player.buddy.weight, buddy });
 }

@@ -1,4 +1,4 @@
-import { isPlayableDay, loadDay, tierName } from "@/lib/content";
+import { isPlayableDay, loadDay } from "@/lib/content";
 import { treatFor } from "@/lib/menu";
 import { readSession } from "@/lib/session";
 
@@ -20,7 +20,8 @@ export async function GET(request: Request) {
       answers: p.answers
         .map((a) => {
           const golden = a.text === p.golden;
-          return { text: a.text, tier: tierName(p, a), value: treatFor(a.tier, golden).cal, golden };
+          const treat = treatFor(a.tier, golden);
+          return { text: a.text, tier: treat.name, value: treat.cal, golden };
         })
         .sort((a, b) => b.value - a.value || a.text.localeCompare(b.text)),
     })),

@@ -17,9 +17,19 @@ export async function logOut() {
   (await cookies()).delete(COOKIE);
 }
 
+// TESTING ONLY: usernames in TEST_CASH_USERS (comma-separated, set in the environment) see a huge wallet so every rank can be tried.
+// The pretend cash is never saved: `savedCash` is what's really in the account. Unset the variable to switch this off.
+const TEST_CASH = 99_999;
+const testers = () => (process.env.TEST_CASH_USERS ?? "").toLowerCase().split(",").map((n) => n.trim()).filter(Boolean);
+
+export type SignedIn = Player & { tester: boolean; savedCash: number };
+
 // The signed-in player, read fresh from storage (so the wallet is never stale), or null.
-export async function currentPlayer(): Promise<Player | null> {
+export async function currentPlayer(): Promise<SignedIn | null> {
   const t = unseal((await cookies()).get(COOKIE)?.value) as { id?: string; exp?: number } | null;
   if (!t?.id || !t.exp || t.exp < Date.now()) return null;
-  return getPlayer(t.id);
+  const p = await getPlayer(t.id);
+  if (!p) return null;
+  const tester = testers().includes(p.username.toLowerCase());
+  return { ...p, cash: tester ? TEST_CASH : p.cash, savedCash: p.cash, tester };
 }
