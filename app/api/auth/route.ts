@@ -8,6 +8,17 @@ const me = (p: { username: string; cash: number; buddy: unknown }) => ({ usernam
 
 // POST /api/auth { action: "signup" | "login" | "logout", username, password }
 export async function POST(request: Request) {
+  try {
+    return await handle(request);
+  } catch (e) {
+    // Accounts need RUN_SECRET and Supabase (with the players table). Say so in the logs, and tell the player plainly.
+    console.error("[auth] failed:", e instanceof Error ? e.message : e);
+    const setup = e instanceof Error && /not set|not configured|at least 32/.test(e.message);
+    return json({ error: setup ? "not_configured" : "unavailable", message: setup ? "Accounts aren't set up on this server yet." : "Accounts are unavailable right now. Try again soon." }, 503);
+  }
+}
+
+async function handle(request: Request) {
   const unsafe = rejectUnsafe(request);
   if (unsafe) return unsafe;
   const body = await request.json().catch(() => null);
