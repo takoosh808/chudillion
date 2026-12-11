@@ -42,7 +42,7 @@ export function OrderBuilder({ day, bank, onPlaced }: { day: string; bank: numbe
   };
 
   return (
-    <form className="ticket" onSubmit={place}>
+    <form className="panel screen-in" onSubmit={place}>
       <h2 className="display">Your order</h2>
       <p>You have ${left} of ${bank} left to spend.{bank === 0 && " A cup of water is on the house."}</p>
 

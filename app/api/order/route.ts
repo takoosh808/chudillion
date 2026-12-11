@@ -3,6 +3,7 @@ import { priceOrder } from "@/lib/menu";
 import { cleanNickname, NICKNAME_RULE } from "@/lib/nickname";
 import { readSession, writeSession } from "@/lib/session";
 import { postOrder } from "@/lib/wall";
+import { summarize } from "@/lib/summary";
 
 const json = (body: unknown, status = 200) => Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 
@@ -22,7 +23,8 @@ export async function POST(request: Request) {
   if (total > s.run.bank) return json({ error: "over_budget" }, 400);
 
   try {
-    await postOrder({ day: s.run.day, device_id: s.did, nickname, items: body.items, total });
+    // Run stats come from the signed log, so the Wall can't be fed made-up scores.
+    await postOrder({ day: s.run.day, device_id: s.did, nickname, items: body.items, total, run: summarize(s.run.log, s.run.bank) });
   } catch {
     // The run is not advanced, so the player can retry; the order is safe to resubmit.
     return json({ error: "wall_busy" }, 503);

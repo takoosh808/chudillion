@@ -16,19 +16,35 @@ export function useSound(): [boolean, () => void] {
 }
 
 let ctx: AudioContext | null = null;
-const NOTES = { good: [660, 880], golden: [523, 659, 784, 1047], bad: [220, 160] };
+// [frequencies, note length in s, wave]
+const SFX = {
+  select: [[880], 0.04, "square"],
+  good: [[660, 880, 1320], 0.07, "square"],
+  golden: [[523, 659, 784, 1047, 784, 1047], 0.08, "square"],
+  wrong: [[180, 140], 0.09, "sawtooth"],
+  tick: [[1200], 0.03, "square"],
+  time: [[440, 330, 220], 0.12, "triangle"],
+  kaching: [[1568, 2093, 2637], 0.06, "square"],
+  drop: [[392, 330, 262, 196], 0.1, "triangle"],
+  coin: [[988, 1319], 0.05, "square"],
+} as const;
 
-export function beep(kind: keyof typeof NOTES) {
-  ctx ??= new AudioContext();
-  NOTES[kind].forEach((freq, i) => {
-    const osc = ctx!.createOscillator();
-    const gain = ctx!.createGain();
-    osc.type = "square";
-    osc.frequency.value = freq;
-    gain.gain.value = 0.05;
-    osc.connect(gain).connect(ctx!.destination);
-    const t = ctx!.currentTime + i * 0.09;
-    osc.start(t);
-    osc.stop(t + 0.08);
-  });
+export type Sfx = keyof typeof SFX;
+
+export function beep(kind: Sfx) {
+  try {
+    ctx ??= new AudioContext();
+    const [notes, len, wave] = SFX[kind];
+    notes.forEach((freq, i) => {
+      const osc = ctx!.createOscillator();
+      const gain = ctx!.createGain();
+      osc.type = wave;
+      osc.frequency.value = freq;
+      gain.gain.value = 0.05;
+      osc.connect(gain).connect(ctx!.destination);
+      const t = ctx!.currentTime + i * len * 1.1;
+      osc.start(t);
+      osc.stop(t + len);
+    });
+  } catch {} // audio is decoration; never let it break the game
 }

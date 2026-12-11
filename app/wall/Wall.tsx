@@ -1,82 +1,100 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
-import { byId } from "@/lib/menu";
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
+import type { RunSummary } from "@/lib/summary";
 import { localDay } from "@/lib/today";
-import { Sprite } from "../components/Sprite";
+import { Field, keyOf } from "./Field";
+import { Stats } from "./Stats";
+import s from "./wall.module.css";
 
-type WallOrder = { nickname: string; items: string[]; total: number; created_at: string };
+export type WallOrder = { nickname: string; items: string[]; total: number; created_at: string; run: RunSummary | null };
 type WallData = { orders: WallOrder[]; count: number; degraded?: boolean };
+
+const RM = "(prefers-reduced-motion: reduce)";
+const subscribeRM = (cb: () => void) => {
+  const m = matchMedia(RM);
+  m.addEventListener("change", cb);
+  return () => m.removeEventListener("change", cb);
+};
 
 export function Wall() {
   const [data, setData] = useState<WallData | null>(null);
   const [failed, setFailed] = useState(false);
-  const [open, setOpen] = useState<WallOrder | null>(null);
-  const [hidden, setHidden] = useState(false);
   // Bubbles only render after the fetch, so reading storage at mount can't cause a hydration mismatch.
   const [mine] = useState(() => (typeof window === "undefined" ? null : localStorage.getItem("mcd-nick")));
-  const dialog = useRef<HTMLDialogElement>(null);
+  const reduced = useSyncExternalStore(subscribeRM, () => matchMedia(RM).matches, () => false);
+  const [sel, setSel] = useState<{ key: string; order: WallOrder; open: boolean } | null>(null);
+  const [returning, setReturning] = useState<string | null>(null);
+  const popTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
 
   useEffect(() => {
     const day = localDay();
-    const load = () =>
-      fetch(`/api/wall?day=${day}`).then((r) => r.json()).then(setData, () => setFailed(true));
+    const load = () => {
+      if (document.hidden) return; // nobody is looking
+      fetch(`/api/wall?day=${day}`)
+        .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+        .then((d: WallData) => { setData(d); setFailed(false); }, () => setFailed(true));
+    };
     load();
     const id = setInterval(load, 30_000); // the CDN absorbs this; most polls never reach the database
-    // Pause the floating animation and polling cost while the tab is hidden.
-    const onVis = () => setHidden(document.hidden);
-    document.addEventListener("visibilitychange", onVis);
-    return () => { clearInterval(id); document.removeEventListener("visibilitychange", onVis); };
+    return () => { clearInterval(id); clearTimeout(popTimer.current); };
   }, []);
 
-  useEffect(() => { if (open) dialog.current?.showModal(); }, [open]);
+  const pop = (order: WallOrder) => {
+    if (sel) return;
+    setReturning(null);
+    setSel({ key: keyOf(order), order, open: false });
+    // Matches the 300ms pop in wall.module.css; skipped when motion is reduced.
+    popTimer.current = setTimeout(() => setSel((p) => p && { ...p, open: true }), reduced ? 0 : 320);
+  };
+  const back = useCallback(() => {
+    setReturning(sel?.key ?? null);
+    setSel(null);
+  }, [sel]);
 
-  if (failed && !data) return <p className="wall-note" role="alert">The Wall can&apos;t load right now. Your order is safe, so check back in a minute.</p>;
-  if (!data) return <p className="wall-note" role="status">Loading today&apos;s orders…</p>;
+  let body;
+  if (!data && failed) {
+    body = <p className={s.state} role="alert">The Wall can&apos;t load right now. Every order is safe, so check back in a minute.</p>;
+  } else if (!data) {
+    body = (
+      <div className={s.state} role="status">
+        <div className={s.bar}><div className={s.fill} /></div>
+        <p>Loading the Wall</p>
+      </div>
+    );
+  } else if (data.orders.length === 0) {
+    body = data.degraded ? (
+      <p className={s.state} role="status">The Wall is taking a breather. Every order is safe, so check back in a minute.</p>
+    ) : (
+      <div className={s.state}>
+        <p>No orders on the Wall yet today. Yours could be the first.</p>
+        <Link href="/play" className="btn">Play today</Link>
+      </div>
+    );
+  } else {
+    body = (
+      <>
+        <Field
+          orders={data.orders} count={data.count} mine={mine} reduced={reduced}
+          paused={!!sel?.open} popping={sel && !sel.open ? sel.key : null} gone={sel?.open ? sel.key : null}
+          returning={returning} onPop={pop} onInflated={() => setReturning(null)}
+        />
+        {sel?.open && <Stats order={sel.order} onBack={back} />}
+      </>
+    );
+  }
 
   return (
-    <>
-      <h1 className="display wall-note" style={{ fontSize: 20 }}>Today&apos;s Wall</h1>
-      {data.degraded && <p className="wall-note">The Wall is catching up. New orders will appear shortly.</p>}
-      {data.orders.length === 0 ? (
-        <p className="wall-note">No orders yet today. <Link href="/play">Play and be the first.</Link></p>
-      ) : (
-        <ul className={`wall${hidden ? " paused" : ""}`} style={{ listStyle: "none", padding: 0 }}>
-          {data.orders.map((o, i) => (
-            <li key={i}>
-              <button className={`bubble${o.nickname === mine ? " mine" : ""}`} onClick={() => setOpen(o)} aria-label={`${o.nickname}'s order, $${o.total}`}>
-                <span className="sprites">
-                  {o.items.length
-                    ? o.items.slice(0, 6).map((id, j) => <Sprite key={j} name={byId.get(id)?.sprite ?? "water"} size={28} />)
-                    : <Sprite name="water" size={28} />}
-                </span>
-                <span>{o.nickname}</span>
-                <span className="total">${o.total}</span>
-              </button>
-            </li>
-          ))}
-        </ul>
+    <div className={s.root}>
+      <header className={s.top}>
+        <h1 className={`display ${s.title}`}>Today&apos;s Wall</h1>
+        <nav className={s.nav}><Link href="/play">Play</Link><Link href="/">Home</Link></nav>
+      </header>
+      {data?.degraded && data.orders.length > 0 && (
+        <p className={s.banner} role="status">The Wall is catching up. Every order is safe; new ones will appear shortly.</p>
       )}
-      {data.count > data.orders.length && <p className="wall-note">+{data.count - data.orders.length} more orders today</p>}
-      <nav className="link-row"><Link href="/play">Play today</Link><Link href="/">Home</Link></nav>
-
-      <dialog ref={dialog} className="receipt-dialog" onClose={() => setOpen(null)} aria-label="Order receipt">
-        {open && (
-          <section className="receipt" style={{ marginBottom: 0 }}>
-            <h2>{open.nickname}&apos;s order</h2>
-            <ol>
-              {open.items.length === 0 && <li className="line"><span className="what">Cup of water</span><span>$0</span></li>}
-              {open.items.map((id, i) => {
-                const m = byId.get(id);
-                return <li key={i} className="line"><span className="what">{m?.name ?? id}</span><span>${m?.price ?? 0}</span></li>;
-              })}
-            </ol>
-            <div className="rule" />
-            <p className="line total"><span className="what">Total</span><span>${open.total}</span></p>
-            <form method="dialog"><button className="btn" style={{ marginTop: 12 }}>Close</button></form>
-          </section>
-        )}
-      </dialog>
-    </>
+      {failed && data && <p className={s.banner} role="status">Can&apos;t reach the Wall right now. Every order is safe; we&apos;ll keep trying.</p>}
+      <div className={s.stage}>{body}</div>
+    </div>
   );
 }

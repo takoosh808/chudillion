@@ -1,10 +1,9 @@
-import { advance, RuleError, STOPS_AFTER, TIME_LIMIT_MS, type RunEvent, newRun } from "@/lib/run";
+import { advance, RuleError, STOPS_AFTER, TIME_LIMIT_MS, WRONG_GUESS_MS, type RunEvent, newRun } from "@/lib/run";
 import { isPlayableDay, loadDay, tierName, valueOf, type DayContent } from "@/lib/content";
 import { matchAnswer } from "@/lib/match";
 import { newDeviceId, readSession, writeSession, type Session } from "@/lib/session";
 
-const noStore = { "Cache-Control": "no-store" };
-const json = (body: unknown, status = 200) => Response.json(body, { status, headers: noStore });
+const json = (body: unknown, status = 200) => Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 
 // What the browser may see: never the answer lists.
 function view(s: Session, content: DayContent, now: number) {
@@ -12,11 +11,15 @@ function view(s: Session, content: DayContent, now: number) {
   let question = null;
   if (run.phase === "prompt" || run.phase === "checkout") {
     const isPrompt = run.phase === "prompt";
+    const stop = STOPS_AFTER.indexOf(run.answered);
     question = {
       kind: run.phase,
-      number: isPrompt ? run.answered + 1 : STOPS_AFTER.indexOf(run.answered) + 1,
-      text: isPrompt ? content.prompts[run.answered].text : content.checkouts[STOPS_AFTER.indexOf(run.answered)].text,
-      remainingMs: Math.max(0, (run.openedAt ?? now) + TIME_LIMIT_MS - now),
+      number: isPrompt ? run.answered + 1 : stop + 1,
+      // The text is only revealed once the question is opened, i.e. once its timer is running.
+      ...(run.openedAt !== null && {
+        text: isPrompt ? content.prompts[run.answered].text : content.checkouts[stop].text,
+        remainingMs: Math.max(0, run.openedAt + TIME_LIMIT_MS - now),
+      }),
     };
   }
   return { day: run.day, step: s.step, phase: run.phase, answered: run.answered, tray: run.tray, bank: run.bank, question };
@@ -30,8 +33,11 @@ async function load(day: string | null) {
 }
 
 // GET /api/run?day=YYYY-MM-DD: current state; opens (starts the timer on) the current question.
+// With &peek=1 it reports state without opening, so the client can play a round intro first.
 export async function GET(request: Request) {
-  const day = new URL(request.url).searchParams.get("day");
+  const params = new URL(request.url).searchParams;
+  const day = params.get("day");
+  const peek = params.get("peek") === "1";
   const { content, error } = await load(day);
   if (error) return error;
 
@@ -40,15 +46,20 @@ export async function GET(request: Request) {
   let s: Session =
     existing && existing.run.day === day
       ? existing
-      : { v: 1, did: existing?.did ?? newDeviceId(), step: 0, run: newRun(day!) };
-  if (s.run.phase === "prompt" || s.run.phase === "checkout") {
+      : { v: 2, did: existing?.did ?? newDeviceId(), step: 0, run: newRun(day!) };
+  if (!peek && (s.run.phase === "prompt" || s.run.phase === "checkout")) {
     s = { ...s, run: advance(s.run, { type: "open", at: now }) };
   }
   await writeSession(s);
   return json(view(s, content!, now));
 }
 
-type Action = { day: string; step: number; action: "answer" | "cashout" | "skip" | "checkout"; value?: string };
+type Action = {
+  day: string;
+  step: number;
+  action: "guess" | "timeout" | "cashout" | "skip" | "checkout" | "orderNow" | "keepGoing";
+  value?: string;
+};
 
 // POST /api/run: one player action, graded on the server.
 export async function POST(request: Request) {
@@ -66,14 +77,15 @@ export async function POST(request: Request) {
 
   const typed = String(body.value ?? "").slice(0, 80);
   const run = s.run;
-  let event: RunEvent = { type: body.action } as RunEvent;
+  let event = { type: body.action, at: now } as RunEvent;
   let result: Record<string, unknown> = {};
 
-  if (body.action === "answer" && run.phase === "prompt") {
+  if (body.action === "guess" && run.phase === "prompt") {
+    if (!typed.trim()) return json({ error: "empty" }, 400); // an empty guess shouldn't cost a second
     const prompt = content!.prompts[run.answered];
     const hit = matchAnswer(typed, prompt.answers);
-    event = { type: "answer", earned: hit ? valueOf(prompt, hit) : 0, at: now };
-    result = { matched: hit?.text ?? null, tier: hit ? tierName(prompt, hit) : null, golden: prompt.golden };
+    event = { type: "guess", hit: hit && { earned: valueOf(prompt, hit), golden: hit.text === prompt.golden, text: hit.text }, at: now };
+    result = { matched: hit?.text ?? null, tier: hit ? tierName(prompt, hit) : null };
   } else if (body.action === "checkout" && run.phase === "checkout") {
     const q = content!.checkouts[STOPS_AFTER.indexOf(run.answered)];
     const right = !!matchAnswer(typed, q.answers);
@@ -88,12 +100,23 @@ export async function POST(request: Request) {
     if (e instanceof RuleError) return json({ error: "not_allowed", state: view(s, content!, now) }, 409);
     throw e;
   }
+
   // The run applies the timer, so report what actually happened rather than what was typed.
-  if (event.type === "answer") Object.assign(result, { earned: after.tray - run.tray, late: !!result.matched && after.tray === run.tray });
+  if (event.type === "guess") {
+    const done = after.answered > run.answered;
+    const earned = done ? (after.log.at(-1) as { earned: number }).earned : 0;
+    result = event.hit
+      ? { ...result, done, earned, late: done && earned === 0 }
+      : { matched: null, done, earned: 0, late: done, penaltyMs: done ? 0 : WRONG_GUESS_MS };
+  }
   if (event.type === "checkout") {
     result.pass = after.bank > run.bank;
     result.late = result.right && !result.pass;
     delete result.right;
+  }
+  if (event.type === "keepGoing") {
+    const last = after.log.at(-1) as { kept: number; atRisk: number };
+    result = { kept: last.kept, atRisk: last.atRisk };
   }
 
   const next: Session = { ...s, step: s.step + 1, run: after };

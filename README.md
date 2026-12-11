@@ -1,6 +1,6 @@
-# MC Daily
+# Flippin
 
-A daily McDonald's trivia game. Each day has seven questions, and rarer answers pay more. Money on your Tray is only yours once you pass a Checkout question. You then spend what you banked on an order that goes up on the shared Wall. It's an unofficial fan project, not affiliated with McDonald's.
+A daily burger-joint trivia game. Each day has seven questions about burger chains, and rarer answers pay more. Money on your Tray is only yours once you pass a Checkout question. You then spend what you banked on an order and show it off on the shared Wall. It's an unofficial fan project, not affiliated with any restaurant brand.
 
 The game's vocabulary is defined in [GLOSSARY.md](GLOSSARY.md).
 

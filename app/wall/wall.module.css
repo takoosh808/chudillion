@@ -1,0 +1,182 @@
+/* The Wall: a backlit board of order bubbles. Every motion uses steps(), no smooth easing. */
+
+/* Break out of the 480px .shell so the board can use the desktop width. */
+.root {
+  align-self: center;
+  width: min(calc(100vw - 32px), 1200px);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.title { color: var(--yellow); font-size: 20px; text-shadow: 4px 4px 0 var(--ink); }
+.nav { display: flex; gap: 20px; color: var(--white); }
+.nav a { min-height: 44px; display: inline-flex; align-items: center; }
+
+.banner { background: var(--ink); color: var(--white); padding: 8px 12px; border: var(--px) solid var(--ink); }
+
+/* Fills what's left of the viewport; the field and panel are absolute so content never stretches it. */
+.stage { position: relative; flex: 1; min-height: 360px; }
+
+.field {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: var(--ink);
+  box-shadow: 0 0 0 var(--px) var(--yellow), 0 12px 0 var(--px) var(--ketchup);
+}
+.list { list-style: none; padding: 0; }
+.field:not(.grid) .list li { position: absolute; top: 0; left: 0; }
+.grid { overflow-y: auto; }
+.grid .list { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding: 16px; }
+
+/* ---------- Bubble ---------- */
+.bubble {
+  appearance: none;
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  will-change: transform;
+}
+.bubble:focus-visible { outline: var(--px) dashed var(--white); outline-offset: 6px; }
+
+.face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border-radius: 50%;
+  background: var(--white);
+  border: var(--px) solid var(--ink);
+  box-shadow: inset -8px -8px 0 #dcdcdc;
+  font-size: 18px;
+  line-height: 1;
+}
+/* Pixel glint: a little stepped arc of light-blue squares, top-left. */
+.face::before {
+  content: "";
+  position: absolute;
+  top: 26%;
+  left: 18%;
+  width: 8px;
+  height: 8px;
+  background: #bcecfc;
+  box-shadow: 0 -8px 0 #bcecfc, 8px -16px 0 #bcecfc;
+}
+.bubble:active .face { transform: translateY(var(--px)); }
+
+.mine .face { box-shadow: inset -8px -8px 0 #dcdcdc, 0 0 0 var(--px) var(--yellow), 0 0 0 calc(var(--px) * 2) var(--ink); }
+
+.sprites { display: flex; justify-content: center; gap: 2px; margin-bottom: 2px; }
+.nick { max-width: 76%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.total { color: var(--red); font-size: 20px; }
+
+/* ---------- Pop: two scale steps, then the burst. 300ms total. ---------- */
+.popping .face { animation: pop .3s steps(1, end) forwards; }
+@keyframes pop {
+  0% { transform: scale(1.12); }
+  20% { transform: scale(1.25); opacity: 1; }
+  40%, 100% { transform: scale(1.25); opacity: 0; }
+}
+.particle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  background: var(--white);
+  opacity: 0;
+  animation: burst .18s steps(3, jump-start) .12s forwards;
+}
+.particle:nth-child(3n) { background: var(--yellow); }
+.particle:nth-child(3n+1) { background: var(--red); width: 12px; height: 12px; }
+@keyframes burst {
+  from { transform: translate(0, 0); opacity: 1; }
+  to { transform: translate(var(--dx), var(--dy)); opacity: 0; }
+}
+
+.gone { visibility: hidden; }
+.inflate .face { animation: inflate .24s steps(3, jump-start); }
+@keyframes inflate { from { transform: scale(0); } }
+
+.more {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  pointer-events: none;
+  background: var(--yellow);
+  color: var(--ink);
+  border: var(--px) solid var(--ink);
+  padding: 4px 10px;
+}
+
+/* ---------- Loading / empty / degraded ---------- */
+.state {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 24px;
+  text-align: center;
+  background: var(--ink);
+  color: var(--white);
+  box-shadow: 0 0 0 var(--px) var(--yellow), 0 12px 0 var(--px) var(--ketchup);
+}
+.bar { width: 248px; height: 32px; padding: var(--px); border: var(--px) solid var(--white); }
+/* 10 chunky segments, 24px apart; steps(10) lands exactly on each one. */
+.fill {
+  width: 100%;
+  height: 100%;
+  background: repeating-linear-gradient(90deg, var(--yellow) 0 20px, transparent 20px 24px);
+  animation: load 1.6s steps(10, jump-start) infinite;
+}
+@keyframes load { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+
+/* ---------- Stats panel ---------- */
+.panel {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow-y: auto;
+  background: var(--ink);
+  color: var(--white);
+  box-shadow: 0 0 0 var(--px) var(--yellow), 0 12px 0 var(--px) var(--ketchup);
+  padding: 16px;
+  animation: wipe .2s steps(4, jump-start);
+}
+@keyframes wipe { from { clip-path: inset(0 0 100% 0); } }
+.panelTop { margin-bottom: 16px; }
+.panelBody { display: grid; gap: 24px; max-width: 880px; margin: 0 auto; align-items: start; }
+.run { display: grid; gap: 16px; }
+.nick2 { color: var(--yellow); font-size: clamp(22px, 6vw, 36px); text-shadow: 4px 4px 0 var(--red); overflow-wrap: anywhere; }
+.marks { font-size: 30px; letter-spacing: 4px; line-height: 1.2; }
+.stats { display: grid; gap: 8px; }
+.stats div { display: flex; justify-content: space-between; gap: 12px; border-bottom: 3px dashed #555; padding-bottom: 6px; }
+.stats dd { color: var(--yellow); margin: 0; }
+.quiet { color: #bcbcbc; }
+.panel :global(.receipt) { color: var(--ink); }
+.panel :global(.receipt h2) { font-size: 18px; }
+
+@media (min-width: 800px) {
+  .panelBody { grid-template-columns: 1fr 1fr; padding-top: 24px; }
+}
+/* Phones: the panel takes the whole screen. */
+@media (max-width: 599px) {
+  .panel { position: fixed; z-index: 10; box-shadow: none; }
+}

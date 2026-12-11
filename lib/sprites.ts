@@ -1,7 +1,7 @@
 // Original 12x12 pixel sprites of generic food. Deliberately no logos, arches or mascots.
 export const COLORS: Record<string, string> = {
   K: "#1C1C1C", W: "#FCFCFC", R: "#D82800", Y: "#F8B800",
-  T: "#FCA044", B: "#883800", G: "#00A800", C: "#3CBCFC", P: "#F878F8",
+  T: "#FCA044", B: "#883800", G: "#00A800", C: "#3CBCFC", P: "#F878F8", M: "#AC7C00",
 };
 
 export const SPRITES: Record<string, string[]> = {
@@ -56,6 +56,18 @@ export const SPRITES: Record<string, string[]> = {
   box: [
     "...Y....Y...", "...Y....Y...", "....YYYY....", "..RRRRRRRR..", ".RRRRRRRRRR.", ".RRRRRRRRRR.",
     ".RRYYYYYYRR.", ".RRRRRRRRRR.", ".RRRRRRRRRR.", ".RRRRRRRRRR.", "............", "............",
+  ],
+  coin: [
+    "............", "....KKKK....", "...KYYYYK...", "..KYWYYYYK..", "..KYWYYYYK..", "..KYYYYYYK..",
+    "..KYYYYYYK..", "..KYYYYYMK..", "...KYYYMK...", "....KKKK....", "............", "............",
+  ],
+  star: [
+    ".....YY.....", ".....YY.....", "....YYYY....", "YYYYYWYYYYYY", ".YYYWYYYYYY.", "..YYYYYYYY..",
+    "...YYYYYY...", "...YYYYYY...", "..YYY..YYY..", "..YY....YY..", ".YY......YY.", "............",
+  ],
+  register: [
+    "............", ".KKKKKK.....", ".KCCCCK.....", ".KKKKKK.....", "..KK........", ".RRRRRRRRRR.",
+    ".RWRWRWRWRR.", ".RRRRRRRRRR.", ".RWRWRWRWRR.", ".KKKKKKKKKK.", ".KYYYYYYYYK.", ".KKKKKKKKKK.",
   ],
   water: [
     "......K.....", ".....K......", ".KKKKKKKKKK.", "..WWWWWWWW..", "..WCCCCCCW..", "...WCCCCW...",

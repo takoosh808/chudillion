@@ -4,10 +4,10 @@ import { cookies } from "next/headers";
 import type { Run } from "./run";
 
 // The whole Run lives in a signed cookie so gameplay needs no database (availability + scale).
-// Signed, not encrypted: it must never hold answers. Rollback replay is possible and accepted:
+// Signed, not encrypted: it may hold the player's own answers, never the answer lists. Rollback replay is possible and accepted:
 // "one run per device per day" is best-effort, and nothing of real value is at stake.
 
-export type Session = { v: 1; did: string; step: number; run: Run };
+export type Session = { v: 2; did: string; step: number; run: Run };
 
 const COOKIE = "mcd_run";
 const MAX_AGE = 60 * 60 * 48;
@@ -36,7 +36,7 @@ function decode(raw: string | undefined): Session | null {
   if (!valid) return null;
   try {
     const s = JSON.parse(Buffer.from(body, "base64url").toString());
-    return s?.v === 1 ? s : null;
+    return s?.v === 2 ? s : null; // older cookies predate the run log: start fresh
   } catch {
     return null;
   }

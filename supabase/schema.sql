@@ -15,3 +15,6 @@ create index if not exists orders_day_recent on orders (day, created_at desc);
 -- RLS on with no policies: the public anon key can do nothing. Only the server, using the
 -- service role, reads and writes, so the Wall is always read through the CDN-cached API.
 alter table orders enable row level security;
+
+-- v1.1: run stats shown when a Wall bubble is popped (built server-side from the signed run log).
+alter table orders add column if not exists run jsonb;

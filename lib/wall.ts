@@ -1,10 +1,11 @@
 import "server-only";
+import type { RunSummary } from "./summary";
 
 // The Wall is the only feature that needs a database. It talks to Supabase's REST API over
 // fetch (no SDK, no connection pool to exhaust from serverless functions).
 
-export type WallOrder = { nickname: string; items: string[]; total: number; created_at: string };
-export type NewOrder = { day: string; device_id: string; nickname: string; items: string[]; total: number };
+export type WallOrder = { nickname: string; items: string[]; total: number; created_at: string; run: RunSummary | null };
+export type NewOrder = { day: string; device_id: string; nickname: string; items: string[]; total: number; run: RunSummary };
 
 const URL_ = process.env.SUPABASE_URL;
 const KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
@@ -41,10 +42,12 @@ export async function postOrder(order: NewOrder): Promise<void> {
 export async function listOrders(day: string): Promise<{ orders: WallOrder[]; count: number }> {
   if (!configured()) {
     const today = memory.filter((o) => o.day === day).reverse();
-    return { orders: today.slice(0, WALL_LIMIT), count: today.length };
+    // Same public columns as the Supabase select: never expose device_id.
+    const orders = today.slice(0, WALL_LIMIT).map(({ nickname, items, total, created_at, run }) => ({ nickname, items, total, created_at, run }));
+    return { orders, count: today.length };
   }
   const q = new URLSearchParams({
-    day: `eq.${day}`, select: "nickname,items,total,created_at", order: "created_at.desc", limit: String(WALL_LIMIT),
+    day: `eq.${day}`, select: "nickname,items,total,created_at,run", order: "created_at.desc", limit: String(WALL_LIMIT),
   });
   const res = await fetch(`${URL_}/rest/v1/orders?${q}`, {
     headers: headers({ Prefer: "count=estimated" }),
