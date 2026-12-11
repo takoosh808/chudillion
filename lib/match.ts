@@ -3,6 +3,10 @@ export type Acceptable = { text: string; aliases?: string[] };
 const normalize = (s: string) =>
   s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 
+// Product words players tack on ("Enchanted Oreo Blizzard"); the prompt already says which kind of item it wants.
+const FILLER = /\b(blizzard|mcflurry|frosty|flavou?r|slush|shake)\b/g;
+const bare = (s: string) => normalize(normalize(s).replace(FILLER, " "));
+
 // Classic two-row Levenshtein; inputs are short, so O(n*m) is fine.
 function distance(a: string, b: string): number {
   let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
@@ -21,7 +25,11 @@ const close = (input: string, accepted: string) =>
 export function matchAnswer<T extends Acceptable>(typed: string, answers: T[]): T | null {
   const input = normalize(typed);
   if (!input) return null;
-  const forms = (a: T) => [a.text, ...(a.aliases ?? [])].map(normalize);
+  return find(input, answers) ?? (bare(typed) && bare(typed) !== input ? find(bare(typed), answers, true) : null);
+}
+
+function find<T extends Acceptable>(input: string, answers: T[], stripForms = false): T | null {
+  const forms = (a: T) => [a.text, ...(a.aliases ?? [])].map(stripForms ? bare : normalize);
   // Exact matches win over typo matches, so "fries" never resolves to a neighbour like "frie".
   return (
     answers.find((a) => forms(a).includes(input)) ??

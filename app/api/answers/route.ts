@@ -1,4 +1,5 @@
-import { isPlayableDay, loadDay, TIER_NAMES, GOLDEN_VALUE } from "@/lib/content";
+import { isPlayableDay, loadDay, tierName } from "@/lib/content";
+import { treatFor } from "@/lib/menu";
 import { readSession } from "@/lib/session";
 
 // GET /api/answers?day=YYYY-MM-DD: the Answer Key, only once this player's Run is over.
@@ -19,7 +20,7 @@ export async function GET(request: Request) {
       answers: p.answers
         .map((a) => {
           const golden = a.text === p.golden;
-          return { text: a.text, tier: golden ? "Golden" : TIER_NAMES[a.tier], value: golden ? GOLDEN_VALUE : a.tier, golden };
+          return { text: a.text, tier: tierName(p, a), value: treatFor(a.tier, golden).cal, golden };
         })
         .sort((a, b) => b.value - a.value || a.text.localeCompare(b.text)),
     })),

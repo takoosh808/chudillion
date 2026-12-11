@@ -2,25 +2,32 @@
 import type { Entry } from "./run";
 
 export type RunSummary = {
-  marks: string[]; // one emoji per prompt/checkout, in play order
-  banked: number;
+  marks: string[]; // one code per prompt/trivia question, in play order (see calMark)
+  banked: number; // cash earned from Trivia
+  cal?: number; // calories of treats earned (absent on older Wall rows)
   golden: number; // Golden answers found
-  checkouts: number;
+  checkouts: number; // Trivia Questions asked (field name kept for stored rows)
   checkoutsPassed: number;
 };
 
-export const markOf = (e: Entry): string | null =>
-  e.kind === "checkout" ? (e.pass ? "💰" : "💸")
-  : e.kind === "prompt" ? (e.golden ? "🌟" : e.earned >= 4 ? "🍔" : e.earned >= 2 ? "🍟" : e.earned === 1 ? "🥤" : "⬛")
-  : null;
+// One code per question, drawn as a pixel sprite on screen (MarkSprite) and as plain text when shared (MARK_TEXT).
+// G golden, 5..2 treat size, 0 missed, $ trivia right, x trivia wrong.
+export const calMark = (cal: number, golden: boolean) =>
+  golden ? "G" : cal >= 130 ? "5" : cal >= 80 ? "4" : cal >= 40 ? "3" : cal > 0 ? "2" : "0";
+
+export const markOf = (e: Entry): string => (e.kind === "trivia" ? (e.pass ? "$" : "x") : calMark(e.cal, e.golden));
+
+export const MARK_TEXT: Record<string, string> = { G: "*", "5": "#", "4": "=", "3": "-", "2": ".", "0": "_", $: "$", x: "x" };
+export const markText = (codes: string[]) => codes.map((c) => MARK_TEXT[c] ?? "_").join("");
 
 export function summarize(log: Entry[], bank: number): RunSummary {
-  const checkouts = log.filter((e) => e.kind === "checkout");
+  const trivia = log.filter((e) => e.kind === "trivia");
   return {
-    marks: log.map(markOf).filter((m): m is string => m !== null),
+    marks: log.map(markOf),
     banked: bank,
+    cal: log.reduce((sum, e) => sum + (e.kind === "prompt" ? e.cal : 0), 0),
     golden: log.filter((e) => e.kind === "prompt" && e.golden).length,
-    checkouts: checkouts.length,
-    checkoutsPassed: checkouts.filter((e) => e.kind === "checkout" && e.pass).length,
+    checkouts: trivia.length,
+    checkoutsPassed: trivia.filter((e) => e.kind === "trivia" && e.pass).length,
   };
 }

@@ -10,45 +10,54 @@ One player's play-through of a Day. Each device gets one Run per Day.
 An open question with many accepted answers, like "Name an item from the original Dollar Menu". A Day has seven. The player keeps making Guesses against a timer until one is accepted or time runs out.
 
 **Guess**
-One typed attempt at a Rarity Prompt. A wrong Guess costs one second; the first accepted Guess locks in and pays its Tier.
+One typed attempt at a Rarity Prompt. A wrong Guess costs one second; the first accepted Guess locks in and awards its Treat.
 
 **Tier**
-How rare an accepted answer is, which sets its cash value:
-- Dollar Item ($1)
-- Small Meal ($2)
-- Medium Meal ($3)
-- Large Meal ($4)
-- Extra Value Meal ($5)
+How rare an accepted answer is, which sets the size of its Treat:
+- Crumb: Pickle Chip, 10 cal
+- Snack: Cookie, 40 cal
+- Side: Nugget Pair, 80 cal
+- Main: Small Fries, 130 cal
+- Feast: Hamburger, 170 cal
 
 **Golden Answer**
-The single hand-picked answer per Rarity Prompt worth $10. It's chosen for fun, not only rarity.
+The single hand-picked answer per Rarity Prompt that awards the biggest Treat, the Golden Stack (200 cal). It's chosen for fun, not only rarity.
 
-**Tray**
-Cash earned from Rarity Prompts and not yet kept. It's lost if the player fails a Checkout Question.
-_Avoid_: pot, wallet, score.
+**Treat**
+The food a Rarity Prompt awards. The rarer the answer, the bigger the Treat (10 to 200 calories). Treats can't be bought and always go to the Buddy.
+_Avoid_: reward, loot.
 
-**Bank**
-Cash that's safe. It only grows by passing a Checkout Question, and is never lost.
-_Avoid_: savings, balance.
+**Trivia Question**
+A question with one factual answer, like "In what year did the first In-N-Out open?". A Day asks three, after Rarity Prompts 3, 5 and 7. A right answer pays $5 Cash; a wrong one pays nothing and costs nothing.
+_Avoid_: checkout question.
 
-**Checkout Stop**
-A point in the Run, after prompts 3, 5 and 7, where the player may risk the Tray to keep it. Stops 3 and 5 can be skipped; stop 7 is forced.
+**Account**
+A username and password. The Wallet, the Buddy and its Cosmetics live on the Account, so progress follows the player to any device. An Account can finish each Day once.
+_Avoid_: profile, user.
 
-**Checkout Question**
-A question with one factual answer, like "In what year did the first In-N-Out open?", asked at a Checkout Stop. Passing it moves the Tray into the Bank; failing it empties the Tray.
+**Cash**
+Money from Trivia Questions, up to $15 a Day. It goes into the Wallet.
+_Avoid_: tray, bank, score.
 
-**Keep Going**
-The choice, after passing a Checkout Question at stop 3 or 5, to play on instead of ordering. Only 20% of the Bank stays safe; the other 80% goes back on the Tray.
-_Avoid_: continue fee.
+**Wallet**
+An Account's saved Cash. It carries over between Days; the player spends it in the Shop.
+_Avoid_: balance, savings.
+
+**Shop**
+Where Cash is spent at the end of a Run, on food (menu items) or Cosmetics. Whatever isn't spent stays in the Wallet.
+
+**Order**
+What a player shows on the Wall: the Treats earned plus any food bought. Cosmetics are not shown.
+
+**Cosmetic**
+A hat or shirt for the Buddy, bought in the Shop. Owned Cosmetics are kept on the player's device, and the Wardrobe switches between them.
 
 **Answer Key**
 Every accepted answer for the Day's Rarity Prompts, with Tiers. Shown only once the player's Run is over.
 
-**Order**
-The meal a player builds by spending their Bank on menu items at the end of a Run.
-
-**Change**
-Bank left unspent after building an Order. It doesn't carry over to the next Day.
-
 **Wall**
 The shared board of today's Orders, each shown as a bubble.
+
+**Buddy**
+The player's character. Each Day the player may feed their Order (Treats plus bought food) to the Buddy, which gains weight from the food's calories and never loses it. Its Title rises with its weight, from Skeleton to Absolute Unit (Chud sits on the heavy end).
+_Avoid_: pet, avatar.

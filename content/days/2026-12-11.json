@@ -1,212 +1,98 @@
 {
   "prompts": [
     {
-      "text": "Name a beef burger that has been on the U.S. McDonald's menu (current or past)",
+      "text": "Name the signature burger of a U.S. burger chain (the burger the chain is best known for, on its current U.S. menu)",
       "answers": [
         {
+          "text": "Whopper",
+          "tier": 1
+        },
+        {
           "text": "Big Mac",
+          "tier": 1
+        },
+        {
+          "text": "Quarter Pounder",
           "aliases": [
-            "bigmac"
+            "Quarter Pounder with Cheese"
           ],
           "tier": 1
         },
         {
-          "text": "Quarter Pounder with Cheese",
+          "text": "Baconator",
+          "tier": 2
+        },
+        {
+          "text": "Dave's Single",
           "aliases": [
-            "quarter pounder",
-            "qpc"
+            "Daves Single"
           ],
-          "tier": 1
+          "tier": 3
         },
         {
-          "text": "Cheeseburger",
-          "tier": 1
-        },
-        {
-          "text": "Hamburger",
-          "tier": 1
-        },
-        {
-          "text": "McDouble",
+          "text": "Double-Double",
           "tier": 2
         },
         {
-          "text": "Double Cheeseburger",
-          "tier": 2
-        },
-        {
-          "text": "Double Quarter Pounder with Cheese",
+          "text": "ShackBurger",
           "aliases": [
-            "double quarter pounder",
-            "dqpc"
+            "Shack Burger"
           ],
           "tier": 2
         },
         {
-          "text": "Bacon McDouble",
-          "tier": 3
-        },
-        {
-          "text": "Grand Mac",
-          "tier": 3
-        },
-        {
-          "text": "Mac Jr.",
+          "text": "ButterBurger",
           "aliases": [
-            "mac junior"
+            "Butter Burger"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Jumbo Jack",
+          "tier": 3
+        },
+        {
+          "text": "Original Slider",
+          "aliases": [
+            "White Castle Slider"
           ],
           "tier": 3
         },
         {
-          "text": "Big N' Tasty",
-          "aliases": [
-            "big and tasty"
-          ],
-          "tier": 3
+          "text": "Whataburger",
+          "tier": 2
         },
         {
-          "text": "Angus Third Pounder",
-          "aliases": [
-            "angus burger"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Triple Cheeseburger",
-          "tier": 3
-        },
-        {
-          "text": "Quarter Pounder with Cheese Deluxe",
-          "aliases": [
-            "quarter pounder deluxe"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Bacon Quarter Pounder with Cheese",
-          "aliases": [
-            "bacon quarter pounder"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "McDLT",
+          "text": "Big Buford",
           "tier": 4
         },
         {
-          "text": "McLean Deluxe",
-          "tier": 4
-        },
-        {
-          "text": "Arch Deluxe",
-          "tier": 4
-        },
-        {
-          "text": "Bacon Clubhouse Burger",
+          "text": "Original Double",
           "aliases": [
-            "bacon clubhouse"
+            "Freddy's Original Double"
           ],
           "tier": 4
         },
         {
-          "text": "Grilled Onion Cheddar Burger",
+          "text": "Original Double 'n Cheese Steakburger",
+          "aliases": [
+            "Original Double 'n Cheese",
+            "Original Double Steakburger"
+          ],
           "tier": 4
         },
         {
-          "text": "McJordan",
+          "text": "Galley Boy",
           "tier": 5
         }
       ],
-      "golden": "Arch Deluxe"
+      "golden": "Galley Boy"
     },
     {
-      "text": "Name a dipping sauce that has been offered with Chicken McNuggets in the U.S. (current or past)",
-      "answers": [
-        {
-          "text": "Sweet 'N Sour",
-          "aliases": [
-            "sweet and sour"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Tangy Barbeque",
-          "aliases": [
-            "barbecue",
-            "bbq",
-            "barbeque"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Honey Mustard",
-          "aliases": [
-            "tangy honey mustard"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Ranch",
-          "aliases": [
-            "creamy ranch"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Spicy Buffalo",
-          "aliases": [
-            "buffalo"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Hot Mustard",
-          "tier": 2
-        },
-        {
-          "text": "Honey",
-          "tier": 2
-        },
-        {
-          "text": "Sweet Chili",
-          "aliases": [
-            "sweet chili sauce"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Chipotle Barbecue",
-          "aliases": [
-            "chipotle bbq"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Mighty Hot Sauce",
-          "aliases": [
-            "mighty hot"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Szechuan Sauce",
-          "aliases": [
-            "szechuan",
-            "schezwan"
-          ],
-          "tier": 4
-        }
-      ],
-      "golden": "Szechuan Sauce"
-    },
-    {
-      "text": "Name a McDonaldland character or other McDonald's advertising character (any era)",
+      "text": "Name a character from McDonald's McDonaldland or another McDonald's U.S. ad mascot (current or past)",
       "answers": [
         {
           "text": "Ronald McDonald",
-          "aliases": [
-            "ronald"
-          ],
           "tier": 1
         },
         {
@@ -216,28 +102,27 @@
         {
           "text": "Hamburglar",
           "aliases": [
-            "the hamburglar"
+            "The Hamburglar"
           ],
           "tier": 1
         },
         {
           "text": "Birdie the Early Bird",
           "aliases": [
-            "birdie"
+            "Birdie"
           ],
-          "tier": 2
-        },
-        {
-          "text": "Mayor McCheese",
           "tier": 2
         },
         {
           "text": "Fry Kids",
           "aliases": [
-            "fry guys",
-            "fryguys",
-            "fry girls"
+            "Fry Guys",
+            "Fry Gals"
           ],
+          "tier": 3
+        },
+        {
+          "text": "Mayor McCheese",
           "tier": 2
         },
         {
@@ -251,8 +136,16 @@
         {
           "text": "The Professor",
           "aliases": [
-            "professor"
+            "Professor"
           ],
+          "tier": 4
+        },
+        {
+          "text": "Evil Grimace",
+          "tier": 4
+        },
+        {
+          "text": "McNugget Buddies",
           "tier": 3
         },
         {
@@ -261,454 +154,582 @@
         },
         {
           "text": "Speedee",
-          "tier": 3
+          "tier": 4
+        },
+        {
+          "text": "Uncle O'Grimacey",
+          "tier": 5
         },
         {
           "text": "CosMc",
           "tier": 4
         },
         {
-          "text": "Uncle O'Grimacey",
-          "tier": 4
+          "text": "Sundae",
+          "tier": 5
         },
         {
-          "text": "Evil Grimace",
-          "tier": 4
-        },
-        {
-          "text": "Happy",
-          "tier": 4
+          "text": "Iam Hungry",
+          "tier": 5
         }
       ],
       "golden": "Uncle O'Grimacey"
     },
     {
-      "text": "Name a menu item McDonald's has sold in India (current or past)",
+      "text": "Name a Dairy Queen Blizzard flavor sold in the U.S. (current or past)",
       "answers": [
         {
-          "text": "McAloo Tikki",
+          "text": "Oreo",
           "aliases": [
-            "aloo tikki",
-            "mcaloo"
+            "Oreo Cookie"
           ],
           "tier": 1
         },
         {
-          "text": "Maharaja Mac",
-          "tier": 1
-        },
-        {
-          "text": "McVeggie",
-          "tier": 1
-        },
-        {
-          "text": "McSpicy Paneer",
-          "tier": 1
-        },
-        {
-          "text": "Chicken Maharaja Mac",
-          "tier": 2
-        },
-        {
-          "text": "McSpicy Chicken",
-          "tier": 2
-        },
-        {
-          "text": "McChicken",
-          "tier": 2
-        },
-        {
-          "text": "Veg Maharaja Mac",
-          "tier": 2
-        },
-        {
-          "text": "Pizza McPuff",
+          "text": "M&M's",
           "aliases": [
-            "mcpuff"
+            "M&M",
+            "M and M"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Reese's Peanut Butter Cup",
+          "aliases": [
+            "Reese's",
+            "Reese's Cup"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Butterfinger",
+          "tier": 2
+        },
+        {
+          "text": "Heath",
+          "aliases": [
+            "Heath Bar"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Chocolate Chip Cookie Dough",
+          "aliases": [
+            "Cookie Dough"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Snickers",
+          "tier": 2
+        },
+        {
+          "text": "Cotton Candy",
+          "tier": 3
+        },
+        {
+          "text": "Girl Scout Thin Mints",
+          "aliases": [
+            "Thin Mints",
+            "Thin Mint"
           ],
           "tier": 3
         },
         {
-          "text": "Chicken McGrill",
-          "tier": 3
-        },
-        {
-          "text": "McEgg",
-          "tier": 3
-        },
-        {
-          "text": "Filet-O-Fish",
-          "aliases": [
-            "fish filet"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Big Spicy Paneer Wrap",
-          "tier": 3
-        },
-        {
-          "text": "McCurry Pan",
+          "text": "Sour Patch Kids",
           "tier": 4
         },
         {
-          "text": "Masala Grill",
+          "text": "Grasshopper Mousse Pie",
           "tier": 4
+        },
+        {
+          "text": "Banana Cream Pie",
+          "tier": 4
+        },
+        {
+          "text": "Very Cherry Chip",
+          "tier": 4
+        },
+        {
+          "text": "S'mores",
+          "aliases": [
+            "Smores"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Wonder Woman Cookie Collision",
+          "tier": 5
+        },
+        {
+          "text": "Choco Brownie Extreme",
+          "tier": 3
+        },
+        {
+          "text": "Royal New York Cheesecake",
+          "tier": 4
+        },
+        {
+          "text": "Dipped Strawberry Cheesecake",
+          "tier": 4
+        },
+        {
+          "text": "Frosted Animal Cookie",
+          "tier": 4
+        },
+        {
+          "text": "Mixing Bowl Mashup",
+          "tier": 5
+        },
+        {
+          "text": "Turtle Pecan Cluster",
+          "tier": 3
+        },
+        {
+          "text": "Salted Caramel Truffle",
+          "tier": 4
+        },
+        {
+          "text": "Oreo Dirt Pie",
+          "tier": 4
+        },
+        {
+          "text": "Banana Split",
+          "tier": 3
+        },
+        {
+          "text": "Enchanted Oreo",
+          "tier": 4,
+          "aliases": [
+            "Enchanted Oreo Blizzard"
+          ]
+        },
+        {
+          "text": "Oreo Snowdrift",
+          "tier": 4,
+          "aliases": [
+            "Snowdrift"
+          ]
+        },
+        {
+          "text": "Red Velvet Cake",
+          "tier": 3,
+          "aliases": [
+            "Red Velvet"
+          ]
+        },
+        {
+          "text": "Mint Oreo",
+          "tier": 3
+        },
+        {
+          "text": "Nestle Drumstick",
+          "tier": 4,
+          "aliases": [
+            "Drumstick",
+            "Nestle Drumstick with Peanuts"
+          ]
+        },
+        {
+          "text": "Oreo Cookie Jar",
+          "tier": 4,
+          "aliases": [
+            "Cookie Jar"
+          ]
+        },
+        {
+          "text": "Zero Gravity",
+          "tier": 5,
+          "aliases": [
+            "Oreo Zero Gravity"
+          ]
         }
       ],
-      "golden": "Pizza McPuff"
+      "golden": "Wonder Woman Cookie Collision"
     },
     {
-      "text": "Name a McFlurry flavor that has been sold in the U.S. (current or past)",
+      "text": "Name a breakfast item Wendy's has sold in the U.S. (current or past)",
       "answers": [
         {
-          "text": "Oreo McFlurry",
+          "text": "Breakfast Baconator",
+          "tier": 1
+        },
+        {
+          "text": "Honey Butter Chicken Biscuit",
           "aliases": [
-            "oreo"
+            "Honey Buddy Chicken Biscuit"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Maple Bacon Chicken Croissant",
+          "tier": 3
+        },
+        {
+          "text": "Bacon, Egg & Swiss Croissant",
+          "aliases": [
+            "Bacon Egg and Swiss Croissant"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Sausage, Egg & Swiss Croissant",
+          "aliases": [
+            "Sausage Egg and Swiss Croissant"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Sausage, Egg & Cheese Biscuit",
+          "aliases": [
+            "Sausage Egg and Cheese Biscuit"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Bacon, Egg & Cheese Biscuit",
+          "aliases": [
+            "Bacon Egg and Cheese Biscuit"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Seasoned Potatoes",
+          "aliases": [
+            "Breakfast Potatoes"
           ],
           "tier": 1
         },
         {
-          "text": "M&M McFlurry",
-          "aliases": [
-            "m&m",
-            "m and m",
-            "m&ms",
-            "m and ms"
-          ],
-          "tier": 1
+          "text": "Honey Butter Biscuit",
+          "tier": 3
         },
         {
-          "text": "Snickers McFlurry",
+          "text": "Sausage Gravy & Biscuit",
           "aliases": [
-            "snickers"
+            "Sausage Gravy and Biscuit",
+            "Biscuits and Gravy"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Cinnabon Pull-Apart",
+          "tier": 3
+        },
+        {
+          "text": "Homestyle French Toast Sticks",
+          "aliases": [
+            "French Toast Sticks"
           ],
           "tier": 2
         },
         {
-          "text": "Butterfinger McFlurry",
-          "aliases": [
-            "butterfinger"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Reese's McFlurry",
-          "aliases": [
-            "reeses",
-            "reese s"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Rolo McFlurry",
-          "aliases": [
-            "rolo"
-          ],
+          "text": "Breakfast Burrito",
           "tier": 3
         },
         {
-          "text": "Oreo Shamrock McFlurry",
+          "text": "Sausage, Egg & Cheese English Muffin",
           "aliases": [
-            "shamrock mcflurry",
-            "shamrock"
+            "Sausage Egg and Cheese English Muffin"
           ],
-          "tier": 3
+          "tier": 4
         },
         {
-          "text": "Oreo Fudge McFlurry",
+          "text": "Frosty-ccino",
           "aliases": [
-            "oreo fudge"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Stroopwafel McFlurry",
-          "aliases": [
-            "stroopwafel"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Grandma McFlurry",
-          "aliases": [
-            "grandma"
+            "Frostyccino"
           ],
           "tier": 4
         }
       ],
-      "golden": "Grandma McFlurry"
+      "golden": "Frosty-ccino"
     },
     {
-      "text": "Name a McDonald's advertising slogan or tagline (any era, any country)",
+      "text": "Name a burger or sandwich on Shake Shack's U.S. menu (current or past)",
       "answers": [
         {
-          "text": "I'm Lovin' It",
+          "text": "ShackBurger",
           "aliases": [
-            "im lovin it",
-            "i'm loving it",
-            "im loving it"
+            "Shack Burger"
           ],
           "tier": 1
         },
         {
-          "text": "You Deserve a Break Today",
-          "tier": 1
-        },
-        {
-          "text": "Did Somebody Say McDonald's?",
+          "text": "SmokeShack",
           "aliases": [
-            "did somebody say mcdonalds"
+            "Smoke Shack"
           ],
           "tier": 2
         },
         {
-          "text": "Billions and Billions Served",
+          "text": "'Shroom Burger",
           "aliases": [
-            "billions served"
+            "Mushroom Burger"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Shack Stack",
+          "tier": 3
+        },
+        {
+          "text": "Avocado Bacon Burger",
+          "tier": 4
+        },
+        {
+          "text": "Veggie Shack",
+          "tier": 4
+        },
+        {
+          "text": "Hamburger",
+          "tier": 2
+        },
+        {
+          "text": "Cheeseburger",
+          "tier": 2
+        },
+        {
+          "text": "Bacon Cheeseburger",
+          "tier": 2
+        },
+        {
+          "text": "Double ShackBurger",
+          "aliases": [
+            "Double Shack Burger"
           ],
           "tier": 2
         },
         {
-          "text": "We Love to See You Smile",
+          "text": "Chick'n Shack",
+          "aliases": [
+            "Chicken Shack"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Clubhouse Pimento Cheese Burger",
+          "tier": 4,
+          "aliases": [
+            "Pimento Cheese Burger"
+          ]
+        },
+        {
+          "text": "Clubhouse Pimento Cheese Chicken Sandwich",
+          "tier": 4,
+          "aliases": [
+            "Pimento Cheese Chicken Sandwich"
+          ]
+        },
+        {
+          "text": "Black Truffle Burger",
           "tier": 3
-        },
-        {
-          "text": "Have You Had Your Break Today?",
-          "tier": 3
-        },
-        {
-          "text": "Nobody Can Do It Like McDonald's Can",
-          "aliases": [
-            "nobody can do it like mcdonalds can"
-          ],
-          "tier": 4
-        },
-        {
-          "text": "It's a Good Time for the Great Taste of McDonald's",
-          "aliases": [
-            "good time for the great taste"
-          ],
-          "tier": 4
-        },
-        {
-          "text": "McDonald's Is Your Kind of Place",
-          "aliases": [
-            "your kind of place"
-          ],
-          "tier": 4
-        },
-        {
-          "text": "What You Want Is What You Get",
-          "tier": 5
-        },
-        {
-          "text": "Food, Folks and Fun",
-          "tier": 5
         }
       ],
-      "golden": "Nobody Can Do It Like McDonald's Can"
+      "golden": "Veggie Shack"
     },
     {
-      "text": "Name a European country where McDonald's operates restaurants today",
+      "text": "Name a U.S. burger chain (current or defunct) whose first location opened before 1950",
       "answers": [
         {
-          "text": "United Kingdom",
+          "text": "McDonald's",
+          "tier": 1
+        },
+        {
+          "text": "White Castle",
+          "tier": 1
+        },
+        {
+          "text": "A&W",
           "aliases": [
-            "uk",
-            "britain",
-            "great britain",
-            "england"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "France",
-          "tier": 1
-        },
-        {
-          "text": "Germany",
-          "tier": 1
-        },
-        {
-          "text": "Italy",
-          "tier": 1
-        },
-        {
-          "text": "Spain",
-          "tier": 1
-        },
-        {
-          "text": "Netherlands",
-          "aliases": [
-            "holland"
+            "A&W Restaurants",
+            "A and W"
           ],
           "tier": 2
         },
         {
-          "text": "Ireland",
-          "tier": 2
-        },
-        {
-          "text": "Poland",
-          "tier": 2
-        },
-        {
-          "text": "Portugal",
-          "tier": 2
-        },
-        {
-          "text": "Sweden",
-          "tier": 2
-        },
-        {
-          "text": "Switzerland",
-          "tier": 2
-        },
-        {
-          "text": "Austria",
-          "tier": 2
-        },
-        {
-          "text": "Belgium",
-          "tier": 2
-        },
-        {
-          "text": "Greece",
-          "tier": 2
-        },
-        {
-          "text": "Norway",
-          "tier": 3
-        },
-        {
-          "text": "Denmark",
-          "tier": 3
-        },
-        {
-          "text": "Finland",
-          "tier": 3
-        },
-        {
-          "text": "Czech Republic",
+          "text": "Dairy Queen",
           "aliases": [
-            "czechia"
+            "DQ"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Carl's Jr.",
+          "aliases": [
+            "Carls Jr"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "In-N-Out Burger",
+          "aliases": [
+            "In-N-Out"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Krystal",
+          "tier": 3
+        },
+        {
+          "text": "Steak 'n Shake",
+          "tier": 3
+        },
+        {
+          "text": "Big Boy",
+          "aliases": [
+            "Bob's Big Boy"
           ],
           "tier": 3
         },
         {
-          "text": "Hungary",
+          "text": "Fatburger",
           "tier": 3
         },
         {
-          "text": "Romania",
-          "tier": 3
-        },
-        {
-          "text": "Ukraine",
-          "tier": 3
-        },
-        {
-          "text": "Turkey",
+          "text": "Kewpee",
           "aliases": [
-            "turkiye"
+            "Kewpee Hamburgers"
           ],
-          "tier": 3
-        },
-        {
-          "text": "Croatia",
-          "tier": 4
-        },
-        {
-          "text": "Serbia",
-          "tier": 4
-        },
-        {
-          "text": "Slovakia",
-          "tier": 4
-        },
-        {
-          "text": "Slovenia",
-          "tier": 4
-        },
-        {
-          "text": "Bulgaria",
-          "tier": 4
-        },
-        {
-          "text": "Estonia",
-          "tier": 4
-        },
-        {
-          "text": "Latvia",
-          "tier": 4
-        },
-        {
-          "text": "Lithuania",
-          "tier": 4
-        },
-        {
-          "text": "Luxembourg",
-          "tier": 4
-        },
-        {
-          "text": "Cyprus",
-          "tier": 4
-        },
-        {
-          "text": "Bosnia and Herzegovina",
-          "aliases": [
-            "bosnia"
-          ],
-          "tier": 4
-        },
-        {
-          "text": "Malta",
-          "tier": 4
-        },
-        {
-          "text": "Monaco",
           "tier": 5
         },
         {
-          "text": "Andorra",
+          "text": "Royal Castle",
           "tier": 5
         },
         {
-          "text": "Moldova",
-          "tier": 5
+          "text": "Original Tommy's",
+          "aliases": [
+            "Tommy's"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Fosters Freeze",
+          "aliases": [
+            "Foster's Freeze"
+          ],
+          "tier": 4
         }
       ],
-      "golden": "Malta"
+      "golden": "Kewpee"
+    },
+    {
+      "text": "Name a chicken sandwich Burger King has sold in the U.S. (current or past)",
+      "answers": [
+        {
+          "text": "Original Chicken Sandwich",
+          "aliases": [
+            "Original Chicken",
+            "Long Chicken"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Royal Crispy Chicken",
+          "aliases": [
+            "Royal Crispy Chicken Sandwich"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Spicy Royal Crispy Chicken",
+          "tier": 3
+        },
+        {
+          "text": "Bacon & Swiss Royal Crispy Chicken",
+          "aliases": [
+            "Bacon and Swiss Royal Crispy Chicken"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Ch'King",
+          "aliases": [
+            "Chking"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "TenderCrisp",
+          "aliases": [
+            "Tendercrisp Chicken Sandwich"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "TenderGrill",
+          "aliases": [
+            "Tendergrill Chicken Sandwich"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "BK Broiler",
+          "aliases": [
+            "Broiler"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Chicken Whopper",
+          "tier": 4
+        },
+        {
+          "text": "Italian Original Chicken Sandwich",
+          "aliases": [
+            "Italian Original Chicken"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Grilled Chicken Sandwich",
+          "tier": 3
+        },
+        {
+          "text": "Loaded Jalapeno Original Chicken Sandwich",
+          "tier": 4,
+          "aliases": [
+            "Loaded Jalapeno Chicken Sandwich"
+          ]
+        },
+        {
+          "text": "Club Original Chicken Sandwich",
+          "tier": 4,
+          "aliases": [
+            "Club Chicken Sandwich"
+          ]
+        }
+      ],
+      "golden": "Italian Original Chicken Sandwich"
     }
   ],
   "checkouts": [
     {
-      "text": "What color is the McDonaldland character Grimace?",
+      "text": "Jack Box, the ad mascot with a round white head, represents which burger chain?",
       "answers": [
         {
-          "text": "Purple"
-        }
-      ]
-    },
-    {
-      "text": "In 1967, McDonald's opened its first restaurant outside the U.S. In which country?",
-      "answers": [
-        {
-          "text": "Canada"
-        }
-      ]
-    },
-    {
-      "text": "Which Pittsburgh-area franchisee created the Big Mac in 1967?",
-      "answers": [
-        {
-          "text": "Jim Delligatti",
+          "text": "Jack in the Box",
           "aliases": [
-            "delligatti",
-            "michael james delligatti",
-            "james delligatti"
+            "JIB"
           ]
+        }
+      ]
+    },
+    {
+      "text": "In what year did Burger King first air its \"Have It Your Way\" slogan?",
+      "answers": [
+        {
+          "text": "1974"
+        }
+      ]
+    },
+    {
+      "text": "In what year did Dairy Queen introduce the Dilly Bar?",
+      "answers": [
+        {
+          "text": "1955"
         }
       ]
     }

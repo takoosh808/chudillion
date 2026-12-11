@@ -2,27 +2,33 @@
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { dayNumber, localDay } from "@/lib/today";
-import { Sprite } from "../components/Sprite";
+import { byId } from "@/lib/menu";
+import { calMark, markText } from "@/lib/summary";
 import { beep, useSound, type Sfx } from "./sound";
 import { OrderBuilder, type Placed } from "./OrderBuilder";
+import { AuthForm } from "../components/AuthForm";
+import { logOut, setMe, useMe } from "../components/account";
+import { FeedBuddy } from "../components/Buddy";
 import { Receipt, type Line } from "./Receipt";
 import { AnswerKey } from "./AnswerKey";
-import { Counter, FxLayer, LoadingScreen, Timer, centre, useFx } from "./fx";
+import { Counter, FxLayer, LiveTimer, LoadingScreen, centre, useFx } from "./fx";
 
-type Question = { kind: "prompt" | "checkout"; number: number; text?: string; remainingMs?: number };
-type Phase = "prompt" | "stop" | "checkout" | "choice" | "order" | "done";
-type View = { day: string; step: number; phase: Phase; answered: number; tray: number; bank: number; question: Question | null };
+type Question = { kind: "prompt" | "trivia"; number: number; text?: string; remainingMs?: number };
+type Phase = "prompt" | "trivia" | "order" | "done";
+type View = { day: string; step: number; phase: Phase; answered: number; bank: number; wallet: number; question: Question | null };
 type Outcome =
-  | { kind: "prompt"; matched: string | null; tier: string | null; earned: number; timeUp: boolean }
-  | { kind: "checkout"; pass: boolean; amount: number; correct: string; late: boolean };
+  | { kind: "prompt"; matched: string | null; tier: string | null; treat: string | null; cal: number; timeUp: boolean }
+  | { kind: "trivia"; pass: boolean; amount: number; correct: string; late: boolean };
 
 const LIMIT_MS = 25_000;
-const INTRO_MS = 1_000;
-const STOPS = [3, 5, 7];
+const INTRO_MS = 700;
+const TRIVIA_AFTER = [3, 5, 7];
 
-async function fetchRun(day: string, peek = false): Promise<View | "closed"> {
+async function fetchRun(day: string, peek = false): Promise<View | "closed" | "login" | "played"> {
   const res = await fetch(`/api/run?day=${day}${peek ? "&peek=1" : ""}`, { cache: "no-store" });
   if (res.status === 404) return "closed";
+  if (res.status === 401) return "login";
+  if (res.status === 409) return "played";
   if (!res.ok) throw new Error(`run ${res.status}`);
   return res.json();
 }
@@ -38,21 +44,22 @@ const noop = () => () => {};
 // "Today" is the player's local date, so it is only computed in the browser (never at prerender).
 export function Game() {
   const day = useSyncExternalStore(noop, localDay, () => null);
-  if (!day) return <LoadingScreen label="Heating the grill" />;
-  return <Run key={day} day={day} />;
+  const { me, ready } = useMe();
+  if (!day || !ready) return <LoadingScreen label="Heating the grill" />;
+  if (!me) return <AuthForm />;
+  return <Run key={`${day}-${me.username}`} day={day} />;
 }
 
 function Run({ day }: { day: string }) {
   const [view, setView] = useState<View | null>(null);
-  const [failure, setFailure] = useState<"closed" | "offline" | null>(null);
+  const [failure, setFailure] = useState<"closed" | "played" | "offline" | null>(null);
   const [outcome, setOutcome] = useState<Outcome | null>(null);
   const [intro, setIntro] = useState<{ big: string; small: string } | null>(null);
-  const [lines, setLines] = useState<Line[]>(() => load(`mcd-lines-${day}`, []));
-  const [placed, setPlaced] = useState<Placed | null>(() => load(`mcd-order-${day}`, null));
+  const [lines, setLines] = useState<Line[]>(() => load(`fl-lines-${day}`, []));
+  const [placed, setPlaced] = useState<Placed | null>(() => load(`fl-order-${day}`, null));
   const [typed, setTyped] = useState("");
   const [misses, setMisses] = useState<string[]>([]);
   const [busy, setBusy] = useState(false);
-  const [msLeft, setMsLeft] = useState(LIMIT_MS);
   // The question on screen. The server state moves on as soon as a question ends,
   // but the result screen should keep showing the question that was just answered.
   const [shown, setShown] = useState<Question | null>(null);
@@ -65,7 +72,6 @@ function Run({ day }: { day: string }) {
   const bankEl = useRef<HTMLDivElement>(null);
   const deadline = useRef(0);
   const ending = useRef(false); // the current question already ended (answer or timeout in flight)
-  const lastTick = useRef(0);
 
   const sfx = useCallback((s: Sfx) => { if (sound) beep(s); }, [sound]);
 
@@ -74,25 +80,28 @@ function Run({ day }: { day: string }) {
     if (v.question?.remainingMs !== undefined) {
       setShown(v.question);
       deadline.current = performance.now() + v.question.remainingMs;
-      setMsLeft(v.question.remainingMs);
       ending.current = false;
     }
   }, []);
 
-  const fail = useCallback((e: unknown) => setFailure(e === "closed" ? "closed" : "offline"), []);
+  // Every fetchRun outcome that isn't a View ends up here: "login" sends the player back to the sign-in screen.
+  const fail = useCallback((e: unknown) => {
+    if (e === "login") return setMe(null);
+    setFailure(e === "closed" || e === "played" ? e : "offline");
+  }, []);
 
   // Opens the current question on the server (starting its timer) after a short round intro.
   const enter = useCallback((v: View) => {
     if (!v.question || v.question.text) return adopt(v);
     const q = v.question;
-    setIntro(q.kind === "prompt" ? { big: `Round ${q.number}`, small: "of 7" } : { big: "Checkout!", small: "one shot" });
+    setIntro(q.kind === "prompt" ? { big: `Round ${q.number}`, small: "of 7" } : { big: "Trivia!", small: "one shot, for cash" });
     setTimeout(() => {
-      fetchRun(day).then((r) => { if (r === "closed") fail(r); else adopt(r); setIntro(null); }, fail);
+      fetchRun(day).then((r) => { if (typeof r === "string") fail(r); else adopt(r); setIntro(null); }, fail);
     }, INTRO_MS);
   }, [day, adopt, fail]);
 
   useEffect(() => {
-    fetchRun(day, true).then((r) => (r === "closed" ? fail(r) : enter(r)), fail);
+    fetchRun(day, true).then((r) => (typeof r === "string" ? fail(r) : enter(r)), fail);
   }, [day, enter, fail]);
 
   const act = useCallback(async (action: string, value?: string) => {
@@ -105,6 +114,7 @@ function Run({ day }: { day: string }) {
         body: JSON.stringify({ day, step: view.step, action, value }),
       });
       const data = await res.json();
+      if (res.status === 401) { setMe(null); return null; }
       if (res.status === 409 && data.state) { adopt(data.state); return null; } // another tab moved on
       if (!res.ok) throw new Error();
       adopt(data.state);
@@ -118,7 +128,7 @@ function Run({ day }: { day: string }) {
   }, [view, day, adopt]);
 
   const addLine = useCallback((line: Line) =>
-    setLines((prev) => { const next = [...prev, line]; save(`mcd-lines-${day}`, next); return next; }), [day]);
+    setLines((prev) => { const next = [...prev, line]; save(`fl-lines-${day}`, next); return next; }), [day]);
 
   const bump = () => setShake((n) => n + 1);
 
@@ -128,7 +138,7 @@ function Run({ day }: { day: string }) {
     if (!value || busy || ending.current) return;
     const r = await act("guess", value);
     if (!r) return;
-    const res = r as { done: boolean; matched: string | null; tier: string | null; earned: number; late: boolean };
+    const res = r as { done: boolean; matched: string | null; tier: string | null; treat: string | null; cal: number; late: boolean };
     if (!res.done) {
       // Wrong: keep the prompt open, knock a second off, clear the box for the next try.
       setMisses((m) => [...m, value]);
@@ -140,16 +150,16 @@ function Run({ day }: { day: string }) {
       return;
     }
     ending.current = true;
-    finishPrompt({ matched: res.matched, tier: res.tier, earned: res.earned, timeUp: res.late });
+    finishPrompt({ matched: res.matched, tier: res.tier, treat: res.treat, cal: res.cal, timeUp: res.late });
   };
 
-  const finishPrompt = (o: { matched: string | null; tier: string | null; earned: number; timeUp: boolean }) => {
+  const finishPrompt = (o: { matched: string | null; tier: string | null; treat: string | null; cal: number; timeUp: boolean }) => {
     setOutcome({ kind: "prompt", ...o });
-    addLine({ kind: "prompt", text: o.matched ?? "Time's up", earned: o.earned, golden: o.tier === "Golden", guesses: misses.length + (o.matched ? 1 : 0) });
-    if (o.earned > 0) {
-      const golden = o.tier === "Golden";
-      fx.add({ kind: "stamp", text: `${o.tier}!`, tone: golden ? "gold" : "good" });
-      fx.add({ kind: "coins", from: centre(input.current), to: centre(trayEl.current), n: Math.min(8, o.earned) });
+    const golden = o.tier === "Golden";
+    addLine({ kind: "prompt", text: o.matched ?? "Time's up", cal: o.cal, treat: o.treat, golden, guesses: misses.length + (o.matched ? 1 : 0) });
+    if (o.cal > 0) {
+      fx.add({ kind: "stamp", text: `${o.cal} cal!`, tone: golden ? "gold" : "good" });
+      fx.add({ kind: "coins", from: centre(input.current), to: centre(trayEl.current), n: Math.max(1, Math.min(8, Math.round(o.cal / 25))) });
       if (golden) { fx.add({ kind: "stars" }); fx.add({ kind: "flash", tone: "gold" }); }
       sfx(golden ? "golden" : "good");
     } else {
@@ -159,20 +169,20 @@ function Run({ day }: { day: string }) {
     }
   };
 
-  const checkout = async (value: string) => {
+  const trivia = async (value: string) => {
     if (busy || ending.current) return;
     ending.current = true;
-    const r = await act("checkout", value);
+    const r = await act("trivia", value);
     if (!r) return;
     const res = r as { pass: boolean; amount: number; correct: string; late: boolean };
-    setOutcome({ kind: "checkout", ...res });
-    addLine({ kind: "checkout", amount: res.amount, pass: res.pass });
+    setOutcome({ kind: "trivia", ...res });
+    addLine({ kind: "trivia", amount: res.amount, pass: res.pass });
     if (res.pass) {
-      fx.add({ kind: "stamp", text: "Ka-ching!", tone: "gold" });
-      fx.add({ kind: "coins", from: centre(trayEl.current), to: centre(bankEl.current), n: 8 });
+      fx.add({ kind: "stamp", text: `+$${res.amount}`, tone: "gold" });
+      fx.add({ kind: "coins", from: centre(input.current), to: centre(bankEl.current), n: 8 });
       sfx("kaching");
     } else {
-      fx.add({ kind: "stamp", text: "Tray dropped", tone: "bad" });
+      fx.add({ kind: "stamp", text: "Nope!", tone: "bad" });
       fx.add({ kind: "flash", tone: "bad" });
       bump();
       sfx("drop");
@@ -182,27 +192,16 @@ function Run({ day }: { day: string }) {
   const timeUp = useCallback(async () => {
     if (!view?.question || ending.current) return;
     ending.current = true;
-    if (view.question.kind === "checkout") {
-      ending.current = false; // let checkout() claim it
-      return checkout("");
+    if (view.question.kind === "trivia") {
+      ending.current = false; // let trivia() claim it
+      return trivia("");
     }
     const r = await act("timeout");
-    if (r) finishPrompt({ matched: null, tier: null, earned: 0, timeUp: true });
+    if (r) finishPrompt({ matched: null, tier: null, treat: null, cal: 0, timeUp: true });
   }, [view, act]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // Countdown for display only; the server decides what was on time.
   const live = !!view?.question?.text && !outcome && !intro;
-  useEffect(() => {
-    if (!live) return;
-    const id = setInterval(() => {
-      const left = Math.max(0, deadline.current - performance.now());
-      setMsLeft(left);
-      const s = Math.ceil(left / 1000);
-      if (s <= 5 && s > 0 && s !== lastTick.current) { lastTick.current = s; sfx("tick"); }
-      if (left === 0) timeUp();
-    }, 100);
-    return () => clearInterval(id);
-  }, [live, timeUp, sfx]);
+  const tick = useCallback(() => sfx("tick"), [sfx]);
 
   // ---- Moving on -------------------------------------------------------------------------------
   const next = () => {
@@ -214,24 +213,12 @@ function Run({ day }: { day: string }) {
     if (view) enter({ ...view, question: view.question && { kind: view.question.kind, number: view.question.number } });
   };
 
-  const choose = async (action: "cashout" | "skip" | "orderNow" | "keepGoing") => {
-    sfx("select");
-    const r = await act(action);
-    if (!r) return;
-    if (action === "keepGoing") {
-      const k = r as { kept: number; atRisk: number };
-      addLine({ kind: "keep", kept: k.kept, atRisk: k.atRisk });
-      fx.add({ kind: "coins", from: centre(bankEl.current), to: centre(trayEl.current), n: 6 });
-    }
-    // The state now points at the next question (unopened) or at ordering.
-    fetchRun(day, true).then((v) => (v === "closed" ? fail(v) : enter(v)), fail);
-  };
-
   // ---- Screens ---------------------------------------------------------------------------------
   if (failure === "closed") return <Notice title="Kitchen closed">Today&apos;s questions aren&apos;t ready yet. Check back soon.</Notice>;
+  if (failure === "played") return <Notice title="Already served">You already played today. Your cash and Buddy are saved. Come back tomorrow.</Notice>;
   if (failure === "offline") return (
     <Notice title="Connection lost">
-      Your progress is saved on the server. <button className="btn" onClick={() => { setFailure(null); fetchRun(day, true).then((v) => (v === "closed" ? fail(v) : enter(v)), fail); }}>Try again</button>
+      Your progress is saved on the server. <button className="btn" onClick={() => { setFailure(null); fetchRun(day, true).then((v) => (typeof v === "string" ? fail(v) : enter(v)), fail); }}>Try again</button>
     </Notice>
   );
   if (!view) return <LoadingScreen label="Heating the grill" />;
@@ -242,16 +229,16 @@ function Run({ day }: { day: string }) {
   const hud = (
     <header className="hud">
       <div className="hud-box tray" ref={trayEl}>
-        <span className="label">Tray</span>
-        <span className="amount"><Counter value={view.tray} /></span>
+        <span className="label">Treats</span>
+        <span className="amount"><Counter value={lines.reduce((sum, l) => sum + (l.kind === "prompt" ? l.cal : 0), 0)} prefix="" /> cal</span>
       </div>
       <div className="hud-box" ref={bankEl}>
-        <span className="label">Banked</span>
-        <span className="amount bank"><Counter value={view.bank} /></span>
+        <span className="label">Cash</span>
+        <span className="amount bank"><Counter value={view.wallet + view.bank} /></span>
       </div>
       <div className="hud-box pips" aria-label={`${view.answered} of 7 answered`}>
         {Array.from({ length: 7 }, (_, i) => (
-          <span key={i} className={`pip${i < view.answered ? " done" : ""}${i === view.answered && view.phase === "prompt" ? " now" : ""}${STOPS.includes(i + 1) ? " stop" : ""}`} />
+          <span key={i} className={`pip${i < view.answered ? " done" : ""}${i === view.answered && view.phase === "prompt" ? " now" : ""}${TRIVIA_AFTER.includes(i + 1) ? " stop" : ""}`} />
         ))}
         <button className="icon-btn" onClick={toggleSound} aria-pressed={sound} aria-label="Sound">{sound ? "♪ on" : "♪ off"}</button>
       </div>
@@ -259,46 +246,20 @@ function Run({ day }: { day: string }) {
   );
 
   let stage: React.ReactNode;
-  if (phase === "stop") {
-    stage = (
-      <section className="panel stop screen-in">
-        <div className="bob"><Sprite name="register" size={72} /></div>
-        <h2 className="display">Checkout stop</h2>
-        <p>Your tray holds</p>
-        <p className="big-money"><Counter value={view.tray} /></p>
-        <p>Answer one fact question to bank it. Miss, and the tray hits the floor.</p>
-        <div className="choices">
-          <button className="btn" disabled={busy} onClick={() => choose("cashout")}>Check out</button>
-          <button className="btn secondary" disabled={busy} onClick={() => choose("skip")}>Keep playing</button>
-        </div>
-      </section>
-    );
-  } else if (phase === "choice") {
-    const kept = Math.floor(view.bank * 0.2);
-    stage = (
-      <section className="panel stop screen-in">
-        <h2 className="display">You banked ${view.bank}!</h2>
-        <p>Order now with all of it, or keep going for more. Keep going and only ${kept} stays safe; ${view.bank - kept} goes back on your tray.</p>
-        <div className="choices">
-          <button className="btn" disabled={busy} onClick={() => choose("orderNow")}>Order now (${view.bank})</button>
-          <button className="btn secondary" disabled={busy} onClick={() => choose("keepGoing")}>Keep going</button>
-        </div>
-      </section>
-    );
-  } else if (phase === "order") {
-    stage = <OrderBuilder day={day} bank={view.bank} onPlaced={(p) => { save(`mcd-order-${day}`, p); setPlaced(p); sfx("kaching"); fetchRun(day, true).then((v) => (v === "closed" ? fail(v) : adopt(v)), fail); }} />;
+  if (phase === "order") {
+    stage = <OrderBuilder day={day} bank={view.bank} onPlaced={(p) => { save(`fl-order-${day}`, p); setPlaced(p); sfx("kaching"); fetchRun(day, true).then((v) => (typeof v === "string" ? fail(v) : adopt(v)), fail); }} />;
   } else if (phase === "done") {
     return <Done day={day} lines={lines} bank={view.bank} placed={placed} />;
   } else {
     stage = (
       <section className="panel ticket">
         <p className="kicker">
-          {q?.kind === "checkout"
-            ? `Checkout question: $${outcome?.kind === "checkout" ? outcome.amount : view.tray} on the line`
+          {q?.kind === "trivia"
+            ? `Trivia question ${q.number} of 3: $5 if you get it right`
             : `Question ${q?.number ?? view.answered} of 7`}
         </p>
         <p className="question">{q?.text ?? (outcome ? "" : "…")}</p>
-        {!outcome && q?.text && <div ref={timerEl}><Timer msLeft={msLeft} limitMs={LIMIT_MS} /></div>}
+        {live && <div ref={timerEl}><LiveTimer deadline={deadline} limitMs={LIMIT_MS} onExpire={timeUp} onTick={tick} /></div>}
         {!outcome && misses.length > 0 && (
           <ul className="misses" aria-label="Wrong guesses">{misses.map((m, i) => <li key={i}>{m}</li>)}</ul>
         )}
@@ -308,7 +269,7 @@ function Run({ day }: { day: string }) {
           onSubmit={(e) => {
             e.preventDefault();
             if (outcome) next();
-            else if (q?.kind === "checkout") checkout(typed.trim());
+            else if (q?.kind === "trivia") trivia(typed.trim());
             else guess();
           }}
         >
@@ -317,7 +278,7 @@ function Run({ day }: { day: string }) {
             id="answer" ref={input} value={typed} onChange={(e) => setTyped(e.target.value)}
             readOnly={!!outcome || !live} autoFocus maxLength={80}
             autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false} enterKeyHint={outcome ? "next" : "go"}
-            placeholder={outcome ? "" : q?.kind === "checkout" ? "One shot" : "Type a guess"}
+            placeholder={outcome ? "" : q?.kind === "trivia" ? "One shot" : "Type a guess"}
           />
           <button className="btn" disabled={busy || (!outcome && !live)}>{outcome ? "Next ▶" : "Go"}</button>
         </form>
@@ -330,7 +291,7 @@ function Run({ day }: { day: string }) {
     <div className={`game${shake ? (shake % 2 ? " shake-a" : " shake-b") : ""}`}>
       {hud}
       <div className="game-main">{stage}</div>
-      <aside className="game-side"><Receipt day={day} lines={lines} tray={view.tray} /></aside>
+      <aside className="game-side"><Receipt day={day} lines={lines} /></aside>
       {intro && (
         <div className="intro" role="status">
           <span className="display">{intro.big}</span>
@@ -338,20 +299,20 @@ function Run({ day }: { day: string }) {
         </div>
       )}
       <FxLayer list={fx.list} />
-      <p className="sr-only" aria-live="assertive">{live && (Math.ceil(msLeft / 1000) === 10 || Math.ceil(msLeft / 1000) === 5) ? `${Math.ceil(msLeft / 1000)} seconds left` : ""}</p>
     </div>
   );
 }
 
 function OutcomeView({ o }: { o: Outcome }) {
   if (o.kind === "prompt") {
-    if (o.earned > 0) return <p className="verdict good" role="status">{o.matched}: {o.tier}, +${o.earned}</p>;
-    return <p className="verdict bad" role="status">Time&apos;s up. $0 this round. The full answer list unlocks at the end.</p>;
+    const treat = o.treat ? byId.get(o.treat) : null;
+    if (treat) return <p className="verdict good" role="status">{o.matched}: {o.tier}! You got a {treat.name} (+{treat.cal} cal)</p>;
+    return <p className="verdict bad" role="status">Time&apos;s up. No treat this round. The full answer list unlocks at the end.</p>;
   }
-  if (o.pass) return <p className="verdict good" role="status">Correct! ${o.amount} is banked and safe.</p>;
+  if (o.pass) return <p className="verdict good" role="status">Correct! +${o.amount} for the shop.</p>;
   return (
     <p className="verdict bad" role="status">
-      {o.late ? "Right answer, but time ran out first." : `The answer was ${o.correct}.`} Your ${o.amount} tray is gone.
+      {o.late ? "Right answer, but time ran out first." : `The answer was ${o.correct}.`} No cash this time.
     </p>
   );
 }
@@ -359,7 +320,7 @@ function OutcomeView({ o }: { o: Outcome }) {
 function Done({ day, lines, bank, placed }: { day: string; lines: Line[]; bank: number; placed: Placed | null }) {
   const [shared, setShared] = useState("");
   const share = async () => {
-    const text = shareText(day, lines, bank, placed);
+    const text = shareText(day, lines, bank);
     try {
       if (navigator.share) await navigator.share({ text });
       else { await navigator.clipboard.writeText(text); setShared("Copied! Paste it anywhere."); }
@@ -369,20 +330,19 @@ function Done({ day, lines, bank, placed }: { day: string; lines: Line[]; bank: 
     <div className="done screen-in">
       <h1 className="display done-title">Order up!</h1>
       <Receipt day={day} lines={lines} placed={placed} printing />
+      {placed && <FeedBuddy day={day} ids={placed.ids} weightBefore={placed.weightBefore} />}
       <button className="btn big" onClick={share}>Share my receipt</button>
       <p className="wall-note" role="status">{shared}</p>
       <AnswerKey day={day} />
-      <nav className="link-row"><Link className="btn secondary" href="/wall">See the Wall</Link><Link href="/">Home</Link></nav>
+      <nav className="link-row"><Link className="btn secondary" href="/wall">See the Wall</Link><Link href="/">Home</Link><button className="link-btn" onClick={logOut}>Log out</button></nav>
     </div>
   );
 }
 
-function shareText(day: string, lines: Line[], bank: number, placed: Placed | null) {
-  const marks = lines.map((l) =>
-    l.kind === "checkout" ? (l.pass ? "💰" : "💸") : l.kind === "keep" ? "➡️" : l.golden ? "🌟" : l.earned >= 4 ? "🍔" : l.earned >= 2 ? "🍟" : l.earned === 1 ? "🥤" : "⬛",
-  ).join("");
-  const order = placed ? `\nOrdered ${placed.names.length ? placed.names.join(", ") : "a cup of water"}` : "";
-  return `Flippin #${dayNumber(day)}\n${marks}\nBanked $${bank}${order}\n${location.origin}`;
+function shareText(day: string, lines: Line[], bank: number) {
+  const marks = markText(lines.map((l) => (l.kind === "trivia" ? (l.pass ? "$" : "x") : calMark(l.cal, l.golden))));
+  const cal = lines.reduce((sum, l) => sum + (l.kind === "prompt" ? l.cal : 0), 0);
+  return `Flipillion #${dayNumber(day)}\n${marks}\n${cal} cal of treats, $${bank} earned\n${location.origin}`;
 }
 
 function Notice({ title, children }: { title: string; children: React.ReactNode }) {

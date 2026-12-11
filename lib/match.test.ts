@@ -26,3 +26,10 @@ test("rejects empty and unrelated answers", () => {
   assert.equal(matchAnswer("   ", answers), null);
   assert.equal(matchAnswer("whopper", answers), null);
 });
+
+test("a trailing product word doesn't make a right answer wrong", () => {
+  const flavors = [{ text: "Enchanted Oreo" }, { text: "Mint Oreo" }];
+  assert.equal(matchAnswer("enchanted oreo blizzard", flavors)?.text, "Enchanted Oreo");
+  assert.equal(matchAnswer("Mint Oreo Blizzard", flavors)?.text, "Mint Oreo");
+  assert.equal(matchAnswer("blizzard", flavors), null);
+});

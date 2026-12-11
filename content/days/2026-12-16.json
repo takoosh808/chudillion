@@ -1,529 +1,648 @@
 {
   "prompts": [
     {
-      "text": "Name a condiment or topping used on a U.S. McDonald's burger or sandwich (current or past)",
+      "text": "Name a breakfast item Burger King has sold in the U.S. (current or past)",
       "answers": [
         {
-          "text": "Ketchup",
+          "text": "Croissan'wich",
           "aliases": [
-            "catsup"
+            "Croissanwich"
           ],
           "tier": 1
         },
         {
-          "text": "Mustard",
-          "tier": 1
-        },
-        {
-          "text": "Pickles",
-          "aliases": [
-            "pickle"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Onions",
-          "aliases": [
-            "onion"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Lettuce",
-          "tier": 1
-        },
-        {
-          "text": "Cheese",
-          "aliases": [
-            "american cheese"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Big Mac Sauce",
-          "aliases": [
-            "special sauce",
-            "mac sauce"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Tartar Sauce",
-          "aliases": [
-            "tartar"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Mayonnaise",
-          "aliases": [
-            "mayo"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Tomato",
-          "aliases": [
-            "tomatoes"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Bacon",
-          "tier": 2
-        },
-        {
-          "text": "Shredded Lettuce",
+          "text": "Fully Loaded Croissan'wich",
           "tier": 3
         },
         {
-          "text": "Slivered Onions",
+          "text": "Double Croissan'wich",
           "tier": 3
         },
         {
-          "text": "Barbecue Sauce",
+          "text": "French Toast Sticks",
+          "tier": 1
+        },
+        {
+          "text": "Hash Browns",
+          "tier": 1
+        },
+        {
+          "text": "Egg-Normous Burrito",
           "aliases": [
-            "bbq sauce"
+            "Eggnormous Burrito"
           ],
           "tier": 3
         },
         {
-          "text": "Grilled Onions",
+          "text": "Breakfast Burrito Jr.",
           "tier": 3
         },
         {
-          "text": "Pepper Jack Cheese",
-          "aliases": [
-            "pepper jack"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Arch Sauce",
+          "text": "Fully Loaded Biscuit",
           "tier": 4
         },
         {
-          "text": "Guacamole",
+          "text": "Sausage, Egg & Cheese Biscuit",
+          "aliases": [
+            "Sausage Egg and Cheese Biscuit"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Bacon, Egg & Cheese Biscuit",
+          "aliases": [
+            "Bacon Egg and Cheese Biscuit"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Ham, Egg & Cheese Biscuit",
+          "aliases": [
+            "Ham Egg and Cheese Biscuit"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Pancake Platter",
+          "aliases": [
+            "Pancakes"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Oatmeal",
           "tier": 4
+        },
+        {
+          "text": "Cini-Minis",
+          "tier": 4
+        },
+        {
+          "text": "Enormous Omelet Sandwich",
+          "tier": 5
         }
       ],
-      "golden": "Slivered Onions"
+      "golden": "Enormous Omelet Sandwich"
     },
     {
-      "text": "Name a seasonal or recurring limited-time item or promotion at U.S. McDonald's (current or past)",
+      "text": "Name a milkshake flavor Steak 'n Shake has sold in the U.S. (current or past)",
       "answers": [
         {
-          "text": "McRib",
+          "text": "Vanilla",
           "tier": 1
         },
         {
-          "text": "Shamrock Shake",
-          "tier": 1
-        },
-        {
-          "text": "McDonald's Monopoly",
-          "aliases": [
-            "monopoly"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Holiday Pie",
-          "tier": 2
-        },
-        {
-          "text": "Spicy Chicken McNuggets",
-          "aliases": [
-            "spicy mcnuggets"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Boo Buckets",
-          "aliases": [
-            "boo bucket",
-            "halloween pails"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Szechuan Sauce",
-          "aliases": [
-            "szechuan"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Oreo Shamrock McFlurry",
-          "aliases": [
-            "shamrock mcflurry"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Peppermint Mocha",
-          "tier": 3
-        },
-        {
-          "text": "Pumpkin & Crème Pie",
-          "aliases": [
-            "pumpkin and creme pie",
-            "pumpkin pie"
-          ],
-          "tier": 4
-        },
-        {
-          "text": "Mariah Menu",
-          "aliases": [
-            "mariah carey menu"
-          ],
-          "tier": 4
-        },
-        {
-          "text": "Eggnog Shake",
-          "tier": 4
-        }
-      ],
-      "golden": "Boo Buckets"
-    },
-    {
-      "text": "Name a celebrity, artist, or brand that got its own named meal, menu, or box at U.S. McDonald's since 2020",
-      "answers": [
-        {
-          "text": "Travis Scott",
-          "tier": 1
-        },
-        {
-          "text": "BTS",
-          "tier": 1
-        },
-        {
-          "text": "J Balvin",
-          "aliases": [
-            "jbalvin"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Saweetie",
-          "tier": 2
-        },
-        {
-          "text": "Mariah Carey",
-          "aliases": [
-            "mariah"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Cardi B and Offset",
-          "aliases": [
-            "cardi b",
-            "offset",
-            "cardi b & offset"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Cactus Plant Flea Market",
-          "aliases": [
-            "cpfm"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "A Minecraft Movie",
-          "aliases": [
-            "minecraft",
-            "minecraft movie"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Kerwin Frost",
-          "tier": 4
-        }
-      ],
-      "golden": "Kerwin Frost"
-    },
-    {
-      "text": "Name a famous person who worked at McDonald's before becoming famous",
-      "answers": [
-        {
-          "text": "Jeff Bezos",
-          "aliases": [
-            "bezos"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Jay Leno",
-          "aliases": [
-            "leno"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Shania Twain",
-          "tier": 2
-        },
-        {
-          "text": "Pink",
-          "tier": 2
-        },
-        {
-          "text": "Sharon Stone",
-          "tier": 2
-        },
-        {
-          "text": "Rachel McAdams",
-          "aliases": [
-            "mcadams"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "James Franco",
-          "tier": 3
-        },
-        {
-          "text": "Andie MacDowell",
-          "tier": 3
-        },
-        {
-          "text": "Macy Gray",
-          "tier": 3
-        }
-      ],
-      "golden": "Rachel McAdams"
-    },
-    {
-      "text": "Name a U.S. McDonald's value menu or value-deal program (current or past)",
-      "answers": [
-        {
-          "text": "Dollar Menu",
-          "tier": 1
-        },
-        {
-          "text": "Extra Value Meal",
-          "aliases": [
-            "extra value meals",
-            "value meal"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "$5 Meal Deal",
-          "aliases": [
-            "5 dollar meal deal",
-            "five dollar meal deal"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "McValue",
-          "tier": 2
-        },
-        {
-          "text": "Dollar Menu & More",
-          "aliases": [
-            "dollar menu and more"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "$1 $2 $3 Dollar Menu",
-          "aliases": [
-            "123 dollar menu"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "McPick 2",
-          "aliases": [
-            "mcpick"
-          ],
-          "tier": 3
-        }
-      ],
-      "golden": "McPick 2"
-    },
-    {
-      "text": "Name a fruit used in a U.S. McDonald's menu item (current or past)",
-      "answers": [
-        {
-          "text": "Apple",
-          "aliases": [
-            "apples"
-          ],
+          "text": "Chocolate",
           "tier": 1
         },
         {
           "text": "Strawberry",
-          "aliases": [
-            "strawberries"
-          ],
           "tier": 1
         },
         {
           "text": "Banana",
-          "aliases": [
-            "bananas"
-          ],
           "tier": 2
         },
         {
-          "text": "Orange",
-          "aliases": [
-            "oranges"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Blueberry",
-          "aliases": [
-            "blueberries"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Mango",
-          "aliases": [
-            "mangoes"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Pineapple",
+          "text": "Cotton Candy",
           "tier": 3
         },
         {
-          "text": "Cranberry",
+          "text": "Oreo Red Velvet",
+          "tier": 5
+        },
+        {
+          "text": "Chocolate Chip Cookie Dough",
           "aliases": [
-            "cranberries"
+            "Cookie Dough"
           ],
           "tier": 3
         },
         {
-          "text": "Raisins",
+          "text": "M&M's",
           "aliases": [
-            "raisin"
+            "M&M"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Kit Kat",
+          "tier": 3
+        },
+        {
+          "text": "Snickers",
+          "tier": 3
+        },
+        {
+          "text": "Reese's Chocolate Peanut Butter",
+          "tier": 3
+        },
+        {
+          "text": "Birthday Cake",
+          "tier": 3
+        },
+        {
+          "text": "Butterfinger",
+          "tier": 3
+        },
+        {
+          "text": "Nutella",
+          "tier": 4
+        },
+        {
+          "text": "Oreo Cookies 'n Cream",
+          "aliases": [
+            "Oreo",
+            "Cookies and Cream"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Reese's Peanut Butter Cup",
+          "aliases": [
+            "Reese's"
           ],
           "tier": 3
         },
         {
-          "text": "Grape",
+          "text": "Oreo Mint Cookie",
           "aliases": [
-            "grapes"
+            "Oreo Mint"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Oreo Red Velvet"
+    },
+    {
+      "text": "Name a side dish on Culver's U.S. menu (current or past)",
+      "answers": [
+        {
+          "text": "Wisconsin Cheese Curds",
+          "aliases": [
+            "Cheese Curds"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Crinkle Cut Fries",
+          "aliases": [
+            "Fries"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Onion Rings",
+          "tier": 2
+        },
+        {
+          "text": "Pretzel Bites",
+          "tier": 3
+        },
+        {
+          "text": "Chili Cheddar Fries",
+          "aliases": [
+            "Chili Cheese Fries"
           ],
           "tier": 3
+        },
+        {
+          "text": "George's Chili",
+          "aliases": [
+            "Chili"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "George's Chili Supreme",
+          "aliases": [
+            "Chili Supreme"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Garden Side Salad",
+          "aliases": [
+            "Side Salad"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Steamed Broccoli",
+          "aliases": [
+            "Broccoli"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Mashed Potatoes & Gravy",
+          "aliases": [
+            "Mashed Potatoes"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Coleslaw",
+          "aliases": [
+            "Cole Slaw"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Broccoli Cheese Soup",
+          "tier": 5
+        }
+      ],
+      "golden": "George's Chili Supreme"
+    },
+    {
+      "text": "Name a Sonic slush flavor (U.S., current or past)",
+      "answers": [
+        {
+          "text": "Cherry Limeade",
+          "tier": 1
         },
         {
           "text": "Cherry",
-          "aliases": [
-            "cherries"
-          ],
+          "tier": 1
+        },
+        {
+          "text": "Blue Raspberry",
+          "tier": 2
+        },
+        {
+          "text": "Grape",
+          "tier": 2
+        },
+        {
+          "text": "Limeade",
+          "tier": 2
+        },
+        {
+          "text": "Lemonade",
           "tier": 3
         },
         {
-          "text": "Clementine",
+          "text": "Strawberry",
+          "tier": 2
+        },
+        {
+          "text": "Cranberry",
+          "tier": 4
+        },
+        {
+          "text": "Powerade Mountain Berry Blast",
           "aliases": [
-            "clementines",
-            "cuties",
-            "mandarin"
+            "Mountain Berry Blast"
           ],
+          "tier": 4
+        },
+        {
+          "text": "Green Apple",
           "tier": 3
         },
         {
-          "text": "Pomegranate",
+          "text": "Tropical Cream Slush",
           "tier": 4
         },
         {
-          "text": "Coconut",
+          "text": "Banana Pudding Cream Slush",
           "tier": 4
+        },
+        {
+          "text": "Strawberry Horchata Cream Slush",
+          "tier": 4,
+          "aliases": [
+            "Strawberry Horchata"
+          ]
+        },
+        {
+          "text": "Strawberry Mangonada",
+          "tier": 4,
+          "aliases": [
+            "Strawberry Mangonada Slush"
+          ]
+        },
+        {
+          "text": "Unicorn Dreams",
+          "tier": 4,
+          "aliases": [
+            "Unicorn Dreams Slush"
+          ]
         }
       ],
-      "golden": "Pomegranate"
+      "golden": "Cranberry"
     },
     {
-      "text": "Name a variant or spin-off of the Big Mac sold by McDonald's anywhere in the world (not the regular Big Mac)",
+      "text": "Name an advertising slogan used in the U.S. by Wendy's, White Castle, Steak 'n Shake, Sonic, or Carl's Jr. (current or past)",
       "answers": [
         {
-          "text": "Grand Mac",
+          "text": "Where's the Beef?",
           "tier": 1
         },
         {
-          "text": "Mac Jr.",
+          "text": "Quality Is Our Recipe",
+          "tier": 3
+        },
+        {
+          "text": "You Know When It's Real",
+          "tier": 4
+        },
+        {
+          "text": "We Got You",
+          "tier": 5
+        },
+        {
+          "text": "Square's the Beef",
+          "tier": 4
+        },
+        {
+          "text": "Buy 'Em by the Sack",
+          "tier": 3
+        },
+        {
+          "text": "What You Crave",
+          "tier": 4
+        },
+        {
+          "text": "In Sight It Must Be Right",
+          "tier": 4
+        },
+        {
+          "text": "Takhomasak",
           "aliases": [
-            "mac junior"
+            "Tak Home a Sak"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "This Is How We Sonic",
+          "tier": 3
+        },
+        {
+          "text": "Service at the Speed of Sound",
+          "tier": 4
+        },
+        {
+          "text": "If It Doesn't Get All Over the Place, It Doesn't Belong in Your Face",
+          "aliases": [
+            "If It Doesn't Get All Over the Place"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Don't Bother Me, I'm Eating",
+          "tier": 5
+        }
+      ],
+      "golden": "Takhomasak"
+    },
+    {
+      "text": "Name a U.S. state where a well-known burger chain opened its first restaurant",
+      "answers": [
+        {
+          "text": "California",
+          "tier": 1
+        },
+        {
+          "text": "Kansas",
+          "tier": 2
+        },
+        {
+          "text": "Illinois",
+          "tier": 2
+        },
+        {
+          "text": "Ohio",
+          "tier": 2
+        },
+        {
+          "text": "Wisconsin",
+          "tier": 3
+        },
+        {
+          "text": "Texas",
+          "tier": 1
+        },
+        {
+          "text": "Oklahoma",
+          "tier": 3
+        },
+        {
+          "text": "Florida",
+          "tier": 2
+        },
+        {
+          "text": "North Carolina",
+          "tier": 3
+        },
+        {
+          "text": "Virginia",
+          "tier": 3
+        },
+        {
+          "text": "New York",
+          "tier": 3
+        },
+        {
+          "text": "Tennessee",
+          "tier": 4
+        },
+        {
+          "text": "Washington",
+          "tier": 4
+        },
+        {
+          "text": "Michigan",
+          "tier": 5
+        },
+        {
+          "text": "Maryland",
+          "tier": 5
+        },
+        {
+          "text": "Indiana",
+          "tier": 5
+        },
+        {
+          "text": "Alabama",
+          "tier": 5
+        }
+      ],
+      "golden": "Maryland"
+    },
+    {
+      "text": "Name a U.S. burger chain (current or past) with \"burger\" in its name, including inside a word like Fatburger",
+      "answers": [
+        {
+          "text": "Burger King",
+          "tier": 1
+        },
+        {
+          "text": "Whataburger",
+          "tier": 1
+        },
+        {
+          "text": "In-N-Out Burger",
+          "aliases": [
+            "In-N-Out"
           ],
           "tier": 1
         },
         {
-          "text": "Chicken Big Mac",
-          "tier": 1
-        },
-        {
-          "text": "Maharaja Mac",
+          "text": "Smashburger",
           "tier": 2
         },
         {
-          "text": "Mega Mac",
+          "text": "Fatburger",
           "tier": 2
         },
         {
-          "text": "Double Big Mac",
-          "tier": 2
-        },
-        {
-          "text": "Denali Mac",
+          "text": "Burger Chef",
           "tier": 3
         },
         {
-          "text": "Chicken Maharaja Mac",
+          "text": "Wahlburgers",
           "tier": 3
         },
         {
-          "text": "Veg Maharaja Mac",
+          "text": "BurgerFi",
           "tier": 3
         },
         {
-          "text": "Giga Big Mac",
+          "text": "Umami Burger",
           "tier": 3
+        },
+        {
+          "text": "Wayback Burgers",
+          "tier": 4
+        },
+        {
+          "text": "Back Yard Burgers",
+          "tier": 3
+        },
+        {
+          "text": "Habit Burger Grill",
+          "aliases": [
+            "The Habit"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Hopdoddy Burger Bar",
+          "aliases": [
+            "Hopdoddy"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Red Robin Gourmet Burgers",
+          "aliases": [
+            "Red Robin"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Bobby's Burgers",
+          "aliases": [
+            "Bobby's Burger Palace"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Good Times Burgers & Frozen Custard",
+          "aliases": [
+            "Good Times"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Elevation Burger",
+          "tier": 5
+        },
+        {
+          "text": "Burgerville",
+          "tier": 4
+        },
+        {
+          "text": "Milo's Hamburgers",
+          "aliases": [
+            "Milo's"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Kincaid's Hamburgers",
+          "aliases": [
+            "Kincaid's"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Gino's Hamburgers",
+          "aliases": [
+            "Gino's"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Biff-Burger",
+          "tier": 5
+        },
+        {
+          "text": "Hwy 55 Burgers Shakes & Fries",
+          "aliases": [
+            "Hwy 55"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Burger Time",
+          "tier": 5
+        },
+        {
+          "text": "Burger Queen",
+          "tier": 5
+        },
+        {
+          "text": "Kewpee Hamburgers",
+          "aliases": [
+            "Kewpee"
+          ],
+          "tier": 5
         }
       ],
-      "golden": "Denali Mac"
+      "golden": "Biff-Burger"
     }
   ],
   "checkouts": [
     {
-      "text": "What is the name of McDonald's red-haired clown mascot?",
+      "text": "Carl Karcher's business began in 1941 as a cart selling what food?",
       "answers": [
         {
-          "text": "Ronald McDonald",
+          "text": "Hot dogs",
           "aliases": [
-            "ronald"
+            "Hot dog"
           ]
         }
       ]
     },
     {
-      "text": "What brand of milkshake mixer was Ray Kroc selling when he first visited the McDonald brothers?",
+      "text": "Five Guys is named for founder Jerry Murrell and how many of his sons?",
       "answers": [
         {
-          "text": "Multimixer",
+          "text": "4",
           "aliases": [
-            "multi mixer",
-            "prince castle multimixer"
+            "Four"
           ]
         }
       ]
     },
     {
-      "text": "What was the name of McDonald's original chef-hatted hamburger mascot, used before Ronald McDonald?",
+      "text": "In what year did McDonald's introduce the McChicken?",
       "answers": [
         {
-          "text": "Speedee"
+          "text": "1980"
         }
       ]
     }

@@ -1,6 +1,6 @@
-# Flippin
+# Flipillion
 
-A daily burger-joint trivia game. Each day has seven questions about burger chains, and rarer answers pay more. Money on your Tray is only yours once you pass a Checkout question. You then spend what you banked on an order and show it off on the shared Wall. It's an unofficial fan project, not affiliated with any restaurant brand.
+A daily burger-joint trivia game. Each day has seven rarity questions about burger chains: the rarer your answer, the bigger the treat (10 to 200 calories) you feed your Buddy. Three trivia questions pay cash, which you spend at the end on food or hats and shirts for your Buddy. Your order goes on the shared Wall. It's an unofficial fan project, not affiliated with any restaurant brand.
 
 The game's vocabulary is defined in [GLOSSARY.md](GLOSSARY.md).
 
@@ -16,13 +16,13 @@ npm run check:content        # validate content/days/*.json
 
 ## How it's built
 
-- **Gameplay needs no database.** Each player's run lives in an HMAC-signed cookie (`lib/session.ts`). Answers are graded on the server against `content/days/YYYY-MM-DD.json`, which is never sent to the browser. A database outage can't stop anyone from playing.
-- **The Wall is the only database feature.** It uses Supabase over its REST API (`lib/wall.ts`, schema in `supabase/schema.sql`). Reads go through `/api/wall`, which the CDN caches for 10 seconds and serves stale for up to 5 minutes. If Supabase fails, the Wall degrades without breaking the game.
+- **A run needs no database, accounts and the Wall do.** Each run lives in an HMAC-signed cookie (`lib/session.ts`) and answers are graded on the server against `content/days/YYYY-MM-DD.json`, which is never sent to the browser. Accounts (`lib/players.ts`, `lib/auth.ts`) keep the wallet and Buddy in Supabase; passwords are salted scrypt hashes, with a lockout after 5 wrong tries. There is no password reset (no emails are collected). Each account can finish a Day once, enforced in the database.
+- **The Wall and accounts use Supabase.** The Wall uses Supabase over its REST API (`lib/wall.ts`, schema in `supabase/schema.sql`). Reads go through `/api/wall`, which the CDN caches for 10 seconds and serves stale for up to 5 minutes. If Supabase fails, the Wall degrades without breaking the game.
 - **Game rules** live in the pure state machine `lib/run.ts`, and answer matching (aliases plus one-typo tolerance) in `lib/match.ts`.
 
 ## Deploying (Vercel + Supabase)
 
-1. Create a Supabase project and run `supabase/schema.sql` in its SQL editor.
+1. Create a Supabase project and run `supabase/schema.sql` in its SQL editor (it creates both the `orders` and `players` tables).
 2. In Vercel, set `RUN_SECRET`, `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY`.
 3. Add a Vercel WAF rate limit on `/api/run` and `/api/order` (per IP).
 4. Keep at least 7 days of content ahead of today. `npm run check:content` warns when it runs low.

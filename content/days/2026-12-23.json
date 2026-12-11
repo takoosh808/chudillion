@@ -1,281 +1,442 @@
 {
   "prompts": [
     {
-      "text": "Name a U.S. McDonald's menu item with \"Deluxe\" in its official name (current or past)",
+      "text": "Name a country in the Middle East, Turkey or the South Caucasus where Burger King has restaurants (as of 2026)",
       "answers": [
         {
-          "text": "Deluxe McCrispy",
-          "aliases": [
-            "deluxe crispy chicken sandwich"
-          ],
+          "text": "Saudi Arabia",
           "tier": 1
         },
         {
-          "text": "Arch Deluxe",
-          "tier": 1
-        },
-        {
-          "text": "Spicy Deluxe McCrispy",
-          "tier": 2
-        },
-        {
-          "text": "Quarter Pounder with Cheese Deluxe",
+          "text": "United Arab Emirates",
+          "tier": 1,
           "aliases": [
-            "quarter pounder deluxe"
-          ],
-          "tier": 2
+            "UAE"
+          ]
         },
         {
-          "text": "McLean Deluxe",
+          "text": "Turkey",
+          "tier": 1,
           "aliases": [
-            "mclean"
-          ],
+            "Turkiye"
+          ]
+        },
+        {
+          "text": "Kuwait",
           "tier": 2
         },
         {
-          "text": "Deluxe Breakfast",
+          "text": "Qatar",
+          "tier": 2
+        },
+        {
+          "text": "Israel",
+          "tier": 2
+        },
+        {
+          "text": "Bahrain",
           "tier": 3
+        },
+        {
+          "text": "Oman",
+          "tier": 3
+        },
+        {
+          "text": "Lebanon",
+          "tier": 3
+        },
+        {
+          "text": "Georgia",
+          "tier": 3
+        },
+        {
+          "text": "Iraq",
+          "tier": 4
+        },
+        {
+          "text": "Armenia",
+          "tier": 4
+        },
+        {
+          "text": "Azerbaijan",
+          "tier": 4
         }
       ],
-      "golden": "McLean Deluxe"
+      "golden": "Azerbaijan"
     },
     {
-      "text": "Name a U.S. McDonald's menu item with \"Biscuit\" in its official name (current or past)",
+      "text": "Name a country or territory outside Europe and the U.S. where Five Guys has restaurants (as of 2026)",
       "answers": [
         {
-          "text": "Sausage Biscuit",
+          "text": "Canada",
           "tier": 1
         },
         {
-          "text": "Bacon, Egg & Cheese Biscuit",
-          "aliases": [
-            "bacon egg and cheese biscuit"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Sausage Biscuit with Egg",
+          "text": "Australia",
           "tier": 2
         },
         {
-          "text": "McChicken Biscuit",
-          "aliases": [
-            "chicken biscuit"
-          ],
+          "text": "China",
           "tier": 2
         },
         {
-          "text": "Steak, Egg & Cheese Biscuit",
+          "text": "Hong Kong",
+          "tier": 2
+        },
+        {
+          "text": "Singapore",
+          "tier": 2
+        },
+        {
+          "text": "South Korea",
+          "tier": 2,
           "aliases": [
-            "steak egg and cheese biscuit"
-          ],
+            "Korea"
+          ]
+        },
+        {
+          "text": "Saudi Arabia",
+          "tier": 2
+        },
+        {
+          "text": "United Arab Emirates",
+          "tier": 2,
+          "aliases": [
+            "UAE"
+          ]
+        },
+        {
+          "text": "Malaysia",
           "tier": 3
         },
         {
-          "text": "Southern Style Chicken Biscuit",
-          "aliases": [
-            "southern style biscuit"
-          ],
+          "text": "Kuwait",
           "tier": 3
+        },
+        {
+          "text": "Qatar",
+          "tier": 3
+        },
+        {
+          "text": "Bahrain",
+          "tier": 4
+        },
+        {
+          "text": "Macau",
+          "tier": 4,
+          "aliases": [
+            "Macao"
+          ]
         }
       ],
-      "golden": "Southern Style Chicken Biscuit"
+      "golden": "Macau"
     },
     {
-      "text": "Name a U.S. McDonald's menu item with \"Strawberry\" in its official name (current or past)",
+      "text": "Name a country outside the U.S. where Carl's Jr. has opened restaurants (through 2025)",
       "answers": [
         {
-          "text": "Strawberry Shake",
+          "text": "Mexico",
           "tier": 1
         },
         {
-          "text": "Strawberry Banana Smoothie",
-          "tier": 1
-        },
-        {
-          "text": "Strawberry Sundae",
+          "text": "Australia",
           "tier": 2
         },
         {
-          "text": "Strawberry & Crème Pie",
-          "aliases": [
-            "strawberry and creme pie",
-            "strawberry creme pie"
-          ],
+          "text": "Japan",
           "tier": 2
         },
         {
-          "text": "Strawberry Preserves",
+          "text": "Spain",
           "tier": 3
+        },
+        {
+          "text": "United Kingdom",
+          "tier": 3,
+          "aliases": [
+            "UK",
+            "Britain",
+            "Wales"
+          ]
+        },
+        {
+          "text": "Chile",
+          "tier": 3
+        },
+        {
+          "text": "Colombia",
+          "tier": 3
+        },
+        {
+          "text": "Guatemala",
+          "tier": 4
+        },
+        {
+          "text": "Nicaragua",
+          "tier": 4
+        },
+        {
+          "text": "Cambodia",
+          "tier": 4
+        },
+        {
+          "text": "Turkey",
+          "tier": 4,
+          "aliases": [
+            "Turkiye"
+          ]
+        },
+        {
+          "text": "Russia",
+          "tier": 4
         }
       ],
-      "golden": "Strawberry & Crème Pie"
+      "golden": "Cambodia"
     },
     {
-      "text": "Name a U.S. McDonald's menu item with \"Caramel\" in its official name (current or past)",
+      "text": "Name a U.S. burger chain whose first restaurant opened in 1981 or later",
       "answers": [
         {
-          "text": "Caramel Frappé",
+          "text": "Culver's",
+          "tier": 1
+        },
+        {
+          "text": "Five Guys",
+          "tier": 1
+        },
+        {
+          "text": "Shake Shack",
+          "tier": 1
+        },
+        {
+          "text": "Smashburger",
+          "tier": 2
+        },
+        {
+          "text": "Freddy's",
+          "tier": 2,
           "aliases": [
-            "caramel frappe"
-          ],
-          "tier": 1
+            "Freddy's Frozen Custard & Steakburgers"
+          ]
         },
         {
-          "text": "Hot Caramel Sundae",
-          "tier": 1
-        },
-        {
-          "text": "Caramel Macchiato",
+          "text": "Cook Out",
           "tier": 2
         },
         {
-          "text": "Caramel Iced Coffee",
+          "text": "Checkers",
           "tier": 2
         },
         {
-          "text": "Iced Caramel Macchiato",
+          "text": "Rally's",
+          "tier": 2
+        },
+        {
+          "text": "Johnny Rockets",
+          "tier": 2
+        },
+        {
+          "text": "Wahlburgers",
           "tier": 3
         }
       ],
-      "golden": "Iced Caramel Macchiato"
+      "golden": "Wahlburgers"
     },
     {
-      "text": "Name a McDonald's menu item (any country) with \"Angus\" in its official name",
+      "text": "Name a city in the U.S. Midwest or Northeast where a U.S. burger chain opened its first location",
       "answers": [
         {
-          "text": "Angus Third Pounder",
+          "text": "Columbus",
           "tier": 1
         },
         {
-          "text": "Angus Deluxe",
-          "tier": 2
+          "text": "New York City",
+          "tier": 2,
+          "aliases": [
+            "New York",
+            "NYC",
+            "Manhattan"
+          ]
         },
         {
-          "text": "Angus Bacon & Cheese",
-          "aliases": [
-            "angus bacon and cheese"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Angus Mushroom & Swiss",
-          "aliases": [
-            "angus mushroom and swiss"
-          ],
+          "text": "Chicago",
           "tier": 3
         },
         {
-          "text": "Mighty Angus",
+          "text": "Normal",
           "tier": 3
+        },
+        {
+          "text": "Joliet",
+          "tier": 3
+        },
+        {
+          "text": "Indianapolis",
+          "tier": 3
+        },
+        {
+          "text": "Sauk City",
+          "tier": 4
+        },
+        {
+          "text": "Springfield",
+          "tier": 4
+        },
+        {
+          "text": "Levittown",
+          "tier": 4
+        },
+        {
+          "text": "Bloomington",
+          "tier": 5
+        },
+        {
+          "text": "Hingham",
+          "tier": 5
         }
       ],
-      "golden": "Angus Mushroom & Swiss"
+      "golden": "Levittown"
     },
     {
-      "text": "Name a U.S. McDonald's menu item with \"Iced\" in its official name (current or past)",
+      "text": "Name a country outside the U.S. where In-N-Out has held a pop-up event (through 2025)",
       "answers": [
         {
-          "text": "Iced Coffee",
+          "text": "Australia",
           "tier": 1
         },
         {
-          "text": "Iced Latte",
-          "tier": 1
+          "text": "United Kingdom",
+          "tier": 2,
+          "aliases": [
+            "UK",
+            "England",
+            "Britain"
+          ]
         },
         {
-          "text": "Iced Mocha",
+          "text": "Japan",
           "tier": 2
         },
         {
-          "text": "Iced Caramel Macchiato",
-          "tier": 2
+          "text": "South Korea",
+          "tier": 2,
+          "aliases": [
+            "Korea"
+          ]
         },
         {
-          "text": "Unsweetened Iced Tea",
+          "text": "Singapore",
           "tier": 3
         },
         {
-          "text": "Caramel Iced Coffee",
+          "text": "Philippines",
           "tier": 3
+        },
+        {
+          "text": "United Arab Emirates",
+          "tier": 3,
+          "aliases": [
+            "UAE",
+            "Dubai"
+          ]
+        },
+        {
+          "text": "New Zealand",
+          "tier": 3
+        },
+        {
+          "text": "Germany",
+          "tier": 4
+        },
+        {
+          "text": "China",
+          "tier": 4
         }
       ],
-      "golden": "Unsweetened Iced Tea"
+      "golden": "Germany"
     },
     {
-      "text": "Name a U.S. McDonald's menu item with \"Crispy\" in its official name (current or past)",
+      "text": "Name a country that Burger King left and later returned to",
       "answers": [
         {
-          "text": "McCrispy",
-          "aliases": [
-            "crispy chicken sandwich"
-          ],
+          "text": "France",
           "tier": 1
         },
         {
-          "text": "Spicy McCrispy",
-          "tier": 1
-        },
-        {
-          "text": "Deluxe McCrispy",
+          "text": "Japan",
           "tier": 2
         },
         {
-          "text": "Spicy Deluxe McCrispy",
-          "tier": 2
-        },
-        {
-          "text": "Premium Crispy Chicken Sandwich",
-          "tier": 2
-        },
-        {
-          "text": "Buttermilk Crispy Chicken Sandwich",
+          "text": "Israel",
           "tier": 3
         },
         {
-          "text": "Buttermilk Crispy Tenders",
+          "text": "Finland",
           "tier": 3
         },
         {
-          "text": "Premium Crispy Chicken Club",
-          "tier": 3
+          "text": "Indonesia",
+          "tier": 4
+        },
+        {
+          "text": "Poland",
+          "tier": 4
+        },
+        {
+          "text": "Oman",
+          "tier": 4
+        },
+        {
+          "text": "Costa Rica",
+          "tier": 4
+        },
+        {
+          "text": "Slovenia",
+          "tier": 5
+        },
+        {
+          "text": "Cyprus",
+          "tier": 5
+        },
+        {
+          "text": "Nicaragua",
+          "tier": 5
         }
       ],
-      "golden": "Buttermilk Crispy Tenders"
+      "golden": "Slovenia"
     }
   ],
   "checkouts": [
     {
-      "text": "What are McDonald's bite-size breaded chicken pieces, sold in boxes of 4, 6, 10 and more, called?",
+      "text": "What is the name of Culver's signature burger?",
       "answers": [
         {
-          "text": "Chicken McNuggets",
+          "text": "ButterBurger",
           "aliases": [
-            "mcnuggets",
-            "nuggets"
+            "Butter Burger"
           ]
         }
       ]
     },
     {
-      "text": "Who directed and starred in the 2004 McDonald's documentary \"Super Size Me\"?",
+      "text": "How many free burger toppings does Five Guys offer?",
       "answers": [
         {
-          "text": "Morgan Spurlock",
+          "text": "15",
           "aliases": [
-            "spurlock"
+            "Fifteen"
           ]
         }
       ]
     },
     {
-      "text": "How much did Ray Kroc pay to buy out the McDonald brothers in 1961?",
+      "text": "Johnny Rockets' first restaurant opened in 1986 on which Los Angeles street?",
       "answers": [
         {
-          "text": "$2.7 million",
+          "text": "Melrose Avenue",
           "aliases": [
-            "2700000",
-            "2.7m"
+            "Melrose",
+            "Melrose Ave"
           ]
         }
       ]

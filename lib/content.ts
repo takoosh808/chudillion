@@ -5,11 +5,11 @@ import type { Acceptable } from "./match";
 
 export type Answer = Acceptable & { tier: 1 | 2 | 3 | 4 | 5 };
 export type Prompt = { text: string; answers: Answer[]; golden: string };
+// "Checkouts" in the day files are the Trivia Questions.
 export type Checkout = { text: string; answers: Acceptable[] };
 export type DayContent = { prompts: Prompt[]; checkouts: Checkout[] };
 
-export const GOLDEN_VALUE = 10;
-export const TIER_NAMES = ["", "Dollar Item", "Small Meal", "Medium Meal", "Large Meal", "Extra Value Meal"];
+export const TIER_NAMES = ["", "Crumb", "Snack", "Side", "Main", "Feast"];
 
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
 const utcDate = (ms: number) => new Date(ms).toISOString().slice(0, 10);
@@ -28,9 +28,6 @@ export async function loadDay(day: string): Promise<DayContent | null> {
     return null;
   }
 }
-
-export const valueOf = (prompt: Prompt, answer: Answer) =>
-  answer.text === prompt.golden ? GOLDEN_VALUE : answer.tier;
 
 export const tierName = (prompt: Prompt, answer: Answer) =>
   answer.text === prompt.golden ? "Golden" : TIER_NAMES[answer.tier];

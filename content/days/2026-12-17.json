@@ -1,542 +1,483 @@
 {
   "prompts": [
     {
-      "text": "Name a vegetable used in a U.S. McDonald's menu item (current or past)",
+      "text": "Name a U.S. burger chain (current or defunct) whose first location opened in 1960 or later",
       "answers": [
         {
-          "text": "Potato",
-          "aliases": [
-            "potatoes"
-          ],
+          "text": "Wendy's",
           "tier": 1
         },
         {
-          "text": "Lettuce",
+          "text": "Hardee's",
+          "tier": 2
+        },
+        {
+          "text": "Culver's",
           "tier": 1
         },
         {
-          "text": "Onion",
-          "aliases": [
-            "onions"
-          ],
+          "text": "Five Guys",
           "tier": 1
         },
         {
-          "text": "Pickle",
+          "text": "Shake Shack",
+          "tier": 1
+        },
+        {
+          "text": "Freddy's",
           "aliases": [
-            "pickles",
-            "cucumber",
-            "cucumbers"
+            "Freddy's Frozen Custard & Steakburgers"
           ],
           "tier": 2
         },
         {
-          "text": "Tomato",
-          "aliases": [
-            "tomatoes"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Carrot",
-          "aliases": [
-            "carrots"
-          ],
+          "text": "Johnny Rockets",
           "tier": 3
         },
         {
-          "text": "Spinach",
-          "tier": 3
-        },
-        {
-          "text": "Corn",
-          "tier": 3
-        },
-        {
-          "text": "Black Beans",
-          "aliases": [
-            "beans"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Jalapeño",
-          "aliases": [
-            "jalapeno",
-            "jalapenos"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Green Chile",
-          "aliases": [
-            "chile"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Kale",
+          "text": "Umami Burger",
           "tier": 4
         },
         {
-          "text": "Cabbage",
+          "text": "Fuddruckers",
+          "tier": 3
+        },
+        {
+          "text": "Red Barn",
+          "tier": 5
+        }
+      ],
+      "golden": "Red Barn"
+    },
+    {
+      "text": "Name a chicken sandwich sold in the U.S. by Wendy's, Culver's, or Shake Shack (current or past)",
+      "answers": [
+        {
+          "text": "Classic Chicken Sandwich",
+          "aliases": [
+            "Homestyle Chicken Sandwich"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Spicy Chicken Sandwich",
+          "aliases": [
+            "Spicy Chicken"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Asiago Ranch Classic Chicken Club",
+          "aliases": [
+            "Asiago Ranch Chicken Club"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Crispy Chicken BLT",
+          "tier": 3
+        },
+        {
+          "text": "Grilled Chicken Sandwich",
+          "tier": 2
+        },
+        {
+          "text": "Hot Honey Chicken Sandwich",
+          "tier": 3
+        },
+        {
+          "text": "4-Alarm Spicy Chicken Sandwich",
+          "aliases": [
+            "Four Alarm Spicy Chicken"
+          ],
           "tier": 4
+        },
+        {
+          "text": "Chicken Cordon Bleu",
+          "tier": 4
+        },
+        {
+          "text": "Wild Mountain Chicken Sandwich",
+          "tier": 5
+        },
+        {
+          "text": "Crispy Chicken Sandwich",
+          "tier": 2
+        },
+        {
+          "text": "Spicy Crispy Chicken Sandwich",
+          "tier": 3
+        },
+        {
+          "text": "Chick'n Shack",
+          "aliases": [
+            "Chicken Shack"
+          ],
+          "tier": 2
         }
       ],
-      "golden": "Kale"
+      "golden": "Wild Mountain Chicken Sandwich"
     },
     {
-      "text": "Name a movie that had a U.S. McDonald's Happy Meal tie-in",
+      "text": "Name a breakfast item Sonic or Whataburger has sold in the U.S. (current or past)",
       "answers": [
         {
-          "text": "Toy Story 2",
-          "tier": 1
-        },
-        {
-          "text": "Shrek",
-          "tier": 1
-        },
-        {
-          "text": "Minions",
-          "tier": 1
-        },
-        {
-          "text": "Despicable Me",
-          "tier": 1
-        },
-        {
-          "text": "101 Dalmatians",
-          "tier": 2
-        },
-        {
-          "text": "Finding Nemo",
-          "tier": 2
-        },
-        {
-          "text": "The Incredibles",
+          "text": "SuperSONIC Breakfast Burrito",
           "aliases": [
-            "incredibles"
+            "Supersonic Burrito"
           ],
           "tier": 2
         },
         {
-          "text": "Monsters, Inc.",
-          "tier": 2
-        },
-        {
-          "text": "Space Jam",
-          "tier": 2
-        },
-        {
-          "text": "A Bug's Life",
+          "text": "Ultimate Meat & Cheese Breakfast Burrito",
           "aliases": [
-            "bugs life"
+            "Ultimate Meat and Cheese Breakfast Burrito"
           ],
           "tier": 3
         },
         {
-          "text": "Tarzan",
+          "text": "Bacon Breakfast Toaster",
           "tier": 3
         },
         {
-          "text": "Mulan",
+          "text": "Sausage Breakfast Toaster",
+          "tier": 4
+        },
+        {
+          "text": "French Toast Sticks",
+          "tier": 2
+        },
+        {
+          "text": "Bacon Breakfast Burrito",
           "tier": 3
         },
         {
-          "text": "Hercules",
+          "text": "Sausage Breakfast Burrito",
           "tier": 3
         },
         {
-          "text": "Kung Fu Panda",
-          "tier": 3
-        },
-        {
-          "text": "Madagascar",
-          "tier": 3
-        },
-        {
-          "text": "Trolls",
-          "tier": 3
-        },
-        {
-          "text": "Batman Returns",
-          "tier": 3
-        }
-      ],
-      "golden": "Mulan"
-    },
-    {
-      "text": "Name a baked good (cookie, muffin, or pastry, but not a pie) that has been on the U.S. McDonald's menu (current or past)",
-      "answers": [
-        {
-          "text": "Chocolate Chip Cookie",
+          "text": "Jr. Breakfast Burrito",
           "aliases": [
-            "cookie"
+            "Junior Breakfast Burrito"
           ],
+          "tier": 4
+        },
+        {
+          "text": "Honey Butter Chicken Biscuit",
           "tier": 1
         },
         {
-          "text": "Blueberry Muffin",
+          "text": "Taquito",
           "aliases": [
-            "muffin"
+            "Breakfast Taquito",
+            "Taquito with Cheese"
           ],
-          "tier": 1
+          "tier": 2
         },
         {
-          "text": "Apple Fritter",
+          "text": "Breakfast on a Bun",
           "tier": 2
+        },
+        {
+          "text": "Pancake Platter",
+          "aliases": [
+            "Pancakes"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Biscuit and Gravy",
+          "aliases": [
+            "Biscuit with Gravy",
+            "Biscuits and Gravy"
+          ],
+          "tier": 3
         },
         {
           "text": "Cinnamon Roll",
-          "tier": 2
-        },
-        {
-          "text": "Oatmeal Raisin Cookie",
-          "tier": 2
-        },
-        {
-          "text": "McDonaldland Cookies",
           "tier": 3
         },
         {
-          "text": "Cinnamon Melts",
-          "tier": 3
-        },
-        {
-          "text": "Cheese Danish",
-          "tier": 4
-        },
-        {
-          "text": "Apple Danish",
+          "text": "Breakfast Platter",
           "tier": 4
         }
       ],
-      "golden": "Cheese Danish"
+      "golden": "Sausage Breakfast Toaster"
     },
     {
-      "text": "Name a U.S. McDonald's menu item that was discontinued nationally (even if it later returned)",
+      "text": "Name a burger or sandwich on the Checkers & Rally's U.S. menu (current or past)",
       "answers": [
         {
-          "text": "Snack Wrap",
+          "text": "Big Buford",
           "tier": 1
         },
         {
-          "text": "Arch Deluxe",
-          "tier": 1
-        },
-        {
-          "text": "McPizza",
-          "tier": 1
-        },
-        {
-          "text": "Chicken Selects",
-          "tier": 1
-        },
-        {
-          "text": "McDLT",
+          "text": "Baconzilla",
           "tier": 2
         },
         {
-          "text": "McLean Deluxe",
-          "tier": 2
+          "text": "Smoky BBQ Bacon Buford",
+          "tier": 3
         },
         {
-          "text": "Big N' Tasty",
+          "text": "Classic Mother Cruncher",
           "aliases": [
-            "big and tasty"
+            "Mother Cruncher"
           ],
           "tier": 2
         },
         {
-          "text": "Mighty Wings",
-          "tier": 2
+          "text": "Bacon BBQ Mother Cruncher",
+          "tier": 4
         },
         {
-          "text": "Fried Apple Pie",
-          "tier": 2
-        },
-        {
-          "text": "Angus Third Pounder",
+          "text": "Spicy Chicken Sandwich",
           "tier": 3
         },
         {
-          "text": "Chicken McBites",
-          "tier": 3
-        },
-        {
-          "text": "Fish McBites",
-          "tier": 3
-        },
-        {
-          "text": "Bacon Clubhouse Burger",
-          "tier": 3
-        },
-        {
-          "text": "McSkillet Burrito",
-          "tier": 3
-        },
-        {
-          "text": "Butterfinger McFlurry",
-          "tier": 3
-        },
-        {
-          "text": "Hi-C Orange Lavaburst",
+          "text": "Crispy Fish Sandwich",
           "aliases": [
-            "hi c",
-            "hic"
+            "Fish Sandwich"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Double Fry Lover's Burger",
+          "aliases": [
+            "Fry Lover's"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Cheese Champ",
+          "aliases": [
+            "Cheese Champ Burger",
+            "Champ Burger"
           ],
           "tier": 3
         },
         {
-          "text": "Shaker Salad",
-          "tier": 4
-        },
-        {
-          "text": "Chicken Fajita",
-          "tier": 4
+          "text": "All American Cheeseburger",
+          "tier": 3
         }
       ],
-      "golden": "Fish McBites"
+      "golden": "Double Fry Lover's Burger"
     },
     {
-      "text": "Name a type of meat or seafood McDonald's has served in a menu item somewhere in the world",
+      "text": "Name a branded frozen dessert product line (not a flavor) sold by a U.S. burger chain, current or past",
       "answers": [
         {
-          "text": "Beef",
+          "text": "Frosty",
           "tier": 1
         },
         {
-          "text": "Chicken",
+          "text": "Blizzard",
           "tier": 1
         },
         {
-          "text": "Pork",
+          "text": "McFlurry",
+          "tier": 1
+        },
+        {
+          "text": "Sonic Blast",
+          "aliases": [
+            "Blast"
+          ],
           "tier": 2
         },
         {
-          "text": "Fish",
+          "text": "Concrete",
+          "tier": 3
+        },
+        {
+          "text": "Dilly Bar",
           "tier": 2
         },
         {
-          "text": "Bacon",
+          "text": "Buster Bar",
+          "tier": 3
+        },
+        {
+          "text": "Peanut Buster Parfait",
+          "tier": 3
+        },
+        {
+          "text": "Mr. Misty",
+          "aliases": [
+            "Misty Slush",
+            "Arctic Rush"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Breeze",
+          "tier": 5
+        }
+      ],
+      "golden": "Mr. Misty"
+    },
+    {
+      "text": "Name a U.S. burger chain (current or defunct) whose first location opened in the 1950s (1950 to 1959)",
+      "answers": [
+        {
+          "text": "Whataburger",
+          "tier": 1
+        },
+        {
+          "text": "Jack in the Box",
           "tier": 2
         },
         {
-          "text": "Shrimp",
+          "text": "Sonic",
           "aliases": [
-            "prawn",
-            "prawns"
+            "Sonic Drive-In",
+            "Top Hat Drive-In"
           ],
-          "tier": 3
+          "tier": 2
         },
         {
-          "text": "Lobster",
-          "tier": 3
-        },
-        {
-          "text": "Salmon",
-          "tier": 3
-        },
-        {
-          "text": "Lamb",
+          "text": "Burger King",
           "aliases": [
-            "mutton"
+            "Insta-Burger King"
           ],
+          "tier": 1
+        },
+        {
+          "text": "Dick's Drive-In",
+          "aliases": [
+            "Dick's"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Burger Chef",
+          "tier": 4
+        },
+        {
+          "text": "Gino's Hamburgers",
+          "aliases": [
+            "Gino's"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Burger Queen",
+          "aliases": [
+            "Druther's"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Wetson's",
+          "tier": 5
+        },
+        {
+          "text": "Biff-Burger",
+          "tier": 5
+        },
+        {
+          "text": "Pal's",
+          "aliases": [
+            "Pal's Sudden Service"
+          ],
+          "tier": 5
+        }
+      ],
+      "golden": "Wetson's"
+    },
+    {
+      "text": "Name an In-N-Out \"not-so-secret\" menu item or custom order that the chain has publicly acknowledged (U.S.)",
+      "answers": [
+        {
+          "text": "Animal Style",
+          "aliases": [
+            "Animal Fries",
+            "Animal Style Fries"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Protein Style",
+          "tier": 1
+        },
+        {
+          "text": "3x3",
+          "aliases": [
+            "Three by Three"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "4x4",
+          "aliases": [
+            "Four by Four"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Flying Dutchman",
           "tier": 3
         },
         {
-          "text": "Pollock",
+          "text": "Grilled Cheese",
+          "tier": 3
+        },
+        {
+          "text": "Double Meat",
+          "tier": 3
+        },
+        {
+          "text": "Neapolitan Shake",
           "aliases": [
-            "alaska pollock"
+            "Neapolitan"
           ],
+          "tier": 4
+        },
+        {
+          "text": "Root Beer Float",
+          "tier": 4
+        },
+        {
+          "text": "Whole Grilled Onion",
+          "tier": 4
+        },
+        {
+          "text": "Well-Done Fries",
+          "tier": 3
+        },
+        {
+          "text": "Light Fries",
           "tier": 4
         }
       ],
-      "golden": "Salmon"
-    },
-    {
-      "text": "Name a food or drink that has come in a U.S. McDonald's Happy Meal (current or past)",
-      "answers": [
-        {
-          "text": "Hamburger",
-          "tier": 1
-        },
-        {
-          "text": "Cheeseburger",
-          "tier": 1
-        },
-        {
-          "text": "Chicken McNuggets",
-          "aliases": [
-            "mcnuggets",
-            "nuggets"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "French Fries",
-          "aliases": [
-            "fries",
-            "kids fries"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Apple Slices",
-          "aliases": [
-            "apples"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Milk",
-          "aliases": [
-            "low fat milk",
-            "1% milk"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Chocolate Milk",
-          "tier": 2
-        },
-        {
-          "text": "Apple Juice",
-          "aliases": [
-            "honest kids",
-            "honest kids apple juice"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Soda",
-          "aliases": [
-            "soft drink",
-            "pop"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Go-GURT",
-          "aliases": [
-            "gogurt"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Cuties",
-          "aliases": [
-            "clementine"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Apple Dippers",
-          "tier": 3
-        }
-      ],
-      "golden": "Go-GURT"
-    },
-    {
-      "text": "Name a country in the Middle East or Africa where McDonald's operates restaurants today",
-      "answers": [
-        {
-          "text": "Saudi Arabia",
-          "tier": 1
-        },
-        {
-          "text": "United Arab Emirates",
-          "aliases": [
-            "uae",
-            "emirates"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Israel",
-          "tier": 1
-        },
-        {
-          "text": "Egypt",
-          "tier": 1
-        },
-        {
-          "text": "South Africa",
-          "tier": 1
-        },
-        {
-          "text": "Qatar",
-          "tier": 2
-        },
-        {
-          "text": "Kuwait",
-          "tier": 2
-        },
-        {
-          "text": "Morocco",
-          "tier": 2
-        },
-        {
-          "text": "Turkey",
-          "aliases": [
-            "turkiye"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Jordan",
-          "tier": 2
-        },
-        {
-          "text": "Lebanon",
-          "tier": 2
-        },
-        {
-          "text": "Bahrain",
-          "tier": 3
-        },
-        {
-          "text": "Oman",
-          "tier": 3
-        },
-        {
-          "text": "Mauritius",
-          "tier": 4
-        }
-      ],
-      "golden": "Mauritius"
+      "golden": "Neapolitan Shake"
     }
   ],
   "checkouts": [
     {
-      "text": "Which McDonald's fish sandwich comes with tartar sauce on a steamed bun?",
+      "text": "What shape are Wendy's hamburger patties?",
       "answers": [
         {
-          "text": "Filet-O-Fish",
+          "text": "Square"
+        }
+      ]
+    },
+    {
+      "text": "A&W is named for Roy Allen and which business partner?",
+      "answers": [
+        {
+          "text": "Frank Wright",
           "aliases": [
-            "fish filet"
+            "Wright"
           ]
         }
       ]
     },
     {
-      "text": "In what California city did the McDonald brothers open their first restaurant in 1940?",
+      "text": "In what year did Burger King launch its \"Subservient Chicken\" website campaign?",
       "answers": [
         {
-          "text": "San Bernardino"
-        }
-      ]
-    },
-    {
-      "text": "How many cents did a hamburger cost on the McDonald brothers' 1948 Speedee menu?",
-      "answers": [
-        {
-          "text": "15",
-          "aliases": [
-            "15 cents",
-            "fifteen",
-            "fifteen cents"
-          ]
+          "text": "2004"
         }
       ]
     }

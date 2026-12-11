@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef } from "react";
 import { byId } from "@/lib/menu";
+import { Marks } from "../components/MarkSprite";
 import type { WallOrder } from "./Wall";
 import s from "./wall.module.css";
 
@@ -24,11 +25,12 @@ export function Stats({ order, onBack }: { order: WallOrder; onBack: () => void 
           <h2 id="wall-stats-nick" className={`display ${s.nick2}`}>{order.nickname}</h2>
           {run ? (
             <>
-              <p className={s.marks}>{run.marks.join("")}</p>
+              <p className={s.marks}><Marks codes={run.marks} /></p>
               <dl className={s.stats}>
-                <div><dt>Banked</dt><dd>${run.banked}</dd></div>
+                {run.cal !== undefined && <div><dt>Calories earned</dt><dd>{run.cal}</dd></div>}
+                <div><dt>Cash earned</dt><dd>${run.banked}</dd></div>
                 <div><dt>Golden answers</dt><dd>{run.golden}</dd></div>
-                <div><dt>Checkouts passed</dt><dd>{run.checkoutsPassed} of {run.checkouts}</dd></div>
+                <div><dt>Trivia right</dt><dd>{run.checkoutsPassed} of {run.checkouts}</dd></div>
               </dl>
             </>
           ) : (
@@ -41,7 +43,7 @@ export function Stats({ order, onBack }: { order: WallOrder; onBack: () => void 
             {order.items.length === 0 && <li className="line"><span className="what">Cup of water</span><span>$0</span></li>}
             {order.items.map((id, i) => {
               const m = byId.get(id);
-              return <li key={i} className="line"><span className="what">{m?.name ?? id}</span><span>${m?.price ?? 0}</span></li>;
+              return <li key={i} className="line"><span className="what">{m?.name ?? id}</span><span>{m?.price ? `$${m.price}` : `${m?.cal ?? 0} cal`}</span></li>;
             })}
           </ol>
           <div className="rule" />

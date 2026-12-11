@@ -95,6 +95,28 @@ export function Timer({ msLeft, limitMs }: { msLeft: number; limitMs: number }) 
   );
 }
 
+// Owns the countdown so the rest of the game doesn't re-render with it: state only changes once a second.
+export function LiveTimer({ deadline, limitMs, onExpire, onTick }: { deadline: { current: number }; limitMs: number; onExpire: () => void; onTick: () => void }) {
+  const [secs, setSecs] = useState(Math.ceil(limitMs / 1000));
+  useEffect(() => {
+    let last = 0;
+    const id = setInterval(() => {
+      const left = Math.max(0, deadline.current - performance.now());
+      setSecs(Math.ceil(left / 1000)); // same value = no re-render
+      const s = Math.ceil(left / 1000);
+      if (s <= 5 && s > 0 && s !== last) { last = s; onTick(); }
+      if (left === 0) { clearInterval(id); onExpire(); }
+    }, 100);
+    return () => clearInterval(id);
+  }, [deadline, onExpire, onTick]);
+  return (
+    <>
+      <Timer msLeft={secs * 1000} limitMs={limitMs} />
+      <p className="sr-only" aria-live="assertive">{secs === 10 || secs === 5 ? `${secs} seconds left` : ""}</p>
+    </>
+  );
+}
+
 export function LoadingScreen({ label }: { label: string }) {
   return (
     <div className="loading" role="status">

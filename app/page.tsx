@@ -2,6 +2,8 @@ import Link from "next/link";
 import { Sprite } from "./components/Sprite";
 import { DayNumber } from "./components/DayNumber";
 import { SoundToggle } from "./components/SoundToggle";
+import { BuddyCard } from "./components/Buddy";
+import { AccountBar } from "./components/AccountBar";
 
 // Static page: served from the CDN, works even if every function is down.
 export default function Home() {
@@ -11,15 +13,17 @@ export default function Home() {
         <div className="sprites" aria-hidden>
           <Sprite name="fries" /> <Sprite name="bigburger" size={72} /> <Sprite name="drink" />
         </div>
-        <h1 id="title">FLIPPIN</h1>
+        <h1 id="title">FLIPILLION</h1>
         <p className="order-no"><DayNumber /></p>
         <ol className="rules">
-          <li><span className="price">1</span><span>Seven fast food trivia questions, 25 seconds each. Wrong guesses cost a second.</span></li>
-          <li><span className="price">2</span><span>The rarer your answer, the more cash lands on your tray.</span></li>
-          <li><span className="price">3</span><span>Check out by nailing a fact question to bank it. Miss, and the tray hits the floor.</span></li>
-          <li><span className="price">4</span><span>Spend your bank on an order and show it off on the Wall.</span></li>
+          <li><span className="price">1</span><span>Seven burger-joint questions, 25 seconds each. Wrong guesses cost a second.</span></li>
+          <li><span className="price">2</span><span>The rarer your answer, the bigger the treat for your Buddy: 10 calories up to 200.</span></li>
+          <li><span className="price">3</span><span>Three trivia questions pay cash. Right answers only, no risk.</span></li>
+          <li><span className="price">4</span><span>Spend cash on food or things to wear, and show your order off on the Wall.</span></li>
         </ol>
       </section>
+      <AccountBar />
+      <BuddyCard />
       <div className="title-actions">
         <Link className="btn big press-start" href="/play">▶ Press start</Link>
         <div className="link-row">

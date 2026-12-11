@@ -1,6 +1,6 @@
 // Original 12x12 pixel sprites of generic food. Deliberately no logos, arches or mascots.
 export const COLORS: Record<string, string> = {
-  K: "#1C1C1C", W: "#FCFCFC", R: "#D82800", Y: "#F8B800",
+  K: "#1C1C1C", d: "#6B6B6B", W: "#FCFCFC", R: "#D82800", Y: "#F8B800",
   T: "#FCA044", B: "#883800", G: "#00A800", C: "#3CBCFC", P: "#F878F8", M: "#AC7C00",
 };
 
@@ -73,4 +73,53 @@ export const SPRITES: Record<string, string[]> = {
     "......K.....", ".....K......", ".KKKKKKKKKK.", "..WWWWWWWW..", "..WCCCCCCW..", "...WCCCCW...",
     "...WCCCCW...", "...WCCCCW...", "...WWWWWW...", "....WWWW....", "............", "............",
   ],
+  chicken: [
+    "............", "...TTTTTT...", "..TTWTTWTT..", ".TTTTTTTTTT.", ".GGGGGGGGGG.", "MTMMTMMTMMTM",
+    "MMTMMTMMTMMM", ".WWWWWWWWWW.", ".TTTTTTTTTT.", "..TTTTTTTT..", "............", "............",
+  ],
+  hotdog: [
+    "............", "............", "............", ".RRRRRRRRRR.", "RYRRYRRYRRYR", ".TTTTTTTTTT.",
+    "TTTTTTTTTTTT", ".TTTTTTTTTT.", "............", "............", "............", "............",
+  ],
+  rings: [
+    "............", "............", "..TTTT......", ".TT..TT.....", ".T....TTTT..", ".TT..TTT.TT.",
+    "..TTTTT...T.", "......TT.TT.", ".......TTT..", "............", "............", "............",
+  ],
+  salad: [
+    "............", "............", "...G.GG.G...", "..GGRGGGRG..", ".GGGGGRGGGG.", ".WWWWWWWWWW.",
+    ".WCCCCCCCCW.", "..WWWWWWWW..", "...WWWWWW...", "............", "............", "............",
+  ],
+  coffee: [
+    "....W..W....", "...W..W.....", "....W..W....", "............", "..WWWWWWW...", "..WBBBBBWWW.",
+    "..WWWWWWW.W.", "..WRRRRRWWW.", "..WWWWWWW...", "...WWWWW....", "............", "............",
+  ],
+  cookie: [
+    "............", "............", "....TTTT....", "..TTBTTTTT..", ".TTTTTTBTTT.", ".TBTTTTTTTT.",
+    ".TTTTBTTTBT.", ".TTTTTTTTTT.", "..TTBTTTTT..", "....TTTT....", "............", "............",
+  ],
+  sundae: [
+    ".....R......", ".....K......", "...BBBBBB...", "..BWWBWWBB..", "..WWWWWWWW..", ".YYYYYYYYYY.",
+    "..WWWWWWWW..", "...WWWWWW...", "....WWWW....", ".....WW.....", "....WWWW....", "............",
+  ],
+  tenders: [
+    "............", "..T.TT..T...", ".TTTTT.TTT..", ".TTTTTTTTTT.", "..TTTTTTTTT.", ".RRRRRRRRRR.",
+    ".RRWWWWWWRR.", ".RRRRRRRRRR.", ".RRRRRRRRRR.", "..RRRRRRRR..", "............", "............",
+  ],
+  wrap: [
+    "............", "........GG..", ".......GWWW.", "......TWWWT.", ".....TTWWTT.", "....TTTTTT..",
+    "...TTTTTT...", "..TTTTTT....", ".TTTTTT.....", ".TTTTT......", "..TTT.......", "............",
+  ],
+  hat: [
+    "............", "....KKKK....", "...KYYYYK...", "...KYYYYK...", "...KRRRRK...", ".KKKKKKKKKK.",
+    ".KWWWWWWWWK.", "..KKKKKKKK..", "............", "............", "............", "............",
+  ],
+  shirt: [
+    "............", ".KK......KK.", "KRRK.KK.KRRK", "KRRRKRRKRRRK", ".KRRRRRRRRK.", "..KRRRRRRK..",
+    "..KRRRRRRK..", "..KRYYYYRK..", "..KRRRRRRK..", "..KRRRRRRK..", "...KKKKKK...", "............",
+  ],
+  miss: [
+    "............", "............", "............", "....KKKK....", "...KddddK...", "...KddddK...",
+    "...KddddK...", "...KddddK...", "....KKKK....", "............", "............", "............",
+  ],
 };
+

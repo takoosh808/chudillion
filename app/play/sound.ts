@@ -27,6 +27,7 @@ const SFX = {
   kaching: [[1568, 2093, 2637], 0.06, "square"],
   drop: [[392, 330, 262, 196], 0.1, "triangle"],
   coin: [[988, 1319], 0.05, "square"],
+  chomp: [[220, 165], 0.05, "square"],
 } as const;
 
 export type Sfx = keyof typeof SFX;

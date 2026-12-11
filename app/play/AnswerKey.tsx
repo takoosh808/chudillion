@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { Sprite } from "../components/Sprite";
 
 type KeyAnswer = { text: string; tier: string; value: number; golden: boolean };
 type KeyPrompt = { text: string; yours: string | null; answers: KeyAnswer[] };
@@ -42,8 +43,8 @@ export function AnswerKey({ day }: { day: string }) {
                 <ul>
                   {shown.map((a) => (
                     <li key={a.text} className={`${a.golden ? "golden" : ""}${a.text === p.yours ? " yours" : ""}`}>
-                      <span>{a.golden ? "★ " : ""}{a.text}</span>
-                      <span>{a.tier} ${a.value}</span>
+                      <span>{a.golden && <Sprite name="star" size={16} />}{a.text}</span>
+                      <span>{a.tier} {a.value} cal</span>
                     </li>
                   ))}
                 </ul>

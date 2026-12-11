@@ -1,632 +1,692 @@
 {
   "prompts": [
     {
-      "text": "Name a drink other than coffee that has been on the U.S. McDonald's menu (current or past)",
+      "text": "Name a beef burger Burger King has sold in the U.S. (current or past)",
       "answers": [
         {
-          "text": "Coca-Cola",
+          "text": "Whopper",
+          "tier": 1
+        },
+        {
+          "text": "Whopper Jr.",
           "aliases": [
-            "coke"
+            "Whopper Junior"
           ],
           "tier": 1
         },
         {
-          "text": "Sprite",
-          "tier": 1
-        },
-        {
-          "text": "Diet Coke",
-          "tier": 1
-        },
-        {
-          "text": "Sweet Tea",
-          "aliases": [
-            "sweet iced tea"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Dr Pepper",
-          "aliases": [
-            "doctor pepper"
-          ],
+          "text": "Impossible Whopper",
           "tier": 2
         },
         {
-          "text": "Fanta Orange",
-          "aliases": [
-            "fanta"
-          ],
+          "text": "Bacon King",
           "tier": 2
         },
         {
-          "text": "Minute Maid Orange Juice",
-          "aliases": [
-            "orange juice",
-            "oj"
-          ],
-          "tier": 2
+          "text": "Big King",
+          "tier": 3
         },
         {
-          "text": "Milk",
+          "text": "Rodeo Burger",
           "aliases": [
-            "1% milk",
-            "low fat milk"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Chocolate Milk",
-          "tier": 2
-        },
-        {
-          "text": "Hi-C Orange Lavaburst",
-          "aliases": [
-            "hi c",
-            "hic",
-            "hi c orange",
-            "orange hi c"
+            "Rodeo Cheeseburger"
           ],
           "tier": 3
         },
         {
-          "text": "Unsweetened Iced Tea",
+          "text": "BK Stacker",
           "aliases": [
-            "iced tea"
+            "Stacker"
           ],
           "tier": 3
         },
         {
-          "text": "Dasani Water",
-          "aliases": [
-            "dasani",
-            "bottled water"
-          ],
+          "text": "Angry Whopper",
           "tier": 3
         },
         {
-          "text": "Honest Kids Apple Juice",
-          "aliases": [
-            "apple juice",
-            "honest kids"
-          ],
-          "tier": 3
+          "text": "Angriest Whopper",
+          "tier": 4
         },
         {
-          "text": "Coke Zero Sugar",
-          "aliases": [
-            "coke zero"
-          ],
-          "tier": 3
+          "text": "Western Whopper",
+          "tier": 4
         },
         {
-          "text": "Hot Chocolate",
-          "aliases": [
-            "hot cocoa"
-          ],
-          "tier": 3
+          "text": "Green Bay Whopper",
+          "tier": 5
         },
         {
-          "text": "Powerade Mountain Berry Blast",
+          "text": "Upside Down Whopper",
+          "tier": 5
+        },
+        {
+          "text": "Halloween Whopper",
           "aliases": [
-            "powerade",
-            "mountain berry blast"
+            "Black Bun Whopper"
           ],
           "tier": 4
         },
         {
-          "text": "Frozen Fanta Blue Raspberry",
-          "aliases": [
-            "blue raspberry"
-          ],
+          "text": "Steakhouse XT",
           "tier": 4
         },
         {
-          "text": "Frozen Coke",
+          "text": "Back Porch Griller",
+          "tier": 5
+        },
+        {
+          "text": "Burger Shots",
+          "tier": 4
+        },
+        {
+          "text": "Burger Bundles",
           "aliases": [
-            "frozen coca cola"
+            "Burger Buddies"
           ],
+          "tier": 5
+        },
+        {
+          "text": "Impossible King",
+          "tier": 4
+        },
+        {
+          "text": "Loaded Jalapeno Whopper",
+          "tier": 4,
+          "aliases": [
+            "Jalapeno Whopper"
+          ]
+        },
+        {
+          "text": "Maple Bourbon BBQ Whopper",
           "tier": 4
         }
       ],
-      "golden": "Hi-C Orange Lavaburst"
+      "golden": "Burger Bundles"
     },
     {
-      "text": "Name a chicken menu item that is not a sandwich and has been on the U.S. McDonald's menu (current or past)",
+      "text": "Name a Wendy's Frosty flavor or Frosty variety sold in the U.S. (current or past)",
       "answers": [
         {
-          "text": "Chicken McNuggets",
+          "text": "Chocolate",
           "aliases": [
-            "mcnuggets",
-            "nuggets"
+            "Chocolate Frosty"
           ],
           "tier": 1
         },
         {
-          "text": "Spicy Chicken McNuggets",
+          "text": "Vanilla",
           "aliases": [
-            "spicy mcnuggets",
-            "spicy nuggets"
+            "Vanilla Frosty"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Strawberry",
+          "aliases": [
+            "Strawberry Frosty"
           ],
           "tier": 2
         },
         {
-          "text": "Snack Wrap",
+          "text": "Peppermint",
           "aliases": [
-            "chicken snack wrap"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Chicken Selects",
-          "aliases": [
-            "selects"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Mighty Wings",
-          "aliases": [
-            "wings"
+            "Peppermint Frosty"
           ],
           "tier": 3
         },
         {
-          "text": "Buttermilk Crispy Tenders",
+          "text": "Pumpkin Spice",
           "aliases": [
-            "chicken tenders",
-            "tenders"
+            "Pumpkin Spice Frosty"
           ],
           "tier": 3
         },
         {
-          "text": "McWrap",
+          "text": "Orange Dreamsicle",
           "aliases": [
-            "premium mcwrap"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Chicken McBites",
-          "aliases": [
-            "mcbites"
+            "Orange Dreamsicle Frosty"
           ],
           "tier": 4
         },
         {
-          "text": "Chicken Fajita",
+          "text": "Triple Berry",
           "aliases": [
-            "chicken fajitas",
-            "fajita"
+            "Triple Berry Frosty"
           ],
           "tier": 4
+        },
+        {
+          "text": "Pineapple Under the Sea",
+          "tier": 5
+        },
+        {
+          "text": "Salted Caramel",
+          "aliases": [
+            "Salted Caramel Frosty"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Caramel Frosty Swirl",
+          "tier": 4
+        },
+        {
+          "text": "Strawberry Frosty Swirl",
+          "tier": 4
+        },
+        {
+          "text": "Brownie Batter Frosty Swirl",
+          "tier": 4
+        },
+        {
+          "text": "Pop-Tarts Strawberry Frosty Fusion",
+          "aliases": [
+            "Pop-Tarts Frosty"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Oreo Brownie Frosty Fusion",
+          "tier": 5
+        },
+        {
+          "text": "Caramel Crunch Frosty Fusion",
+          "tier": 5
+        },
+        {
+          "text": "Coffee Toffee Twisted Frosty",
+          "tier": 5
+        },
+        {
+          "text": "Thin Mints Frosty Fusion",
+          "tier": 3,
+          "aliases": [
+            "Thin Mint Frosty Fusion",
+            "Thin Mints"
+          ]
+        },
+        {
+          "text": "Cookie Dough Frosty Fusion",
+          "tier": 4,
+          "aliases": [
+            "Cookie Dough"
+          ]
+        },
+        {
+          "text": "Apple Crumble Frosty Fusion",
+          "tier": 4,
+          "aliases": [
+            "Apple Crumble"
+          ]
         }
       ],
-      "golden": "Chicken McBites"
+      "golden": "Pineapple Under the Sea"
     },
     {
-      "text": "Name one of the nine items on the McDonald brothers' original 1948 Speedee Service menu",
+      "text": "Name an item other than a Blizzard that Dairy Queen has sold in the U.S. (current or past)",
       "answers": [
         {
-          "text": "Hamburger",
+          "text": "Dilly Bar",
           "tier": 1
         },
         {
-          "text": "Cheeseburger",
-          "tier": 1
-        },
-        {
-          "text": "Coca-Cola",
-          "aliases": [
-            "coke"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Milk",
+          "text": "Peanut Buster Parfait",
           "tier": 2
         },
         {
-          "text": "Coffee",
-          "tier": 2
+          "text": "Buster Bar",
+          "tier": 3
         },
         {
-          "text": "Potato Chips",
+          "text": "Dipped Cone",
           "aliases": [
-            "chips"
+            "Chocolate Dipped Cone"
           ],
           "tier": 2
         },
         {
-          "text": "Pie",
-          "tier": 3
-        },
-        {
-          "text": "Root Beer",
-          "tier": 3
-        },
-        {
-          "text": "Orangeade",
+          "text": "Hot Fudge Sundae",
           "aliases": [
-            "orange drink"
+            "Sundae"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Chicken Strip Basket",
+          "aliases": [
+            "Chicken Strips"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Hungr-Buster",
+          "aliases": [
+            "Hunger Buster"
           ],
           "tier": 4
+        },
+        {
+          "text": "The Dude",
+          "aliases": [
+            "Dude"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Steak Finger Country Basket",
+          "aliases": [
+            "Steak Fingers"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Orange Julius",
+          "tier": 3
+        },
+        {
+          "text": "DQ Cake",
+          "aliases": [
+            "Ice Cream Cake"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Breeze",
+          "tier": 5
+        },
+        {
+          "text": "Mr. Misty",
+          "aliases": [
+            "Misty Slush",
+            "Arctic Rush"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Malt",
+          "aliases": [
+            "Malts"
+          ],
+          "tier": 3
         }
       ],
-      "golden": "Orangeade"
+      "golden": "The Dude"
     },
     {
-      "text": "Name a property or railroad from the classic U.S. Monopoly board used in McDonald's Monopoly",
+      "text": "Name a burger or sandwich on Culver's U.S. menu (current or past)",
       "answers": [
         {
-          "text": "Boardwalk",
+          "text": "ButterBurger",
+          "aliases": [
+            "The Original ButterBurger",
+            "Butter Burger"
+          ],
           "tier": 1
         },
         {
-          "text": "Park Place",
-          "tier": 1
+          "text": "ButterBurger Cheese",
+          "tier": 2
         },
         {
-          "text": "Marvin Gardens",
+          "text": "Culver's Deluxe",
           "aliases": [
-            "marvin"
+            "The Culver's Deluxe"
           ],
           "tier": 2
         },
         {
-          "text": "Illinois Avenue",
-          "aliases": [
-            "illinois",
-            "illinois ave"
-          ],
-          "tier": 2
+          "text": "Bacon Deluxe",
+          "tier": 3
         },
         {
-          "text": "Pennsylvania Avenue",
-          "aliases": [
-            "pennsylvania ave"
-          ],
-          "tier": 2
+          "text": "Sourdough Melt",
+          "tier": 3
         },
         {
-          "text": "Atlantic Avenue",
-          "aliases": [
-            "atlantic",
-            "atlantic ave"
-          ],
-          "tier": 2
+          "text": "Wisconsin Swiss Melt",
+          "tier": 3
         },
         {
-          "text": "Ventnor Avenue",
+          "text": "Mushroom & Swiss",
           "aliases": [
-            "ventnor",
-            "ventnor ave"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Reading Railroad",
-          "aliases": [
-            "reading"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Mediterranean Avenue",
-          "aliases": [
-            "mediterranean",
-            "mediterranean ave"
+            "Mushroom and Swiss"
           ],
           "tier": 3
         },
         {
-          "text": "Baltic Avenue",
+          "text": "Harvest Veggie Burger",
           "aliases": [
-            "baltic",
-            "baltic ave"
+            "Veggie Burger"
           ],
-          "tier": 3
-        },
-        {
-          "text": "Oriental Avenue",
-          "aliases": [
-            "oriental",
-            "oriental ave"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Vermont Avenue",
-          "aliases": [
-            "vermont",
-            "vermont ave"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Connecticut Avenue",
-          "aliases": [
-            "connecticut",
-            "connecticut ave"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "St. Charles Place",
-          "aliases": [
-            "saint charles place",
-            "st charles"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Virginia Avenue",
-          "aliases": [
-            "virginia",
-            "virginia ave"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "States Avenue",
-          "aliases": [
-            "states",
-            "states ave"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "St. James Place",
-          "aliases": [
-            "saint james place",
-            "st james"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Tennessee Avenue",
-          "aliases": [
-            "tennessee",
-            "tennessee ave"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "New York Avenue",
-          "aliases": [
-            "new york",
-            "new york ave"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Kentucky Avenue",
-          "aliases": [
-            "kentucky",
-            "kentucky ave"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Indiana Avenue",
-          "aliases": [
-            "indiana",
-            "indiana ave"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Pacific Avenue",
-          "aliases": [
-            "pacific",
-            "pacific ave"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "North Carolina Avenue",
-          "aliases": [
-            "north carolina",
-            "north carolina ave"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "B&O Railroad",
-          "aliases": [
-            "b and o railroad",
-            "b&o",
-            "b and o"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Pennsylvania Railroad",
-          "tier": 3
-        },
-        {
-          "text": "Short Line",
-          "aliases": [
-            "short line railroad"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Electric Company",
           "tier": 4
         },
         {
-          "text": "Water Works",
+          "text": "North Atlantic Cod Sandwich",
+          "aliases": [
+            "Cod Sandwich"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Pork Loin Sandwich",
+          "aliases": [
+            "Pork Loin"
+          ],
           "tier": 4
+        },
+        {
+          "text": "Grilled Reuben Melt",
+          "aliases": [
+            "Reuben"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Beef Pot Roast Sandwich",
+          "aliases": [
+            "Pot Roast"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Crispy Chicken Sandwich",
+          "tier": 2
+        },
+        {
+          "text": "Spicy Crispy Chicken Sandwich",
+          "tier": 3
+        },
+        {
+          "text": "Grilled Chicken Sandwich",
+          "tier": 2
         }
       ],
-      "golden": "Boardwalk"
+      "golden": "Beef Pot Roast Sandwich"
     },
     {
-      "text": "Name an actor who appeared in the 2016 film The Founder",
+      "text": "Name a burger on Steak 'n Shake's U.S. menu (current or past)",
       "answers": [
         {
-          "text": "Michael Keaton",
+          "text": "Original Double 'n Cheese Steakburger",
           "aliases": [
-            "keaton"
+            "Original Double 'n Cheese",
+            "Double 'n Cheese"
           ],
           "tier": 1
         },
         {
-          "text": "Nick Offerman",
+          "text": "Frisco Melt",
+          "tier": 1
+        },
+        {
+          "text": "Garlic Double Steakburger",
           "aliases": [
-            "offerman"
+            "Garlic Double",
+            "Garlic Steakburger"
           ],
           "tier": 2
         },
         {
-          "text": "Laura Dern",
+          "text": "Western BBQ 'n Bacon Steakburger",
           "aliases": [
-            "dern"
+            "Western BBQ 'n Bacon"
           ],
           "tier": 2
         },
         {
-          "text": "John Carroll Lynch",
-          "tier": 3
-        },
-        {
-          "text": "Linda Cardellini",
+          "text": "Bacon 'n Cheese Double Steakburger",
           "aliases": [
-            "cardellini"
+            "Bacon 'n Cheese Double"
           ],
           "tier": 3
         },
         {
-          "text": "B.J. Novak",
+          "text": "Triple Steakburger",
+          "tier": 3
+        },
+        {
+          "text": "Butter Steakburger",
           "aliases": [
-            "bj novak",
-            "novak"
+            "Butter Double Steakburger",
+            "Wisconsin Buttery Steakburger"
           ],
           "tier": 3
         },
         {
-          "text": "Patrick Wilson",
+          "text": "Patty Melt",
+          "tier": 3
+        },
+        {
+          "text": "White Truffle Prime Steakburger",
+          "tier": 5
+        },
+        {
+          "text": "Jalapeño Crunch Steakburger",
+          "aliases": [
+            "Jalapeno Crunch"
+          ],
           "tier": 4
         }
       ],
-      "golden": "B.J. Novak"
+      "golden": "White Truffle Prime Steakburger"
     },
     {
-      "text": "Name a video game starring McDonald's characters or set in McDonaldland",
+      "text": "Name a U.S. burger chain (current or defunct) whose first location opened in California",
       "answers": [
         {
-          "text": "M.C. Kids",
+          "text": "McDonald's",
+          "tier": 1
+        },
+        {
+          "text": "In-N-Out Burger",
           "aliases": [
-            "mc kids"
+            "In-N-Out"
           ],
           "tier": 1
         },
         {
-          "text": "McDonald's Treasure Land Adventure",
-          "aliases": [
-            "treasure land adventure"
-          ],
-          "tier": 1
+          "text": "Jack in the Box",
+          "tier": 2
         },
         {
-          "text": "Global Gladiators",
+          "text": "Carl's Jr.",
           "aliases": [
-            "mick and mack global gladiators"
+            "Carls Jr"
           ],
           "tier": 2
         },
         {
-          "text": "Grimace's Birthday",
+          "text": "A&W",
           "aliases": [
-            "grimace birthday"
+            "A&W Restaurants",
+            "A and W"
           ],
-          "tier": 2
+          "tier": 4
         },
         {
-          "text": "Donald Land",
+          "text": "Big Boy",
           "aliases": [
-            "donaldland"
+            "Bob's Big Boy"
           ],
-          "tier": 3
-        }
-      ],
-      "golden": "Global Gladiators"
-    },
-    {
-      "text": "Name a country in South America where McDonald's operates restaurants today",
-      "answers": [
-        {
-          "text": "Brazil",
-          "tier": 1
+          "tier": 4
         },
         {
-          "text": "Argentina",
-          "tier": 1
-        },
-        {
-          "text": "Chile",
-          "tier": 2
-        },
-        {
-          "text": "Colombia",
-          "tier": 2
-        },
-        {
-          "text": "Peru",
-          "tier": 2
-        },
-        {
-          "text": "Uruguay",
+          "text": "Fatburger",
           "tier": 3
         },
         {
-          "text": "Venezuela",
-          "tier": 3
+          "text": "Fosters Freeze",
+          "aliases": [
+            "Foster's Freeze"
+          ],
+          "tier": 5
         },
         {
-          "text": "Ecuador",
-          "tier": 3
+          "text": "Original Tommy's",
+          "aliases": [
+            "Tommy's"
+          ],
+          "tier": 4
         },
         {
-          "text": "Paraguay",
-          "tier": 3
+          "text": "Johnny Rockets",
+          "tier": 4
         },
         {
-          "text": "Suriname",
+          "text": "Umami Burger",
           "tier": 4
         }
       ],
-      "golden": "Suriname"
+      "golden": "Fosters Freeze"
+    },
+    {
+      "text": "Name a U.S. city where a burger chain opened its very first location",
+      "answers": [
+        {
+          "text": "San Bernardino",
+          "tier": 2
+        },
+        {
+          "text": "Baldwin Park",
+          "tier": 3
+        },
+        {
+          "text": "Wichita",
+          "tier": 2
+        },
+        {
+          "text": "Joliet",
+          "tier": 4
+        },
+        {
+          "text": "Columbus",
+          "tier": 2
+        },
+        {
+          "text": "Corpus Christi",
+          "tier": 3
+        },
+        {
+          "text": "San Diego",
+          "tier": 2
+        },
+        {
+          "text": "Shawnee",
+          "tier": 4
+        },
+        {
+          "text": "Miami",
+          "tier": 2
+        },
+        {
+          "text": "Jacksonville",
+          "tier": 4
+        },
+        {
+          "text": "Greenville",
+          "tier": 4
+        },
+        {
+          "text": "Sauk City",
+          "tier": 4
+        },
+        {
+          "text": "Arlington",
+          "tier": 3
+        },
+        {
+          "text": "Los Angeles",
+          "aliases": [
+            "LA"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Anaheim",
+          "tier": 3
+        },
+        {
+          "text": "Lodi",
+          "tier": 5
+        },
+        {
+          "text": "Chattanooga",
+          "tier": 3
+        },
+        {
+          "text": "Glendale",
+          "tier": 4
+        },
+        {
+          "text": "New York City",
+          "aliases": [
+            "New York",
+            "NYC",
+            "Manhattan"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Seattle",
+          "tier": 3
+        },
+        {
+          "text": "Normal",
+          "tier": 5
+        },
+        {
+          "text": "Indianapolis",
+          "tier": 4
+        },
+        {
+          "text": "Inglewood",
+          "tier": 5
+        },
+        {
+          "text": "Flint",
+          "tier": 5
+        },
+        {
+          "text": "Springfield",
+          "tier": 5
+        },
+        {
+          "text": "Winter Haven",
+          "tier": 5
+        }
+      ],
+      "golden": "Normal"
     }
   ],
   "checkouts": [
     {
-      "text": "How many beef patties are in a standard Big Mac?",
+      "text": "McDonaldland's Mayor McCheese has a head shaped like what food?",
       "answers": [
         {
-          "text": "2",
+          "text": "Cheeseburger",
           "aliases": [
-            "two"
+            "Burger",
+            "Hamburger"
           ]
         }
       ]
     },
     {
-      "text": "In what year did McDonald's launch its \"I'm Lovin' It\" campaign?",
+      "text": "In what year did Wendy's first air its \"Where's the Beef?\" commercial?",
       "answers": [
         {
-          "text": "2003"
+          "text": "1984"
         }
       ]
     },
     {
-      "text": "Whose lawsuit over a 1992 McDonald's coffee spill went to trial in 1994 and became world famous?",
+      "text": "What actor played Herb in Burger King's \"Where's Herb?\" campaign?",
       "answers": [
         {
-          "text": "Stella Liebeck",
+          "text": "Jon Menick",
           "aliases": [
-            "liebeck"
+            "Menick"
           ]
         }
       ]

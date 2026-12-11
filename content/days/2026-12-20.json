@@ -1,457 +1,558 @@
 {
   "prompts": [
     {
-      "text": "Name an ingredient listed in McDonald's U.S. Big Mac Sauce",
+      "text": "Name a country in South or Southeast Asia where Burger King has restaurants (as of 2026)",
       "answers": [
         {
-          "text": "Soybean Oil",
-          "aliases": [
-            "oil"
-          ],
+          "text": "India",
           "tier": 1
         },
         {
-          "text": "Sweet Relish",
-          "aliases": [
-            "relish",
-            "pickle relish"
-          ],
+          "text": "Indonesia",
           "tier": 1
         },
         {
-          "text": "Egg Yolks",
-          "aliases": [
-            "egg yolk",
-            "egg"
-          ],
+          "text": "Philippines",
           "tier": 1
         },
         {
-          "text": "Vinegar",
+          "text": "Malaysia",
+          "tier": 1
+        },
+        {
+          "text": "Thailand",
           "tier": 2
         },
         {
-          "text": "Onion Powder",
-          "aliases": [
-            "onion"
-          ],
+          "text": "Singapore",
           "tier": 2
         },
         {
-          "text": "Mustard Flour",
-          "aliases": [
-            "mustard"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Garlic Powder",
-          "aliases": [
-            "garlic"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Salt",
-          "tier": 2
-        },
-        {
-          "text": "Sugar",
-          "tier": 2
-        },
-        {
-          "text": "Water",
-          "tier": 2
-        },
-        {
-          "text": "Spices",
-          "tier": 2
-        },
-        {
-          "text": "Paprika",
-          "aliases": [
-            "extractives of paprika",
-            "paprika extract"
-          ],
+          "text": "Vietnam",
           "tier": 3
         },
         {
-          "text": "Caramel Color",
+          "text": "Sri Lanka",
           "tier": 3
         },
         {
-          "text": "Soy Lecithin",
+          "text": "Cambodia",
           "tier": 3
         },
         {
-          "text": "Turmeric",
-          "tier": 3
-        },
-        {
-          "text": "Propylene Glycol Alginate",
+          "text": "Brunei",
           "tier": 4
         },
         {
-          "text": "Sodium Benzoate",
+          "text": "Maldives",
           "tier": 4
         },
         {
-          "text": "Potassium Sorbate",
+          "text": "Timor-Leste",
+          "tier": 5,
+          "aliases": [
+            "East Timor"
+          ]
+        }
+      ],
+      "golden": "Timor-Leste"
+    },
+    {
+      "text": "Name a founder or co-founder of a U.S. burger chain whose first restaurant opened in 1981 or later",
+      "answers": [
+        {
+          "text": "Danny Meyer",
+          "tier": 1
+        },
+        {
+          "text": "Craig Culver",
+          "tier": 2
+        },
+        {
+          "text": "Jerry Murrell",
+          "tier": 2
+        },
+        {
+          "text": "Janie Murrell",
+          "tier": 3
+        },
+        {
+          "text": "Freddy Simon",
+          "tier": 3
+        },
+        {
+          "text": "Tom Ryan",
+          "tier": 3
+        },
+        {
+          "text": "Lea Culver",
           "tier": 4
         },
         {
-          "text": "Calcium Disodium EDTA",
-          "aliases": [
-            "edta"
-          ],
+          "text": "George Culver",
           "tier": 4
+        },
+        {
+          "text": "Jim Mattei",
+          "tier": 4,
+          "aliases": [
+            "James Mattei"
+          ]
+        },
+        {
+          "text": "Jim Patterson",
+          "tier": 4
+        },
+        {
+          "text": "Ronn Teitelbaum",
+          "tier": 4,
+          "aliases": [
+            "Ron Teitelbaum"
+          ]
+        },
+        {
+          "text": "Morris Reaves",
+          "tier": 4
+        },
+        {
+          "text": "Bill Simon",
+          "tier": 4
+        },
+        {
+          "text": "Randy Simon",
+          "tier": 4
+        },
+        {
+          "text": "Scott Redler",
+          "tier": 4
+        },
+        {
+          "text": "Rick Schaden",
+          "tier": 4
+        },
+        {
+          "text": "Ruth Culver",
+          "tier": 5
         }
       ],
-      "golden": "Turmeric"
+      "golden": "Morris Reaves"
     },
     {
-      "text": "Name a condiment or spread offered with U.S. McDonald's breakfast items",
+      "text": "Name an advertising slogan used by Dairy Queen or Burger King in the U.S. (any era)",
       "answers": [
         {
-          "text": "Syrup",
-          "aliases": [
-            "hotcake syrup",
-            "maple syrup"
-          ],
+          "text": "Have It Your Way",
           "tier": 1
         },
         {
-          "text": "Butter",
-          "aliases": [
-            "whipped butter"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Ketchup",
-          "tier": 1
-        },
-        {
-          "text": "Grape Jam",
-          "aliases": [
-            "grape jelly",
-            "jelly"
-          ],
+          "text": "Home of the Whopper",
           "tier": 2
         },
         {
-          "text": "Strawberry Preserves",
-          "aliases": [
-            "strawberry jam"
-          ],
+          "text": "Hot Eats, Cool Treats",
           "tier": 2
         },
         {
-          "text": "Honey",
-          "tier": 2
-        },
-        {
-          "text": "Picante Sauce",
-          "aliases": [
-            "picante",
-            "salsa"
-          ],
+          "text": "We Treat You Right",
           "tier": 3
+        },
+        {
+          "text": "Fan Food Not Fast Food",
+          "tier": 3
+        },
+        {
+          "text": "So Good It's RiDQulous",
+          "tier": 3,
+          "aliases": [
+            "So Good It's Ridiculous"
+          ]
+        },
+        {
+          "text": "Happy Tastes Good",
+          "tier": 3
+        },
+        {
+          "text": "Be Your Way",
+          "tier": 4
+        },
+        {
+          "text": "That's What I Like About Texas",
+          "tier": 4,
+          "aliases": [
+            "DQ That's What I Like About Texas"
+          ]
+        },
+        {
+          "text": "Live a Little",
+          "tier": 5
         }
       ],
-      "golden": "Picante Sauce"
+      "golden": "Live a Little"
     },
     {
-      "text": "Name a U.S. McDonald's menu item with \"Bacon\" in its official name (current or past)",
+      "text": "Name a U.S. drive-in (carhop or curb-service) restaurant chain, past or present, with more than one location",
       "answers": [
         {
-          "text": "Bacon, Egg & Cheese Biscuit",
+          "text": "Sonic",
+          "tier": 1,
           "aliases": [
-            "bacon egg and cheese biscuit"
-          ],
-          "tier": 1
+            "Sonic Drive-In"
+          ]
         },
         {
-          "text": "Bacon McDouble",
-          "tier": 1
-        },
-        {
-          "text": "Bacon, Egg & Cheese McGriddles",
+          "text": "A&W",
+          "tier": 1,
           "aliases": [
-            "bacon egg and cheese mcgriddles"
-          ],
-          "tier": 2
+            "A&W Restaurants"
+          ]
         },
         {
-          "text": "Bacon Quarter Pounder with Cheese",
+          "text": "Stewart's",
+          "tier": 3,
           "aliases": [
-            "bacon quarter pounder"
-          ],
-          "tier": 2
+            "Stewart's Restaurants"
+          ]
         },
         {
-          "text": "Bacon, Egg & Cheese Bagel",
-          "aliases": [
-            "bacon egg and cheese bagel"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Bacon Ranch Salad",
+          "text": "Dog n Suds",
           "tier": 3
         },
         {
-          "text": "Bacon Clubhouse Burger",
+          "text": "Dick's Drive-In",
+          "tier": 3,
           "aliases": [
-            "bacon clubhouse"
-          ],
-          "tier": 3
+            "Dick's"
+          ]
+        },
+        {
+          "text": "Swensons",
+          "tier": 4,
+          "aliases": [
+            "Swenson's"
+          ]
+        },
+        {
+          "text": "Kirby's Pig Stand",
+          "tier": 4,
+          "aliases": [
+            "Pig Stand"
+          ]
+        },
+        {
+          "text": "Frostop",
+          "tier": 4
+        },
+        {
+          "text": "B&K Rootbeer",
+          "tier": 5,
+          "aliases": [
+            "B&K"
+          ]
+        },
+        {
+          "text": "Zesto",
+          "tier": 5
+        },
+        {
+          "text": "Dee's Drive-In",
+          "tier": 5,
+          "aliases": [
+            "Dee's"
+          ]
         }
       ],
-      "golden": "Bacon Clubhouse Burger"
+      "golden": "Kirby's Pig Stand"
     },
     {
-      "text": "Name a McDonald's menu item sold in Asia, outside India and Japan, that has never been on the regular U.S. menu",
+      "text": "Name a country outside the U.S. where Johnny Rockets has restaurants (as of 2025)",
       "answers": [
         {
-          "text": "McSpaghetti",
+          "text": "Canada",
           "tier": 1
         },
         {
-          "text": "Chicken McDo",
+          "text": "Mexico",
           "tier": 1
         },
         {
-          "text": "Prosperity Burger",
-          "tier": 1
-        },
-        {
-          "text": "McSpicy",
+          "text": "Spain",
           "tier": 2
         },
         {
-          "text": "Taro Pie",
+          "text": "Italy",
           "tier": 2
         },
         {
-          "text": "Red Bean Pie",
+          "text": "Brazil",
           "tier": 2
         },
         {
-          "text": "Samurai Pork Burger",
+          "text": "Chile",
           "tier": 2
         },
         {
-          "text": "Nasi Lemak Burger",
+          "text": "Saudi Arabia",
           "tier": 2
         },
         {
-          "text": "Bubur Ayam McD",
+          "text": "United Arab Emirates",
+          "tier": 2,
           "aliases": [
-            "bubur ayam"
-          ],
+            "UAE"
+          ]
+        },
+        {
+          "text": "Peru",
           "tier": 3
         },
         {
-          "text": "Ayam Goreng McD",
+          "text": "Ecuador",
+          "tier": 3
+        },
+        {
+          "text": "Costa Rica",
+          "tier": 3
+        },
+        {
+          "text": "Panama",
+          "tier": 3
+        },
+        {
+          "text": "Kuwait",
+          "tier": 3
+        },
+        {
+          "text": "India",
+          "tier": 3
+        },
+        {
+          "text": "Indonesia",
+          "tier": 3
+        },
+        {
+          "text": "South Korea",
+          "tier": 3,
           "aliases": [
-            "ayam goreng"
-          ],
-          "tier": 3
+            "Korea"
+          ]
         },
         {
-          "text": "Burger McDo",
-          "tier": 3
+          "text": "Bolivia",
+          "tier": 4
         },
         {
-          "text": "Peach Mango Pie",
-          "tier": 3
+          "text": "Oman",
+          "tier": 4
         },
         {
-          "text": "Twister Fries",
-          "tier": 3
+          "text": "Iraq",
+          "tier": 4
         },
         {
-          "text": "Bulgogi Burger",
-          "tier": 3
+          "text": "Nigeria",
+          "tier": 4
+        },
+        {
+          "text": "Norway",
+          "tier": 4
+        },
+        {
+          "text": "Poland",
+          "tier": 4
+        },
+        {
+          "text": "Cyprus",
+          "tier": 5
         }
       ],
-      "golden": "McSpaghetti"
+      "golden": "Norway"
     },
     {
-      "text": "Name a McDonald's product, place, or thing with \"Arch\" in its name",
+      "text": "Name a restaurant brand Jollibee Foods Corporation owns, part-owns, or runs as a franchise or joint venture (as of 2025)",
       "answers": [
         {
-          "text": "Golden Arches",
+          "text": "Jollibee",
           "tier": 1
         },
         {
-          "text": "Arch Deluxe",
-          "tier": 1
-        },
-        {
-          "text": "Arch Card",
+          "text": "Chowking",
           "tier": 2
         },
         {
-          "text": "Arch Sauce",
+          "text": "Greenwich",
+          "tier": 2,
+          "aliases": [
+            "Greenwich Pizza"
+          ]
+        },
+        {
+          "text": "Red Ribbon",
           "tier": 2
         },
         {
-          "text": "Golden Arch Hotel",
+          "text": "Mang Inasal",
+          "tier": 2
+        },
+        {
+          "text": "Smashburger",
+          "tier": 2
+        },
+        {
+          "text": "The Coffee Bean & Tea Leaf",
+          "tier": 3,
+          "aliases": [
+            "Coffee Bean",
+            "Coffee Bean and Tea Leaf"
+          ]
+        },
+        {
+          "text": "Burger King",
+          "tier": 3,
+          "aliases": [
+            "BK"
+          ]
+        },
+        {
+          "text": "Yoshinoya",
           "tier": 3
+        },
+        {
+          "text": "Panda Express",
+          "tier": 3
+        },
+        {
+          "text": "Highlands Coffee",
+          "tier": 4
+        },
+        {
+          "text": "Tim Ho Wan",
+          "tier": 4
+        },
+        {
+          "text": "Compose Coffee",
+          "tier": 4
+        },
+        {
+          "text": "Milksha",
+          "tier": 5
+        },
+        {
+          "text": "Yonghe King",
+          "tier": 5
+        },
+        {
+          "text": "Tortas Frontera",
+          "tier": 5
         }
       ],
-      "golden": "Golden Arch Hotel"
+      "golden": "Yonghe King"
     },
     {
-      "text": "Name a U.S. McDonald's menu item served in a tortilla (current or past)",
+      "text": "Name a founder or co-founder of a U.S. burger chain that is now defunct",
       "answers": [
         {
-          "text": "Snack Wrap",
-          "tier": 1
-        },
-        {
-          "text": "Sausage Burrito",
-          "aliases": [
-            "breakfast burrito"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "McWrap",
-          "aliases": [
-            "premium mcwrap"
-          ],
+          "text": "Gino Marchetti",
           "tier": 2
         },
         {
-          "text": "Ranch Snack Wrap",
-          "tier": 2
-        },
-        {
-          "text": "Honey Mustard Snack Wrap",
-          "tier": 2
-        },
-        {
-          "text": "McSkillet Burrito",
-          "aliases": [
-            "mcskillet"
-          ],
+          "text": "Frank Thomas",
           "tier": 3
         },
         {
-          "text": "Chicken Fajita",
+          "text": "Donald Thomas",
+          "tier": 3,
           "aliases": [
-            "fajita"
-          ],
-          "tier": 3
+            "Don Thomas"
+          ]
         },
         {
-          "text": "Chipotle BBQ Snack Wrap",
+          "text": "Harold Kite",
+          "tier": 4
+        },
+        {
+          "text": "Dee Anderson",
+          "tier": 4
+        },
+        {
+          "text": "Elmer Milligan",
+          "tier": 4
+        },
+        {
+          "text": "Herb Wetanson",
+          "tier": 4,
           "aliases": [
-            "chipotle barbecue snack wrap"
-          ],
-          "tier": 3
+            "Herbert Wetanson"
+          ]
+        },
+        {
+          "text": "Don Six",
+          "tier": 4
+        },
+        {
+          "text": "Harry F. Duncan",
+          "tier": 4,
+          "aliases": [
+            "Harry Duncan"
+          ]
+        },
+        {
+          "text": "Helen Kite",
+          "tier": 5
+        },
+        {
+          "text": "Dorothy Milligan",
+          "tier": 5
+        },
+        {
+          "text": "Errol Wetanson",
+          "tier": 5
+        },
+        {
+          "text": "Martin Levine",
+          "tier": 5
+        },
+        {
+          "text": "Jim Kirst",
+          "tier": 5
+        },
+        {
+          "text": "Edward Gold",
+          "tier": 5,
+          "aliases": [
+            "Ed Gold"
+          ]
         }
       ],
-      "golden": "Chicken Fajita"
-    },
-    {
-      "text": "Name a type of bread used in a U.S. McDonald's menu item (current or past)",
-      "answers": [
-        {
-          "text": "Sesame Seed Bun",
-          "aliases": [
-            "sesame bun",
-            "bun"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "English Muffin",
-          "tier": 1
-        },
-        {
-          "text": "Biscuit",
-          "aliases": [
-            "biscuits"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Bagel",
-          "aliases": [
-            "bagels"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "McGriddles Griddle Cakes",
-          "aliases": [
-            "griddle cakes",
-            "mcgriddle cakes",
-            "mcgriddles"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Tortilla",
-          "aliases": [
-            "tortillas",
-            "flour tortilla"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Potato Roll",
-          "aliases": [
-            "potato bun"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Artisan Roll",
-          "tier": 3
-        },
-        {
-          "text": "Steamed Bun",
-          "tier": 3
-        }
-      ],
-      "golden": "Bagel"
+      "golden": "Harry F. Duncan"
     }
   ],
   "checkouts": [
     {
-      "text": "What is the name of McDonald's coffee and café brand?",
+      "text": "White Castle's small square hamburgers are best known by what nickname?",
       "answers": [
         {
-          "text": "McCafé",
+          "text": "Sliders",
           "aliases": [
-            "mccafe"
+            "Slider"
           ]
         }
       ]
     },
     {
-      "text": "Which cartoon's 2017 episode set off a frenzy for McDonald's Szechuan Sauce?",
+      "text": "In what year did Burger King roll out the Impossible Whopper nationwide in the U.S.?",
       "answers": [
         {
-          "text": "Rick and Morty",
-          "aliases": [
-            "rick & morty"
-          ]
+          "text": "2019"
         }
       ]
     },
     {
-      "text": "Which Japanese businessman founded McDonald's Japan in 1971?",
+      "text": "In 2023 Five Guys moved its headquarters from Lorton to which Virginia city?",
       "answers": [
         {
-          "text": "Den Fujita",
+          "text": "Alexandria",
           "aliases": [
-            "fujita"
+            "Alexandria, Virginia"
           ]
         }
       ]

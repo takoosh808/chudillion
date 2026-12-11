@@ -1,519 +1,655 @@
 {
   "prompts": [
     {
-      "text": "Name a McDonald's menu item (any country, any era) whose name begins with \"Mc\"",
+      "text": "Name an advertising slogan Burger King has used in the U.S. (current or past)",
+      "answers": [
+        {
+          "text": "Have It Your Way",
+          "tier": 1
+        },
+        {
+          "text": "Home of the Whopper",
+          "tier": 1
+        },
+        {
+          "text": "Be Your Way",
+          "tier": 3
+        },
+        {
+          "text": "You Rule",
+          "tier": 3
+        },
+        {
+          "text": "The Best Food for Fast Times",
+          "aliases": [
+            "Fast Food for Fast Times"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "We Do It Like You'd Do It",
+          "tier": 4
+        },
+        {
+          "text": "Sometimes You Gotta Break the Rules",
+          "tier": 4
+        },
+        {
+          "text": "Get Your Burger's Worth",
+          "tier": 4
+        },
+        {
+          "text": "In the Land of Burgers, Whopper Is King",
+          "tier": 5
+        },
+        {
+          "text": "This Is a Burger King Town",
+          "tier": 5
+        }
+      ],
+      "golden": "Sometimes You Gotta Break the Rules"
+    },
+    {
+      "text": "Name a chicken sandwich McDonald's has sold in the U.S. (current or past)",
       "answers": [
         {
           "text": "McChicken",
           "tier": 1
         },
         {
-          "text": "McFlurry",
-          "tier": 1
-        },
-        {
-          "text": "McRib",
-          "tier": 1
-        },
-        {
-          "text": "McDouble",
-          "tier": 1
-        },
-        {
           "text": "McCrispy",
-          "tier": 2
-        },
-        {
-          "text": "McGriddles",
-          "tier": 2
-        },
-        {
-          "text": "McCafé",
           "aliases": [
-            "mccafe"
+            "Crispy Chicken Sandwich"
           ],
+          "tier": 1
+        },
+        {
+          "text": "Spicy McCrispy",
           "tier": 2
         },
         {
-          "text": "McWrap",
+          "text": "Deluxe McCrispy",
           "tier": 2
         },
         {
-          "text": "McDLT",
+          "text": "Spicy Deluxe McCrispy",
           "tier": 3
         },
         {
-          "text": "McPizza",
+          "text": "Bacon Ranch McCrispy",
           "tier": 3
         },
         {
-          "text": "McLobster",
-          "tier": 3
-        },
-        {
-          "text": "McPlant",
-          "tier": 3
-        },
-        {
-          "text": "McSpicy",
-          "tier": 3
-        },
-        {
-          "text": "McLean Deluxe",
+          "text": "Hot 'n Spicy McChicken",
           "aliases": [
-            "mclean"
+            "Hot and Spicy McChicken"
           ],
           "tier": 3
         },
         {
-          "text": "McAloo Tikki",
+          "text": "Chicken Big Mac",
+          "tier": 3
+        },
+        {
+          "text": "Artisan Grilled Chicken Sandwich",
           "aliases": [
-            "mcaloo"
+            "Artisan Grilled Chicken"
           ],
-          "tier": 3
-        },
-        {
-          "text": "McSkillet Burrito",
-          "tier": 3
-        },
-        {
-          "text": "McChicken Biscuit",
-          "tier": 3
-        },
-        {
-          "text": "McVeggie",
-          "tier": 3
-        },
-        {
-          "text": "McArabia",
           "tier": 4
         },
         {
-          "text": "McBaguette",
+          "text": "Crispy Chicken Deluxe",
           "tier": 4
         },
         {
-          "text": "McSpaghetti",
+          "text": "Premium Crispy Chicken",
+          "aliases": [
+            "Premium Crispy Chicken Sandwich"
+          ],
           "tier": 4
         },
         {
-          "text": "McKroket",
-          "tier": 4
-        },
-        {
-          "text": "McFalafel",
-          "tier": 4
-        },
-        {
-          "text": "McEgg",
-          "tier": 4
-        },
-        {
-          "text": "McMolletes",
-          "tier": 4
-        },
-        {
-          "text": "McCurry Pan",
-          "tier": 4
-        },
-        {
-          "text": "McLaks",
-          "tier": 5
-        },
-        {
-          "text": "McAfrika",
+          "text": "Southern Style Chicken Sandwich",
+          "aliases": [
+            "Southern Style Chicken"
+          ],
           "tier": 5
         }
       ],
-      "golden": "McPizza"
+      "golden": "Southern Style Chicken Sandwich"
     },
     {
-      "text": "Name a side item (not a dessert or drink) that has been on the U.S. McDonald's menu (current or past)",
+      "text": "Name one of the free burger toppings at Five Guys in the U.S.",
       "answers": [
         {
-          "text": "French Fries",
+          "text": "Mayo",
           "aliases": [
-            "fries",
-            "world famous fries"
+            "Mayonnaise"
           ],
           "tier": 1
         },
         {
-          "text": "Apple Slices",
+          "text": "Lettuce",
+          "tier": 1
+        },
+        {
+          "text": "Pickles",
           "aliases": [
-            "apples"
+            "Pickle"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Tomatoes",
+          "aliases": [
+            "Tomato"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Grilled Onions",
+          "tier": 2
+        },
+        {
+          "text": "Grilled Mushrooms",
+          "aliases": [
+            "Mushrooms"
           ],
           "tier": 2
         },
         {
-          "text": "Side Salad",
-          "tier": 2
+          "text": "Ketchup",
+          "tier": 1
         },
         {
-          "text": "Hash Browns",
+          "text": "Mustard",
+          "tier": 1
+        },
+        {
+          "text": "Relish",
+          "tier": 3
+        },
+        {
+          "text": "Onions",
           "aliases": [
-            "hash brown"
+            "Raw Onions"
           ],
           "tier": 2
         },
         {
-          "text": "Fruit 'n Yogurt Parfait",
+          "text": "Jalapeño Peppers",
           "aliases": [
-            "parfait",
-            "yogurt parfait",
-            "fruit and yogurt parfait"
+            "Jalapenos",
+            "Jalapeño"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Green Peppers",
+          "aliases": [
+            "Green Pepper"
           ],
           "tier": 3
         },
         {
-          "text": "Apple Dippers",
-          "tier": 3
-        },
-        {
-          "text": "Cuties",
+          "text": "A.1. Steak Sauce",
           "aliases": [
-            "clementines",
-            "clementine"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Go-GURT",
-          "aliases": [
-            "gogurt"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Mozzarella Sticks",
-          "aliases": [
-            "mozzarella"
+            "A1",
+            "A1 Sauce"
           ],
           "tier": 4
+        },
+        {
+          "text": "BBQ Sauce",
+          "aliases": [
+            "Barbecue Sauce"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Hot Sauce",
+          "tier": 3
         }
       ],
-      "golden": "Mozzarella Sticks"
+      "golden": "A.1. Steak Sauce"
     },
     {
-      "text": "Name a salad that has been on the U.S. McDonald's menu (current or past)",
+      "text": "Name a burger on the U.S. menu of Carl's Jr. or Hardee's as of December 2026",
       "answers": [
         {
-          "text": "Side Salad",
-          "tier": 1
-        },
-        {
-          "text": "Caesar Salad",
+          "text": "Famous Star",
           "aliases": [
-            "chicken caesar salad",
-            "premium caesar salad"
+            "Famous Star with Cheese"
           ],
           "tier": 1
         },
         {
-          "text": "Southwest Salad",
+          "text": "Super Star",
+          "tier": 2
+        },
+        {
+          "text": "Western Bacon Cheeseburger",
           "aliases": [
-            "premium southwest salad",
-            "southwest"
+            "Western Bacon"
           ],
           "tier": 2
         },
         {
-          "text": "Bacon Ranch Salad",
+          "text": "Big Carl",
+          "tier": 3
+        },
+        {
+          "text": "El Diablo",
+          "tier": 3
+        },
+        {
+          "text": "Guacamole Bacon Burger",
+          "tier": 3
+        },
+        {
+          "text": "California Classic Double Cheeseburger",
+          "tier": 4
+        },
+        {
+          "text": "Angus Maximus",
+          "tier": 4
+        },
+        {
+          "text": "Big Cheeseburger",
+          "tier": 3
+        },
+        {
+          "text": "Jalapeño Double Cheeseburger",
           "aliases": [
-            "premium bacon ranch salad"
+            "Jalapeno Double Cheeseburger"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "The Breakfast Burger",
+          "aliases": [
+            "Breakfast Burger"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Hardee's Frisco",
+          "aliases": [
+            "Frisco",
+            "Frisco Burger"
           ],
           "tier": 2
         },
         {
-          "text": "Asian Salad",
+          "text": "Monster Burger",
+          "tier": 3
+        },
+        {
+          "text": "Mushroom & Swiss",
           "aliases": [
-            "premium asian salad"
+            "Mushroom and Swiss"
           ],
           "tier": 3
         },
         {
-          "text": "Fruit & Walnut Salad",
+          "text": "Bacon Cheeseburger",
+          "tier": 2
+        },
+        {
+          "text": "Bacon Double Cheeseburger",
           "aliases": [
-            "fruit and walnut salad"
+            "Double Bacon Cheeseburger"
           ],
-          "tier": 3
-        },
-        {
-          "text": "Chef Salad",
-          "aliases": [
-            "chefs salad"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Shaker Salad",
-          "aliases": [
-            "salad shaker",
-            "salad shakers",
-            "shaker salads"
-          ],
-          "tier": 4
-        },
-        {
-          "text": "Chicken Salad Oriental",
-          "tier": 4
-        },
-        {
-          "text": "Garden Salad",
-          "tier": 4
+          "tier": 2
         }
       ],
-      "golden": "Shaker Salad"
+      "golden": "Angus Maximus"
     },
     {
-      "text": "Name a city that is home to a famous or historic McDonald's location",
+      "text": "Name a burger Whataburger has sold in the U.S. (current or past)",
       "answers": [
         {
-          "text": "San Bernardino",
+          "text": "Whataburger",
           "tier": 1
         },
         {
-          "text": "Des Plaines",
-          "tier": 1
-        },
-        {
-          "text": "Chicago",
-          "tier": 1
-        },
-        {
-          "text": "Downey",
+          "text": "Whataburger Jr.",
+          "aliases": [
+            "Whataburger Junior"
+          ],
           "tier": 2
         },
         {
-          "text": "Moscow",
+          "text": "Double Meat Whataburger",
+          "aliases": [
+            "Double Meat"
+          ],
           "tier": 2
         },
         {
-          "text": "Sedona",
+          "text": "Triple Meat Whataburger",
+          "aliases": [
+            "Triple Meat"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Bacon & Cheese Whataburger",
+          "aliases": [
+            "Bacon and Cheese Whataburger"
+          ],
           "tier": 2
         },
         {
-          "text": "Roswell",
+          "text": "Avocado Bacon Burger",
           "tier": 3
         },
         {
-          "text": "Freeport",
+          "text": "Whataburger Patty Melt",
+          "aliases": [
+            "Patty Melt"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Jalapeño & Cheese Whataburger",
+          "aliases": [
+            "Jalapeno and Cheese Whataburger"
+          ],
           "tier": 3
         },
         {
-          "text": "Beijing",
-          "tier": 3
-        },
-        {
-          "text": "Tokyo",
-          "tier": 3
-        },
-        {
-          "text": "Oak Brook",
-          "tier": 3
-        },
-        {
-          "text": "Taupo",
+          "text": "Sweet & Spicy Bacon Burger",
+          "aliases": [
+            "Sweet and Spicy Bacon Burger"
+          ],
           "tier": 4
         },
         {
-          "text": "Rome",
+          "text": "Green Chile Double",
           "tier": 4
+        },
+        {
+          "text": "Bacon Wrangler Double",
+          "tier": 4,
+          "aliases": [
+            "Bacon Wrangler"
+          ]
         }
       ],
-      "golden": "Taupo"
+      "golden": "Green Chile Double"
     },
     {
-      "text": "Name a country McDonald's has completely withdrawn from",
+      "text": "Name a person who founded or co-founded a U.S. burger chain",
       "answers": [
         {
-          "text": "Russia",
+          "text": "Dave Thomas",
+          "aliases": [
+            "R. David Thomas"
+          ],
           "tier": 1
         },
         {
-          "text": "Iceland",
-          "tier": 2
-        },
-        {
-          "text": "Bolivia",
-          "tier": 2
-        },
-        {
-          "text": "Belarus",
-          "tier": 3
-        },
-        {
-          "text": "Kazakhstan",
-          "tier": 3
-        },
-        {
-          "text": "Jamaica",
-          "tier": 3
-        },
-        {
-          "text": "Barbados",
-          "tier": 4
-        },
-        {
-          "text": "North Macedonia",
+          "text": "Richard McDonald",
           "aliases": [
-            "macedonia"
+            "Dick McDonald"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Maurice McDonald",
+          "aliases": [
+            "Mac McDonald"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Carl Karcher",
+          "tier": 2
+        },
+        {
+          "text": "Harry Snyder",
+          "tier": 3
+        },
+        {
+          "text": "Esther Snyder",
+          "tier": 3
+        },
+        {
+          "text": "Wilber Hardee",
+          "tier": 3
+        },
+        {
+          "text": "Craig Culver",
+          "tier": 3
+        },
+        {
+          "text": "Jerry Murrell",
+          "tier": 3
+        },
+        {
+          "text": "Danny Meyer",
+          "tier": 3
+        },
+        {
+          "text": "Walter Anderson",
+          "aliases": [
+            "Walt Anderson"
           ],
           "tier": 4
         },
         {
-          "text": "Montenegro",
+          "text": "Billy Ingram",
+          "aliases": [
+            "E. W. Ingram"
+          ],
           "tier": 4
+        },
+        {
+          "text": "Robert O. Peterson",
+          "aliases": [
+            "Robert Peterson"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Harmon Dobson",
+          "tier": 4
+        },
+        {
+          "text": "Paul Burton",
+          "tier": 5
+        },
+        {
+          "text": "Troy Smith",
+          "tier": 4
+        },
+        {
+          "text": "Gus Belt",
+          "tier": 4
+        },
+        {
+          "text": "Roy Allen",
+          "tier": 4
+        },
+        {
+          "text": "Frank Wright",
+          "tier": 4
+        },
+        {
+          "text": "Bob Wian",
+          "tier": 4
+        },
+        {
+          "text": "Lovie Yancey",
+          "tier": 5
+        },
+        {
+          "text": "Dick Spady",
+          "tier": 5
+        },
+        {
+          "text": "James McLamore",
+          "aliases": [
+            "Jim McLamore"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "David Edgerton",
+          "tier": 4
+        },
+        {
+          "text": "Sherb Noble",
+          "tier": 5
+        },
+        {
+          "text": "Gino Marchetti",
+          "tier": 5
+        },
+        {
+          "text": "Morris Reaves",
+          "tier": 5
+        },
+        {
+          "text": "Phil Romano",
+          "tier": 5
+        },
+        {
+          "text": "Ronn Teitelbaum",
+          "tier": 5
+        },
+        {
+          "text": "Adam Fleischman",
+          "tier": 5
         }
       ],
-      "golden": "Iceland"
+      "golden": "Lovie Yancey"
     },
     {
-      "text": "Name a McDonald's menu item (any country, any era) with the word \"Burger\" in its name",
+      "text": "Name a menu item at Freddy's Frozen Custard & Steakburgers in the U.S. (current or past)",
       "answers": [
         {
-          "text": "Hamburger",
-          "tier": 1
-        },
-        {
-          "text": "Cheeseburger",
-          "tier": 1
-        },
-        {
-          "text": "Double Cheeseburger",
-          "tier": 1
-        },
-        {
-          "text": "Triple Cheeseburger",
-          "tier": 2
-        },
-        {
-          "text": "Bacon Clubhouse Burger",
-          "tier": 2
-        },
-        {
-          "text": "Grilled Onion Cheddar Burger",
-          "tier": 2
-        },
-        {
-          "text": "Teriyaki McBurger",
+          "text": "Original Double",
           "aliases": [
-            "teriyaki burger"
+            "Freddy's Original Double"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Bacon & Cheese Double",
+          "aliases": [
+            "Original Bacon and Cheese Double"
           ],
           "tier": 2
         },
         {
-          "text": "Hula Burger",
+          "text": "Prime Rib Steakburger",
           "tier": 3
         },
         {
-          "text": "Tsukimi Burger",
+          "text": "California Style Double",
           "tier": 3
         },
         {
-          "text": "Prosperity Burger",
-          "tier": 3
-        },
-        {
-          "text": "Samurai Pork Burger",
-          "tier": 3
-        },
-        {
-          "text": "Green Chile Double Cheeseburger",
+          "text": "Jalapeño Pepper Jack Double",
           "aliases": [
-            "green chile cheeseburger"
+            "Jalapeno Pepper Jack Double"
           ],
           "tier": 3
         },
         {
-          "text": "Bulgogi Burger",
+          "text": "Original Double Patty Melt",
+          "aliases": [
+            "Patty Melt"
+          ],
           "tier": 3
         },
         {
-          "text": "Nasi Lemak Burger",
+          "text": "Grilled Cheese Steakburger",
           "tier": 4
         },
         {
-          "text": "Big Brekkie Burger",
+          "text": "Cheese Curds",
+          "tier": 2
+        },
+        {
+          "text": "Chili Cheese Fries",
+          "tier": 2
+        },
+        {
+          "text": "Shoestring Fries",
+          "aliases": [
+            "Fries",
+            "Freddy's Fries"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Signature Turtle Concrete",
+          "aliases": [
+            "Turtle Concrete"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Reese's Royale",
+          "aliases": [
+            "Reese's Royale Concrete"
+          ],
           "tier": 4
+        },
+        {
+          "text": "Strawberry Dreamcake",
+          "tier": 4
+        },
+        {
+          "text": "Dirt 'N Worms",
+          "aliases": [
+            "Dirt and Worms"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Chocolate Brownie Delight",
+          "tier": 4
+        },
+        {
+          "text": "Root Beer Float",
+          "tier": 2
         }
       ],
-      "golden": "Hula Burger"
-    },
-    {
-      "text": "Name a milkshake flavor that has been sold at U.S. McDonald's (current or past)",
-      "answers": [
-        {
-          "text": "Chocolate Shake",
-          "aliases": [
-            "chocolate"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Vanilla Shake",
-          "aliases": [
-            "vanilla"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Strawberry Shake",
-          "aliases": [
-            "strawberry"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Shamrock Shake",
-          "aliases": [
-            "shamrock"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Grimace Shake",
-          "aliases": [
-            "grimace"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Eggnog Shake",
-          "aliases": [
-            "eggnog"
-          ],
-          "tier": 4
-        }
-      ],
-      "golden": "Eggnog Shake"
+      "golden": "Dirt 'N Worms"
     }
   ],
   "checkouts": [
     {
-      "text": "Which McDonaldland character is known for stealing hamburgers?",
+      "text": "How many beef patties are in an In-N-Out Flying Dutchman?",
       "answers": [
         {
-          "text": "Hamburglar",
+          "text": "2",
           "aliases": [
-            "the hamburglar"
+            "Two"
           ]
         }
       ]
     },
     {
-      "text": "The Filet-O-Fish was created to win back Catholic customers who skipped meat during which religious season?",
+      "text": "Shake Shack began in 2001 as a hot dog cart in which New York City park?",
       "answers": [
         {
-          "text": "Lent"
+          "text": "Madison Square Park",
+          "aliases": [
+            "Madison Square"
+          ]
         }
       ]
     },
     {
-      "text": "Which future TV weatherman was the first person to portray Ronald McDonald, in 1963?",
+      "text": "In what year did Dairy Queen introduce the Breeze?",
       "answers": [
         {
-          "text": "Willard Scott"
+          "text": "1990"
         }
       ]
     }

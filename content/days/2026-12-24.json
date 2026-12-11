@@ -1,279 +1,448 @@
 {
   "prompts": [
     {
-      "text": "Name a U.S. McDonald's menu item with \"Pounder\" in its official name (current or past)",
+      "text": "Name a country that joined the EU in 2004 or later where Burger King has restaurants (as of 2026)",
       "answers": [
         {
-          "text": "Quarter Pounder with Cheese",
-          "aliases": [
-            "qpc"
-          ],
+          "text": "Poland",
           "tier": 1
         },
         {
-          "text": "Quarter Pounder",
-          "tier": 1
+          "text": "Czech Republic",
+          "tier": 1,
+          "aliases": [
+            "Czechia"
+          ]
         },
         {
-          "text": "Double Quarter Pounder with Cheese",
-          "aliases": [
-            "dqpc"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Bacon Quarter Pounder with Cheese",
-          "aliases": [
-            "bacon quarter pounder"
-          ],
+          "text": "Hungary",
           "tier": 2
         },
         {
-          "text": "Quarter Pounder with Cheese Deluxe",
-          "aliases": [
-            "quarter pounder deluxe"
-          ],
+          "text": "Romania",
           "tier": 2
         },
         {
-          "text": "Angus Third Pounder",
-          "aliases": [
-            "third pounder"
-          ],
-          "tier": 3
-        }
-      ],
-      "golden": "Angus Third Pounder"
-    },
-    {
-      "text": "Name a U.S. McDonald's menu item with \"Big\" in its official name (current or past)",
-      "answers": [
-        {
-          "text": "Big Mac",
-          "aliases": [
-            "bigmac"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Big Breakfast",
-          "tier": 2
-        },
-        {
-          "text": "Big Breakfast with Hotcakes",
-          "tier": 2
-        },
-        {
-          "text": "Chicken Big Mac",
-          "tier": 2
-        },
-        {
-          "text": "Big N' Tasty",
-          "aliases": [
-            "big and tasty"
-          ],
-          "tier": 3
-        }
-      ],
-      "golden": "Big N' Tasty"
-    },
-    {
-      "text": "Name a McDonald's character, menu item, or promotion with \"Grimace\" in its name",
-      "answers": [
-        {
-          "text": "Grimace",
-          "tier": 1
-        },
-        {
-          "text": "Grimace Shake",
-          "tier": 1
-        },
-        {
-          "text": "Grimace Birthday Meal",
-          "aliases": [
-            "grimace birthday"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Grimace's Birthday Game",
-          "aliases": [
-            "grimaces birthday game"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Uncle O'Grimacey",
+          "text": "Bulgaria",
           "tier": 3
         },
         {
-          "text": "Evil Grimace",
-          "tier": 3
-        }
-      ],
-      "golden": "Evil Grimace"
-    },
-    {
-      "text": "Name one of the four official Chicken McNugget shapes",
-      "answers": [
-        {
-          "text": "Boot",
-          "tier": 1
-        },
-        {
-          "text": "Ball",
-          "tier": 2
-        },
-        {
-          "text": "Bell",
+          "text": "Croatia",
           "tier": 3
         },
         {
-          "text": "Bone",
-          "aliases": [
-            "bow tie",
-            "bowtie"
-          ],
+          "text": "Cyprus",
+          "tier": 3
+        },
+        {
+          "text": "Malta",
+          "tier": 3
+        },
+        {
+          "text": "Slovenia",
+          "tier": 4
+        },
+        {
+          "text": "Estonia",
+          "tier": 4
+        },
+        {
+          "text": "Latvia",
+          "tier": 4
+        },
+        {
+          "text": "Lithuania",
           "tier": 4
         }
       ],
-      "golden": "Bone"
+      "golden": "Malta"
     },
     {
-      "text": "Name a sauce with \"Sauce\" in its official name that McDonald's has offered in the U.S. (current or past)",
+      "text": "Name a country or territory in East or Central Asia or Oceania where Burger King has restaurants (as of 2026)",
       "answers": [
         {
-          "text": "Big Mac Sauce",
-          "aliases": [
-            "mac sauce"
-          ],
+          "text": "China",
           "tier": 1
         },
         {
-          "text": "Tartar Sauce",
+          "text": "Japan",
           "tier": 1
         },
         {
-          "text": "Szechuan Sauce",
-          "tier": 2
-        },
-        {
-          "text": "Mighty Hot Sauce",
-          "tier": 2
-        },
-        {
-          "text": "Barbecue Sauce",
+          "text": "South Korea",
+          "tier": 1,
           "aliases": [
-            "bbq sauce"
-          ],
+            "Korea"
+          ]
+        },
+        {
+          "text": "Australia",
+          "tier": 1
+        },
+        {
+          "text": "New Zealand",
           "tier": 2
         },
         {
-          "text": "Picante Sauce",
+          "text": "Taiwan",
+          "tier": 2
+        },
+        {
+          "text": "Hong Kong",
           "tier": 3
         },
         {
-          "text": "Arch Sauce",
+          "text": "Guam",
           "tier": 3
+        },
+        {
+          "text": "Kazakhstan",
+          "tier": 3
+        },
+        {
+          "text": "Mongolia",
+          "tier": 4
+        },
+        {
+          "text": "Uzbekistan",
+          "tier": 4
+        },
+        {
+          "text": "Fiji",
+          "tier": 4
+        },
+        {
+          "text": "French Polynesia",
+          "tier": 5,
+          "aliases": [
+            "Tahiti"
+          ]
+        },
+        {
+          "text": "New Caledonia",
+          "tier": 5
         }
       ],
-      "golden": "Arch Sauce"
+      "golden": "New Caledonia"
     },
     {
-      "text": "Name a U.S. McDonald's menu item with \"McMuffin\" or \"McGriddles\" in its official name (current or past)",
+      "text": "Name a country outside the U.S. where Fatburger has operated restaurants (through 2025)",
       "answers": [
         {
-          "text": "Egg McMuffin",
+          "text": "Canada",
           "tier": 1
         },
         {
-          "text": "Sausage McMuffin with Egg",
-          "tier": 1
+          "text": "United Arab Emirates",
+          "tier": 2,
+          "aliases": [
+            "UAE"
+          ]
         },
         {
-          "text": "Sausage McMuffin",
-          "tier": 1
-        },
-        {
-          "text": "Sausage McGriddles",
+          "text": "China",
           "tier": 2
         },
         {
-          "text": "Bacon, Egg & Cheese McGriddles",
-          "aliases": [
-            "bacon egg and cheese mcgriddles"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Sausage, Egg & Cheese McGriddles",
-          "aliases": [
-            "sausage egg and cheese mcgriddles"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Egg White Delight McMuffin",
-          "aliases": [
-            "egg white delight"
-          ],
+          "text": "Pakistan",
           "tier": 3
+        },
+        {
+          "text": "Japan",
+          "tier": 3
+        },
+        {
+          "text": "Qatar",
+          "tier": 3
+        },
+        {
+          "text": "Singapore",
+          "tier": 3
+        },
+        {
+          "text": "Kuwait",
+          "tier": 3
+        },
+        {
+          "text": "Iraq",
+          "tier": 4
+        },
+        {
+          "text": "Indonesia",
+          "tier": 4
+        },
+        {
+          "text": "Tunisia",
+          "tier": 4
         }
       ],
-      "golden": "Egg White Delight McMuffin"
+      "golden": "Tunisia"
     },
     {
-      "text": "Name a U.S. McDonald's menu item with \"Snack\" in its official name (current or past)",
+      "text": "Name a U.S.-founded burger chain with restaurants in Canada (as of 2025)",
       "answers": [
         {
-          "text": "Snack Wrap",
+          "text": "McDonald's",
+          "tier": 1,
+          "aliases": [
+            "McDonalds"
+          ]
+        },
+        {
+          "text": "Burger King",
+          "tier": 1,
+          "aliases": [
+            "BK"
+          ]
+        },
+        {
+          "text": "Wendy's",
           "tier": 1
         },
         {
-          "text": "Ranch Snack Wrap",
-          "tier": 2
-        },
-        {
-          "text": "Honey Mustard Snack Wrap",
-          "tier": 2
-        },
-        {
-          "text": "Snack Size McFlurry",
-          "tier": 2
-        },
-        {
-          "text": "Chipotle BBQ Snack Wrap",
+          "text": "Dairy Queen",
+          "tier": 1,
           "aliases": [
-            "chipotle barbecue snack wrap"
-          ],
+            "DQ"
+          ]
+        },
+        {
+          "text": "A&W",
+          "tier": 1,
+          "aliases": [
+            "A and W"
+          ]
+        },
+        {
+          "text": "Five Guys",
+          "tier": 2
+        },
+        {
+          "text": "Shake Shack",
           "tier": 3
+        },
+        {
+          "text": "Smashburger",
+          "tier": 4
+        },
+        {
+          "text": "Fatburger",
+          "tier": 4
+        },
+        {
+          "text": "Johnny Rockets",
+          "tier": 4
         }
       ],
-      "golden": "Chipotle BBQ Snack Wrap"
+      "golden": "Johnny Rockets"
+    },
+    {
+      "text": "Name a city in the U.S. South where a U.S. burger chain opened its first location",
+      "answers": [
+        {
+          "text": "Miami",
+          "tier": 1
+        },
+        {
+          "text": "Chattanooga",
+          "tier": 3
+        },
+        {
+          "text": "Jacksonville",
+          "tier": 3
+        },
+        {
+          "text": "Greenville",
+          "tier": 3
+        },
+        {
+          "text": "Arlington",
+          "tier": 3
+        },
+        {
+          "text": "Mobile",
+          "tier": 4
+        },
+        {
+          "text": "Greensboro",
+          "tier": 4
+        },
+        {
+          "text": "Louisville",
+          "tier": 4
+        },
+        {
+          "text": "Dallas",
+          "tier": 4
+        },
+        {
+          "text": "Dundalk",
+          "tier": 5
+        },
+        {
+          "text": "Winter Haven",
+          "tier": 5
+        }
+      ],
+      "golden": "Winter Haven"
+    },
+    {
+      "text": "Name a real person who starred in or voiced TV ads for Wendy's, Burger King, Sonic or Jack in the Box (any era)",
+      "answers": [
+        {
+          "text": "Dave Thomas",
+          "tier": 1
+        },
+        {
+          "text": "Clara Peller",
+          "tier": 2
+        },
+        {
+          "text": "Sarah Michelle Gellar",
+          "tier": 2
+        },
+        {
+          "text": "Wendy Thomas",
+          "tier": 3
+        },
+        {
+          "text": "Mark Hamill",
+          "tier": 3
+        },
+        {
+          "text": "Dan Cortese",
+          "tier": 4
+        },
+        {
+          "text": "T.J. Jagodowski",
+          "tier": 4,
+          "aliases": [
+            "TJ Jagodowski"
+          ]
+        },
+        {
+          "text": "Peter Grosz",
+          "tier": 4
+        },
+        {
+          "text": "Jane Krakowski",
+          "tier": 4
+        },
+        {
+          "text": "Ellie Kemper",
+          "tier": 4
+        },
+        {
+          "text": "Dick Sittig",
+          "tier": 5,
+          "aliases": [
+            "Rick Sittig",
+            "Richard Sittig"
+          ]
+        }
+      ],
+      "golden": "Dick Sittig"
+    },
+    {
+      "text": "Name a style or branded variety of fries sold by a U.S. burger chain (current or past)",
+      "answers": [
+        {
+          "text": "Crinkle-Cut Fries",
+          "tier": 1,
+          "aliases": [
+            "Crinkle Cut",
+            "Crinkle Fries"
+          ]
+        },
+        {
+          "text": "Curly Fries",
+          "tier": 1,
+          "aliases": [
+            "Curly"
+          ]
+        },
+        {
+          "text": "Cajun Fries",
+          "tier": 2,
+          "aliases": [
+            "Cajun",
+            "Cajun Style"
+          ]
+        },
+        {
+          "text": "Shoestring Fries",
+          "tier": 2,
+          "aliases": [
+            "Shoestring"
+          ]
+        },
+        {
+          "text": "Seasoned Fries",
+          "tier": 2,
+          "aliases": [
+            "Seasoned"
+          ]
+        },
+        {
+          "text": "Natural-Cut Fries",
+          "tier": 3,
+          "aliases": [
+            "Natural Cut",
+            "Sea Salt Fries"
+          ]
+        },
+        {
+          "text": "Groovy Fries",
+          "tier": 3
+        },
+        {
+          "text": "Smash Fries",
+          "tier": 4
+        },
+        {
+          "text": "Skinny Fries",
+          "tier": 4
+        },
+        {
+          "text": "Fat Fries",
+          "tier": 4,
+          "aliases": [
+            "Steak Fries"
+          ]
+        },
+        {
+          "text": "Satisfries",
+          "tier": 4
+        }
+      ],
+      "golden": "Satisfries"
     }
   ],
   "checkouts": [
     {
-      "text": "What is McDonald's kids' meal that comes with a toy called?",
+      "text": "What is the name of Burger King's bearded, crowned mascot?",
       "answers": [
         {
-          "text": "Happy Meal"
+          "text": "The King",
+          "aliases": [
+            "King"
+          ]
         }
       ]
     },
     {
-      "text": "What was the real first name of \"Mac\" McDonald, co-founder of McDonald's?",
+      "text": "In what year did Dave Thomas open the first Wendy's in Columbus, Ohio?",
       "answers": [
         {
-          "text": "Maurice"
+          "text": "1969"
         }
       ]
     },
     {
-      "text": "What is the title of Ray Kroc's 1977 autobiography?",
+      "text": "Burger King's \"Have It Your Way\" slogan debuted in what year?",
       "answers": [
         {
-          "text": "Grinding It Out"
+          "text": "1974"
         }
       ]
     }

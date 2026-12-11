@@ -1,567 +1,538 @@
 {
   "prompts": [
     {
-      "text": "Name a menu item McDonald's has sold in Japan that has never been on the regular U.S. menu",
+      "text": "Name a Burger King U.S. ad campaign or marketing stunt (a named campaign, not a slogan; current or past)",
       "answers": [
         {
-          "text": "Ebi Filet-O",
-          "aliases": [
-            "ebi",
-            "shrimp burger",
-            "ebi burger"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Teriyaki McBurger",
-          "aliases": [
-            "teriyaki burger"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Shaka Shaka Chicken",
+          "text": "Subservient Chicken",
           "tier": 2
         },
         {
-          "text": "Tsukimi Burger",
+          "text": "Moldy Whopper",
           "aliases": [
-            "moon viewing burger",
-            "tsukimi"
+            "Mouldy Whopper"
           ],
           "tier": 2
         },
         {
-          "text": "Gracoro",
+          "text": "Where's Herb?",
           "aliases": [
-            "gracoro burger"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Chicken Tatsuta",
-          "aliases": [
-            "tatsuta"
+            "Find Herb"
           ],
           "tier": 3
         },
         {
-          "text": "Mega Mac",
+          "text": "Whopper Detour",
           "tier": 3
         },
         {
-          "text": "Bacon Potato Pie",
-          "tier": 3
-        },
-        {
-          "text": "Shaka Shaka Potato",
-          "tier": 3
-        },
-        {
-          "text": "Samurai Mac",
-          "tier": 4
-        }
-      ],
-      "golden": "Gracoro"
-    },
-    {
-      "text": "Name a breakfast item that is not a sandwich and has been on the U.S. McDonald's menu (current or past)",
-      "answers": [
-        {
-          "text": "Hash Browns",
-          "aliases": [
-            "hash brown"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Hotcakes",
-          "aliases": [
-            "pancakes",
-            "hot cakes"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Hotcakes and Sausage",
-          "aliases": [
-            "hotcakes with sausage"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Big Breakfast",
-          "tier": 2
-        },
-        {
-          "text": "Big Breakfast with Hotcakes",
-          "tier": 2
-        },
-        {
-          "text": "Sausage Burrito",
-          "aliases": [
-            "breakfast burrito"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Fruit & Maple Oatmeal",
-          "aliases": [
-            "oatmeal",
-            "fruit and maple oatmeal"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Fruit 'n Yogurt Parfait",
-          "aliases": [
-            "parfait",
-            "yogurt parfait",
-            "fruit and yogurt parfait"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "McSkillet Burrito",
-          "aliases": [
-            "mcskillet"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Cinnamon Melts",
+          "text": "Whopper Sacrifice",
           "tier": 4
         },
         {
-          "text": "Deluxe Breakfast",
-          "tier": 4
-        }
-      ],
-      "golden": "Cinnamon Melts"
-    },
-    {
-      "text": "Name a dessert or sweet treat that has been on the U.S. McDonald's menu, other than McFlurries and shakes (current or past)",
-      "answers": [
-        {
-          "text": "Baked Apple Pie",
+          "text": "Google Home ad",
           "aliases": [
-            "apple pie"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Vanilla Cone",
-          "aliases": [
-            "ice cream cone",
-            "cone"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Hot Fudge Sundae",
-          "tier": 1
-        },
-        {
-          "text": "Hot Caramel Sundae",
-          "aliases": [
-            "caramel sundae"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Chocolate Chip Cookie",
-          "tier": 2
-        },
-        {
-          "text": "Holiday Pie",
-          "tier": 2
-        },
-        {
-          "text": "Strawberry Sundae",
-          "tier": 2
-        },
-        {
-          "text": "Fried Apple Pie",
-          "aliases": [
-            "fried pie"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Strawberry & Crème Pie",
-          "aliases": [
-            "strawberry and creme pie",
-            "strawberry creme pie"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Pumpkin & Crème Pie",
-          "aliases": [
-            "pumpkin and creme pie",
-            "pumpkin creme pie"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Cherry Pie",
-          "tier": 3
-        },
-        {
-          "text": "Oatmeal Raisin Cookie",
-          "tier": 3
-        },
-        {
-          "text": "McDonaldland Cookies",
-          "tier": 4
-        },
-        {
-          "text": "Haupia Pie",
-          "aliases": [
-            "haupia"
+            "OK Google ad"
           ],
           "tier": 4
         },
         {
-          "text": "Taro Pie",
-          "tier": 4
-        }
-      ],
-      "golden": "McDonaldland Cookies"
-    },
-    {
-      "text": "Name a McDonald's item sold only in certain U.S. states or regions, not nationwide (current or past)",
-      "answers": [
-        {
-          "text": "McLobster",
-          "aliases": [
-            "lobster roll"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Spam, Eggs and Rice",
-          "aliases": [
-            "spam eggs rice",
-            "spam breakfast"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Haupia Pie",
-          "aliases": [
-            "haupia"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Taro Pie",
-          "tier": 2
-        },
-        {
-          "text": "Saimin",
-          "tier": 3
-        },
-        {
-          "text": "Green Chile Double Cheeseburger",
-          "aliases": [
-            "green chile cheeseburger"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Denali Mac",
-          "tier": 3
-        },
-        {
-          "text": "Portuguese Sausage, Eggs and Rice",
-          "aliases": [
-            "portuguese sausage"
-          ],
-          "tier": 4
-        }
-      ],
-      "golden": "Saimin"
-    },
-    {
-      "text": "Name one of the ingredients sung in McDonald's 1970s Big Mac jingle (\"Two all-beef patties...\")",
-      "answers": [
-        {
-          "text": "Two All-Beef Patties",
-          "aliases": [
-            "all beef patties",
-            "beef patties",
-            "patties",
-            "beef"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Special Sauce",
-          "aliases": [
-            "sauce",
-            "big mac sauce",
-            "mac sauce"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Lettuce",
-          "tier": 1
-        },
-        {
-          "text": "Cheese",
-          "tier": 1
-        },
-        {
-          "text": "Pickles",
-          "aliases": [
-            "pickle"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Onions",
-          "aliases": [
-            "onion"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Sesame Seed Bun",
-          "aliases": [
-            "sesame bun",
-            "bun",
-            "sesame seed"
-          ],
-          "tier": 3
-        }
-      ],
-      "golden": "Sesame Seed Bun"
-    },
-    {
-      "text": "Name a company, chain, or spin-off brand that McDonald's Corporation has owned or invested in, other than McDonald's restaurants",
-      "answers": [
-        {
-          "text": "Chipotle",
-          "aliases": [
-            "chipotle mexican grill"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "McCafé",
-          "aliases": [
-            "mccafe"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Boston Market",
-          "tier": 2
-        },
-        {
-          "text": "CosMc's",
-          "aliases": [
-            "cosmcs"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Donatos Pizza",
-          "aliases": [
-            "donatos"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Pret A Manger",
-          "aliases": [
-            "pret"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Redbox",
+          "text": "Real Meals",
           "tier": 4
         },
         {
-          "text": "Dynamic Yield",
-          "tier": 4
-        },
-        {
-          "text": "Golden Arch Hotel",
-          "tier": 4
-        },
-        {
-          "text": "Apprente",
-          "tier": 5
-        }
-      ],
-      "golden": "Redbox"
-    },
-    {
-      "text": "Name a country in Asia or Oceania where McDonald's operates restaurants today",
-      "answers": [
-        {
-          "text": "Japan",
-          "tier": 1
-        },
-        {
-          "text": "China",
-          "tier": 1
-        },
-        {
-          "text": "Australia",
-          "tier": 1
-        },
-        {
-          "text": "India",
-          "tier": 1
-        },
-        {
-          "text": "Philippines",
-          "tier": 2
-        },
-        {
-          "text": "South Korea",
+          "text": "Scary Clown Night",
           "aliases": [
-            "korea"
+            "Scary Clown Day"
           ],
-          "tier": 2
-        },
-        {
-          "text": "Singapore",
-          "tier": 2
-        },
-        {
-          "text": "Malaysia",
-          "tier": 2
-        },
-        {
-          "text": "Indonesia",
-          "tier": 2
-        },
-        {
-          "text": "Thailand",
-          "tier": 2
-        },
-        {
-          "text": "New Zealand",
-          "tier": 2
-        },
-        {
-          "text": "Taiwan",
-          "tier": 2
-        },
-        {
-          "text": "Vietnam",
-          "tier": 3
-        },
-        {
-          "text": "Pakistan",
-          "tier": 3
-        },
-        {
-          "text": "Saudi Arabia",
-          "tier": 3
-        },
-        {
-          "text": "United Arab Emirates",
-          "aliases": [
-            "uae",
-            "emirates"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Israel",
-          "tier": 3
-        },
-        {
-          "text": "Turkey",
-          "aliases": [
-            "turkiye"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Qatar",
-          "tier": 4
-        },
-        {
-          "text": "Kuwait",
-          "tier": 4
-        },
-        {
-          "text": "Bahrain",
-          "tier": 4
-        },
-        {
-          "text": "Oman",
-          "tier": 4
-        },
-        {
-          "text": "Jordan",
-          "tier": 4
-        },
-        {
-          "text": "Lebanon",
-          "tier": 4
-        },
-        {
-          "text": "Georgia",
-          "tier": 4
-        },
-        {
-          "text": "Azerbaijan",
-          "tier": 4
-        },
-        {
-          "text": "Sri Lanka",
-          "tier": 4
-        },
-        {
-          "text": "Brunei",
           "tier": 5
         },
         {
-          "text": "Fiji",
+          "text": "Mister Rodney",
+          "aliases": [
+            "Mr Rodney"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Upside Down Whopper",
+          "tier": 4
+        }
+      ],
+      "golden": "Mister Rodney"
+    },
+    {
+      "text": "Name a McFlurry flavor sold in the U.S. (current or past)",
+      "answers": [
+        {
+          "text": "Oreo",
+          "tier": 1
+        },
+        {
+          "text": "M&M's",
+          "aliases": [
+            "M&M"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Butterfinger",
+          "tier": 2
+        },
+        {
+          "text": "Rolo",
+          "tier": 3
+        },
+        {
+          "text": "Twix",
+          "tier": 3
+        },
+        {
+          "text": "Pralines & Cream",
+          "aliases": [
+            "Pralines and Cream"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Hershey's S'mores",
+          "aliases": [
+            "S'mores"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Stroopwafel",
+          "tier": 4
+        },
+        {
+          "text": "Heath",
+          "tier": 4
+        },
+        {
+          "text": "Nestlé Crunch",
+          "aliases": [
+            "Nestle Crunch"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Snickers",
+          "tier": 3
+        },
+        {
+          "text": "Reese's",
+          "tier": 3
+        },
+        {
+          "text": "Oreo Shamrock",
+          "tier": 5
+        },
+        {
+          "text": "Strawberry Shortcake",
+          "tier": 3
+        },
+        {
+          "text": "Grandma McFlurry",
+          "tier": 4,
+          "aliases": [
+            "Grandma"
+          ]
+        },
+        {
+          "text": "Peanut Butter Crunch Delight",
+          "tier": 4,
+          "aliases": [
+            "Peanut Butter Crunch"
+          ]
+        },
+        {
+          "text": "Kit Kat Banana Split",
+          "tier": 4,
+          "aliases": [
+            "Banana Split"
+          ]
+        }
+      ],
+      "golden": "Stroopwafel"
+    },
+    {
+      "text": "Name a beef burger Wendy's has sold in the U.S. (current or past)",
+      "answers": [
+        {
+          "text": "Dave's Single",
+          "aliases": [
+            "Daves Single"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Dave's Double",
+          "tier": 2
+        },
+        {
+          "text": "Dave's Triple",
+          "tier": 2
+        },
+        {
+          "text": "Baconator",
+          "tier": 1
+        },
+        {
+          "text": "Son of Baconator",
+          "tier": 2
+        },
+        {
+          "text": "Jr. Bacon Cheeseburger",
+          "aliases": [
+            "JBC",
+            "Junior Bacon Cheeseburger"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Jr. Cheeseburger",
+          "aliases": [
+            "Junior Cheeseburger"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Jr. Cheeseburger Deluxe",
+          "tier": 3
+        },
+        {
+          "text": "Jr. Hamburger",
+          "aliases": [
+            "Junior Hamburger"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Double Stack",
+          "tier": 2
+        },
+        {
+          "text": "Bacon Double Stack",
+          "tier": 3
+        },
+        {
+          "text": "Big Bacon Classic",
+          "tier": 3
+        },
+        {
+          "text": "Pretzel Bacon Pub Cheeseburger",
+          "aliases": [
+            "Pretzel Bacon Cheeseburger"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Smoky Mushroom Bacon Cheeseburger",
+          "tier": 4
+        },
+        {
+          "text": "Bacon & Blue Burger",
+          "aliases": [
+            "Bacon and Blue"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Bacon Mushroom Melt",
+          "tier": 4
+        }
+      ],
+      "golden": "Bacon & Blue Burger"
+    },
+    {
+      "text": "Name an advertising slogan Dairy Queen has used in the U.S. (current or past)",
+      "answers": [
+        {
+          "text": "We Treat You Right",
+          "tier": 1
+        },
+        {
+          "text": "Hot Eats, Cool Treats",
+          "tier": 2
+        },
+        {
+          "text": "Fan Food, Not Fast Food",
+          "tier": 2
+        },
+        {
+          "text": "Happy Tastes Good",
+          "tier": 3
+        },
+        {
+          "text": "So Good It's RiDQulous",
+          "aliases": [
+            "So Good It's Ridiculous"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Live a Little",
+          "tier": 4
+        },
+        {
+          "text": "It's a Real Treat",
+          "tier": 4
+        },
+        {
+          "text": "Meet Me at DQ",
+          "tier": 4
+        },
+        {
+          "text": "Something Different",
+          "tier": 5
+        },
+        {
+          "text": "Think DQ",
+          "aliases": [
+            "Think Food Think DQ"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "So Good It's RiDQulous"
+    },
+    {
+      "text": "Name a breakfast item Jack in the Box has sold in the U.S. (current or past)",
+      "answers": [
+        {
+          "text": "Breakfast Jack",
+          "tier": 1
+        },
+        {
+          "text": "Sausage Breakfast Jack",
+          "tier": 2
+        },
+        {
+          "text": "Bacon Breakfast Jack",
+          "tier": 2
+        },
+        {
+          "text": "Supreme Croissant",
+          "tier": 2
+        },
+        {
+          "text": "Sausage Croissant",
+          "tier": 2
+        },
+        {
+          "text": "Supreme Sourdough Breakfast Sandwich",
+          "aliases": [
+            "Sourdough Breakfast Sandwich"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Extreme Sausage Sandwich",
+          "tier": 4
+        },
+        {
+          "text": "Loaded Breakfast Sandwich",
+          "tier": 3
+        },
+        {
+          "text": "Ultimate Breakfast Sandwich",
+          "tier": 3
+        },
+        {
+          "text": "Meat Lovers Burrito",
+          "aliases": [
+            "Meat Lover's Burrito"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Hash Brown",
+          "aliases": [
+            "Hash Browns"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "French Toast Sticks",
+          "tier": 2
+        }
+      ],
+      "golden": "Extreme Sausage Sandwich"
+    },
+    {
+      "text": "Name a U.S. burger chain named after a real person (its founder or a family member), current or past",
+      "answers": [
+        {
+          "text": "McDonald's",
+          "tier": 1
+        },
+        {
+          "text": "Wendy's",
+          "tier": 1
+        },
+        {
+          "text": "Carl's Jr.",
+          "aliases": [
+            "Carls Jr"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Hardee's",
+          "tier": 2
+        },
+        {
+          "text": "Culver's",
+          "tier": 2
+        },
+        {
+          "text": "Freddy's",
+          "aliases": [
+            "Freddy's Frozen Custard & Steakburgers"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Dick's Drive-In",
+          "aliases": [
+            "Dick's"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Bob's Big Boy",
+          "tier": 3
+        },
+        {
+          "text": "Milo's",
+          "aliases": [
+            "Milo's Hamburgers"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Pal's",
+          "aliases": [
+            "Pal's Sudden Service"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Wahlburgers",
+          "tier": 3
+        },
+        {
+          "text": "P. Terry's",
+          "aliases": [
+            "P Terry's Burger Stand"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Original Tommy's",
+          "aliases": [
+            "Tommy's"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Gino's Hamburgers",
+          "aliases": [
+            "Gino's"
+          ],
           "tier": 5
         }
       ],
-      "golden": "Sri Lanka"
+      "golden": "Pal's"
+    },
+    {
+      "text": "Name a slider White Castle has sold in the U.S. (current or past)",
+      "answers": [
+        {
+          "text": "Original Slider",
+          "aliases": [
+            "Slider"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Cheese Slider",
+          "aliases": [
+            "Cheeseburger Slider"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Double Cheese Slider",
+          "tier": 2
+        },
+        {
+          "text": "Bacon Cheese Slider",
+          "tier": 2
+        },
+        {
+          "text": "Impossible Slider",
+          "tier": 3
+        },
+        {
+          "text": "Fish Slider",
+          "tier": 3
+        },
+        {
+          "text": "Surf & Turf Slider",
+          "aliases": [
+            "Surf and Turf Slider"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Chicken Ring Slider",
+          "tier": 5
+        },
+        {
+          "text": "Chicken & Waffles Slider",
+          "aliases": [
+            "Chicken and Waffles Slider"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Crispy Chicken Slider",
+          "aliases": [
+            "Chicken Slider"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Chicken Ring Slider"
     }
   ],
   "checkouts": [
     {
-      "text": "What green, mint-flavored shake does McDonald's sell around St. Patrick's Day?",
+      "text": "Rooty, A&W's mascot, is what kind of animal?",
       "answers": [
         {
-          "text": "Shamrock Shake",
+          "text": "Bear",
           "aliases": [
-            "shamrock"
+            "Root Bear"
           ]
         }
       ]
     },
     {
-      "text": "In what year did Chicken McNuggets go on sale nationwide in the U.S.?",
+      "text": "In what year did Wendy's introduce the Frosty?",
       "answers": [
         {
-          "text": "1983"
+          "text": "1969"
         }
       ]
     },
     {
-      "text": "Which Santa Barbara franchisee invented the Egg McMuffin?",
+      "text": "In what year did Burger King launch the Bacon King in the U.S.?",
       "answers": [
         {
-          "text": "Herb Peterson",
-          "aliases": [
-            "peterson",
-            "herbert peterson"
-          ]
+          "text": "2016"
         }
       ]
     }

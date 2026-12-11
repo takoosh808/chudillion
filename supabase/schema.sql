@@ -18,3 +18,20 @@ alter table orders enable row level security;
 
 -- v1.1: run stats shown when a Wall bubble is popped (built server-side from the signed run log).
 alter table orders add column if not exists run jsonb;
+
+-- v2: accounts. A player's wallet and Buddy persist across days. Passwords are salted scrypt hashes.
+-- Same lockdown as orders: RLS on, no policies, only the server's service role touches it.
+create table if not exists players (
+  id           uuid        primary key default gen_random_uuid(),
+  username     text        not null check (char_length(username) between 3 and 16),
+  username_key text        not null unique, -- lowercase, so "Fry" and "fry" are one account
+  salt         text        not null,
+  hash         text        not null,
+  cash         int         not null default 0 check (cash >= 0),
+  buddy        jsonb       not null default '{"weight":80,"fed":[]}',
+  last_day     date,       -- the last Day this player finished; stops a Day paying out twice
+  fails        int         not null default 0,
+  locked_until timestamptz,
+  created_at   timestamptz not null default now()
+);
+alter table players enable row level security;

@@ -6,7 +6,7 @@ const display = Press_Start_2P({ variable: "--font-display", weight: "400", subs
 const body = VT323({ variable: "--font-body", weight: "400", subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Flippin: daily burger trivia",
+  title: "Flipillion: daily burger trivia",
   description: "Seven burger-joint trivia questions a day. Rare answers pay more. Bank it or lose it.",
 };
 

@@ -1,17 +1,20 @@
-import { advance, RuleError, STOPS_AFTER, TIME_LIMIT_MS, WRONG_GUESS_MS, type RunEvent, newRun } from "@/lib/run";
-import { isPlayableDay, loadDay, tierName, valueOf, type DayContent } from "@/lib/content";
+import { rejectUnsafe } from "@/lib/guard";
+import { advance, RuleError, TRIVIA_AFTER, TRIVIA_PAY, TIME_LIMIT_MS, WRONG_GUESS_MS, type RunEvent, newRun } from "@/lib/run";
+import { isPlayableDay, loadDay, tierName, type DayContent } from "@/lib/content";
+import { treatFor } from "@/lib/menu";
 import { matchAnswer } from "@/lib/match";
-import { newDeviceId, readSession, writeSession, type Session } from "@/lib/session";
+import { currentPlayer } from "@/lib/auth";
+import { readSession, writeSession, type Session } from "@/lib/session";
 
 const json = (body: unknown, status = 200) => Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 
 // What the browser may see: never the answer lists.
-function view(s: Session, content: DayContent, now: number) {
+function view(s: Session, content: DayContent, now: number, wallet: number) {
   const { run } = s;
   let question = null;
-  if (run.phase === "prompt" || run.phase === "checkout") {
+  if (run.phase === "prompt" || run.phase === "trivia") {
     const isPrompt = run.phase === "prompt";
-    const stop = STOPS_AFTER.indexOf(run.answered);
+    const stop = TRIVIA_AFTER.indexOf(run.answered);
     question = {
       kind: run.phase,
       number: isPrompt ? run.answered + 1 : stop + 1,
@@ -22,7 +25,7 @@ function view(s: Session, content: DayContent, now: number) {
       }),
     };
   }
-  return { day: run.day, step: s.step, phase: run.phase, answered: run.answered, tray: run.tray, bank: run.bank, question };
+  return { day: run.day, step: s.step, phase: run.phase, answered: run.answered, bank: run.phase === "done" ? 0 : run.bank, wallet, question };
 }
 
 async function load(day: string | null) {
@@ -41,39 +44,44 @@ export async function GET(request: Request) {
   const { content, error } = await load(day);
   if (error) return error;
 
+  const player = await currentPlayer();
+  if (!player) return json({ error: "login" }, 401);
   const now = Date.now();
-  const existing = await readSession();
-  let s: Session =
-    existing && existing.run.day === day
-      ? existing
-      : { v: 2, did: existing?.did ?? newDeviceId(), step: 0, run: newRun(day!) };
-  if (!peek && (s.run.phase === "prompt" || s.run.phase === "checkout")) {
+  const saved = await readSession();
+  const existing = saved?.did === player.id ? saved : null; // a run belongs to the account that started it
+  // One paid Day per account: a cleared cookie can't start the Day over.
+  if (!(existing && existing.run.day === day) && player.lastDay && player.lastDay >= day!) return json({ error: "played" }, 409);
+  let s: Session = existing && existing.run.day === day ? existing : { v: 3, did: player.id, step: 0, run: newRun(day!) };
+  if (!peek && (s.run.phase === "prompt" || s.run.phase === "trivia")) {
     s = { ...s, run: advance(s.run, { type: "open", at: now }) };
   }
   await writeSession(s);
-  return json(view(s, content!, now));
+  return json(view(s, content!, now, player.cash));
 }
 
 type Action = {
   day: string;
   step: number;
-  action: "guess" | "timeout" | "cashout" | "skip" | "checkout" | "orderNow" | "keepGoing";
+  action: "guess" | "timeout" | "trivia";
   value?: string;
 };
 
 // POST /api/run: one player action, graded on the server.
 export async function POST(request: Request) {
-  if (!request.headers.get("content-type")?.includes("application/json")) return json({ error: "json_only" }, 415);
+  const unsafe = rejectUnsafe(request);
+  if (unsafe) return unsafe;
   const body = (await request.json().catch(() => null)) as Action | null;
   if (!body) return json({ error: "bad_request" }, 400);
 
   const { content, error } = await load(body.day);
   if (error) return error;
+  const player = await currentPlayer();
+  if (!player) return json({ error: "login" }, 401);
   const s = await readSession();
   const now = Date.now();
-  if (!s || s.run.day !== body.day) return json({ error: "no_run" }, 409);
+  if (!s || s.did !== player.id || s.run.day !== body.day) return json({ error: "no_run" }, 409);
   // The step counter rejects double submits and stale tabs.
-  if (body.step !== s.step) return json({ error: "stale", state: view(s, content!, now) }, 409);
+  if (body.step !== s.step) return json({ error: "stale", state: view(s, content!, now, player.cash) }, 409);
 
   const typed = String(body.value ?? "").slice(0, 80);
   const run = s.run;
@@ -84,42 +92,39 @@ export async function POST(request: Request) {
     if (!typed.trim()) return json({ error: "empty" }, 400); // an empty guess shouldn't cost a second
     const prompt = content!.prompts[run.answered];
     const hit = matchAnswer(typed, prompt.answers);
-    event = { type: "guess", hit: hit && { earned: valueOf(prompt, hit), golden: hit.text === prompt.golden, text: hit.text }, at: now };
+    const treat = hit && treatFor(hit.tier, hit.text === prompt.golden);
+    event = { type: "guess", hit: hit && treat && { treat: treat.id, cal: treat.cal, golden: hit.text === prompt.golden, text: hit.text }, at: now };
     result = { matched: hit?.text ?? null, tier: hit ? tierName(prompt, hit) : null };
-  } else if (body.action === "checkout" && run.phase === "checkout") {
-    const q = content!.checkouts[STOPS_AFTER.indexOf(run.answered)];
-    const right = !!matchAnswer(typed, q.answers);
-    event = { type: "checkout", pass: right, at: now };
-    result = { correct: q.answers[0].text, amount: run.tray, right };
+  } else if (body.action === "trivia" && run.phase === "trivia") {
+    const q = content!.checkouts[TRIVIA_AFTER.indexOf(run.answered)];
+    event = { type: "trivia", pass: !!matchAnswer(typed, q.answers), at: now };
+    result = { correct: q.answers[0].text };
   }
 
   let after;
   try {
     after = advance(run, event);
   } catch (e) {
-    if (e instanceof RuleError) return json({ error: "not_allowed", state: view(s, content!, now) }, 409);
+    if (e instanceof RuleError) return json({ error: "not_allowed", state: view(s, content!, now, player.cash) }, 409);
     throw e;
   }
 
   // The run applies the timer, so report what actually happened rather than what was typed.
   if (event.type === "guess") {
     const done = after.answered > run.answered;
-    const earned = done ? (after.log.at(-1) as { earned: number }).earned : 0;
+    const entry = after.log.at(-1);
+    const got = done && entry?.kind === "prompt" ? entry : null;
     result = event.hit
-      ? { ...result, done, earned, late: done && earned === 0 }
-      : { matched: null, done, earned: 0, late: done, penaltyMs: done ? 0 : WRONG_GUESS_MS };
+      ? { ...result, done, treat: got?.treat ?? null, cal: got?.cal ?? 0, late: done && !got?.treat }
+      : { matched: null, done, treat: null, cal: 0, late: done, penaltyMs: done ? 0 : WRONG_GUESS_MS };
   }
-  if (event.type === "checkout") {
-    result.pass = after.bank > run.bank;
-    result.late = result.right && !result.pass;
-    delete result.right;
-  }
-  if (event.type === "keepGoing") {
-    const last = after.log.at(-1) as { kept: number; atRisk: number };
-    result = { kept: last.kept, atRisk: last.atRisk };
+  if (event.type === "trivia") {
+    const entry = after.log.at(-1);
+    const pass = entry?.kind === "trivia" && entry.pass;
+    result = { ...result, pass, amount: pass ? TRIVIA_PAY : 0, late: event.pass && !pass };
   }
 
   const next: Session = { ...s, step: s.step + 1, run: after };
   await writeSession(next);
-  return json({ result, state: view(next, content!, now) });
+  return json({ result, state: view(next, content!, now, player.cash) });
 }

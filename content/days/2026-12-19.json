@@ -1,499 +1,593 @@
 {
   "prompts": [
     {
-      "text": "Name something that comes in a U.S. McDonald's Big Breakfast with Hotcakes",
+      "text": "Name a European country or territory outside the EU where Burger King has restaurants (as of 2026; Turkey and the Caucasus don't count)",
       "answers": [
         {
-          "text": "Hotcakes",
+          "text": "United Kingdom",
+          "tier": 1,
           "aliases": [
-            "pancakes",
-            "hot cakes"
-          ],
-          "tier": 1
+            "UK",
+            "Britain",
+            "Great Britain",
+            "England"
+          ]
         },
         {
-          "text": "Scrambled Eggs",
-          "aliases": [
-            "eggs"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Sausage",
-          "aliases": [
-            "sausage patty"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Hash Browns",
-          "aliases": [
-            "hash brown"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Biscuit",
+          "text": "Switzerland",
           "tier": 2
         },
         {
-          "text": "Syrup",
-          "aliases": [
-            "hotcake syrup"
-          ],
+          "text": "Norway",
           "tier": 2
         },
         {
-          "text": "Butter",
-          "aliases": [
-            "whipped butter"
-          ],
+          "text": "Russia",
           "tier": 2
+        },
+        {
+          "text": "Serbia",
+          "tier": 3
+        },
+        {
+          "text": "Albania",
+          "tier": 3
+        },
+        {
+          "text": "Bosnia and Herzegovina",
+          "tier": 3,
+          "aliases": [
+            "Bosnia"
+          ]
+        },
+        {
+          "text": "Montenegro",
+          "tier": 4
+        },
+        {
+          "text": "North Macedonia",
+          "tier": 4,
+          "aliases": [
+            "Macedonia"
+          ]
+        },
+        {
+          "text": "Kosovo",
+          "tier": 4
+        },
+        {
+          "text": "Belarus",
+          "tier": 4
+        },
+        {
+          "text": "Andorra",
+          "tier": 5
+        },
+        {
+          "text": "Gibraltar",
+          "tier": 5
+        },
+        {
+          "text": "Faroe Islands",
+          "tier": 5,
+          "aliases": [
+            "Faroes"
+          ]
         }
       ],
-      "golden": "Biscuit"
+      "golden": "Faroe Islands"
     },
     {
-      "text": "Name a \"Mc\" word or name tied to McDonald's that is not a menu item",
+      "text": "Name a founder or co-founder of a U.S. burger chain whose first restaurant opened from 1950 through 1980",
       "answers": [
         {
-          "text": "McDelivery",
-          "tier": 1
-        },
-        {
-          "text": "McJob",
-          "tier": 2
-        },
-        {
-          "text": "McDonaldization",
-          "tier": 2
-        },
-        {
-          "text": "McHappy Day",
-          "tier": 2
-        },
-        {
-          "text": "McDrive",
-          "tier": 2
-        },
-        {
-          "text": "Mayor McCheese",
-          "tier": 2
-        },
-        {
-          "text": "McDonaldland",
+          "text": "Dave Thomas",
+          "tier": 1,
           "aliases": [
-            "mcdonald land"
-          ],
+            "R. David Thomas"
+          ]
+        },
+        {
+          "text": "James McLamore",
+          "tier": 2,
+          "aliases": [
+            "Jim McLamore"
+          ]
+        },
+        {
+          "text": "Harmon Dobson",
           "tier": 2
         },
         {
-          "text": "McLibel",
-          "tier": 3
-        },
-        {
-          "text": "McMillions",
-          "tier": 3
-        },
-        {
-          "text": "McTeacher's Night",
+          "text": "Wilber Hardee",
+          "tier": 2,
           "aliases": [
-            "mcteachers night"
-          ],
+            "Wilbur Hardee"
+          ]
+        },
+        {
+          "text": "Robert O. Peterson",
+          "tier": 3,
+          "aliases": [
+            "Robert Peterson",
+            "Bob Peterson"
+          ]
+        },
+        {
+          "text": "Troy Smith",
           "tier": 3
         },
         {
-          "text": "McHire",
+          "text": "David Edgerton",
+          "tier": 3,
+          "aliases": [
+            "Dave Edgerton"
+          ]
+        },
+        {
+          "text": "Dick Spady",
           "tier": 3
         },
         {
-          "text": "McKids",
+          "text": "Paul Burton",
           "tier": 4
+        },
+        {
+          "text": "Keith Cramer",
+          "tier": 4,
+          "aliases": [
+            "Keith Kramer"
+          ]
+        },
+        {
+          "text": "Matthew Burns",
+          "tier": 4
+        },
+        {
+          "text": "Phil Romano",
+          "tier": 4
+        },
+        {
+          "text": "Charles Pappe",
+          "tier": 5
+        },
+        {
+          "text": "H. Warren Ghormley",
+          "tier": 5,
+          "aliases": [
+            "Warren Ghormley"
+          ]
+        },
+        {
+          "text": "B.O.A. Thomas",
+          "tier": 5,
+          "aliases": [
+            "Dr. B.O.A. Thomas"
+          ]
         }
       ],
-      "golden": "McKids"
+      "golden": "Charles Pappe"
     },
     {
-      "text": "Name an NBA or WNBA player who was selected as a McDonald's All American in high school",
+      "text": "Name a Burger King ad campaign or marketing stunt (any era; slogans don't count)",
       "answers": [
         {
-          "text": "LeBron James",
+          "text": "Where's Herb?",
+          "tier": 2,
           "aliases": [
-            "lebron"
-          ],
-          "tier": 1
+            "Herb"
+          ]
         },
         {
-          "text": "Michael Jordan",
-          "aliases": [
-            "jordan"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Kobe Bryant",
-          "aliases": [
-            "kobe"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Shaquille O'Neal",
-          "aliases": [
-            "shaq",
-            "shaquille oneal"
-          ],
+          "text": "Subservient Chicken",
           "tier": 2
         },
         {
-          "text": "Kevin Durant",
-          "aliases": [
-            "durant"
-          ],
+          "text": "Moldy Whopper",
           "tier": 2
         },
         {
-          "text": "Kevin Garnett",
-          "aliases": [
-            "garnett"
-          ],
+          "text": "Whopper Detour",
           "tier": 2
         },
         {
-          "text": "Zion Williamson",
+          "text": "Whopper Sacrifice",
+          "tier": 3
+        },
+        {
+          "text": "Whopper Freakout",
+          "tier": 3
+        },
+        {
+          "text": "You Rule",
+          "tier": 3
+        },
+        {
+          "text": "OK Google",
+          "tier": 4,
           "aliases": [
-            "zion"
-          ],
-          "tier": 2
+            "Google Home ad",
+            "OK Google Whopper"
+          ]
         },
         {
-          "text": "Anthony Davis",
-          "tier": 3
-        },
-        {
-          "text": "Chris Paul",
-          "tier": 3
-        },
-        {
-          "text": "Dwight Howard",
-          "tier": 3
-        },
-        {
-          "text": "Carmelo Anthony",
-          "aliases": [
-            "carmelo"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Derrick Rose",
-          "tier": 3
-        },
-        {
-          "text": "Kyrie Irving",
-          "aliases": [
-            "kyrie"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Jayson Tatum",
-          "aliases": [
-            "tatum"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Patrick Ewing",
-          "aliases": [
-            "ewing"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Candace Parker",
+          "text": "Whopper Neutrality",
           "tier": 4
         },
         {
-          "text": "Breanna Stewart",
-          "tier": 4
-        },
-        {
-          "text": "Maya Moore",
-          "tier": 4
-        },
-        {
-          "text": "Paige Bueckers",
-          "aliases": [
-            "bueckers"
-          ],
+          "text": "Whopper Virgins",
           "tier": 4
         }
       ],
-      "golden": "Candace Parker"
+      "golden": "Whopper Neutrality"
     },
     {
-      "text": "Name a U.S. McDonald's menu item with \"Sausage\" in its official name (current or past)",
+      "text": "Name a U.S. burger chain that has sold a meatless (plant-based or veggie) burger patty in the U.S.",
       "answers": [
         {
-          "text": "Sausage McMuffin",
-          "tier": 1
+          "text": "Burger King",
+          "tier": 1,
+          "aliases": [
+            "BK"
+          ]
         },
         {
-          "text": "Sausage McMuffin with Egg",
-          "tier": 1
-        },
-        {
-          "text": "Sausage Burrito",
-          "tier": 1
-        },
-        {
-          "text": "Sausage McGriddles",
+          "text": "White Castle",
           "tier": 2
         },
         {
-          "text": "Sausage Biscuit",
+          "text": "Carl's Jr.",
+          "tier": 2,
+          "aliases": [
+            "Carls Junior"
+          ]
+        },
+        {
+          "text": "McDonald's",
+          "tier": 2,
+          "aliases": [
+            "McDonalds"
+          ]
+        },
+        {
+          "text": "Red Robin",
           "tier": 2
         },
         {
-          "text": "Sausage Biscuit with Egg",
-          "tier": 2
+          "text": "Shake Shack",
+          "tier": 3
         },
         {
-          "text": "Sausage, Egg & Cheese McGriddles",
+          "text": "Fatburger",
+          "tier": 3
+        },
+        {
+          "text": "BurgerFi",
+          "tier": 3
+        },
+        {
+          "text": "Umami Burger",
+          "tier": 4,
           "aliases": [
-            "sausage egg and cheese mcgriddles"
-          ],
-          "tier": 2
+            "Umami"
+          ]
         },
         {
-          "text": "Hotcakes and Sausage",
-          "aliases": [
-            "hotcakes with sausage"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Portuguese Sausage, Eggs and Rice",
-          "aliases": [
-            "portuguese sausage"
-          ],
-          "tier": 3
-        }
-      ],
-      "golden": "Hotcakes and Sausage"
-    },
-    {
-      "text": "Name a pie flavor McDonald's has sold somewhere in the world (current or past)",
-      "answers": [
-        {
-          "text": "Apple",
-          "tier": 1
-        },
-        {
-          "text": "Cherry",
-          "tier": 1
-        },
-        {
-          "text": "Holiday",
-          "aliases": [
-            "holiday pie"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Strawberry & Crème",
-          "aliases": [
-            "strawberry and creme",
-            "strawberry creme"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Pumpkin & Crème",
-          "aliases": [
-            "pumpkin and creme",
-            "pumpkin creme",
-            "pumpkin"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "Taro",
-          "tier": 3
-        },
-        {
-          "text": "Red Bean",
-          "tier": 3
-        },
-        {
-          "text": "Pineapple",
-          "tier": 3
-        },
-        {
-          "text": "Haupia",
-          "tier": 3
-        },
-        {
-          "text": "Peach Mango",
-          "aliases": [
-            "peach and mango"
-          ],
-          "tier": 3
-        },
-        {
-          "text": "Corn",
-          "tier": 3
-        },
-        {
-          "text": "Bacon Potato",
-          "aliases": [
-            "bacon potato pie"
-          ],
-          "tier": 4
-        }
-      ],
-      "golden": "Taro"
-    },
-    {
-      "text": "Name a McDonald's menu item sold in Europe that has never been on the regular U.S. menu",
-      "answers": [
-        {
-          "text": "Big Tasty",
-          "tier": 1
-        },
-        {
-          "text": "McBaguette",
-          "tier": 1
-        },
-        {
-          "text": "Croque McDo",
-          "tier": 1
-        },
-        {
-          "text": "McKroket",
-          "tier": 2
-        },
-        {
-          "text": "Royal Cheese",
-          "aliases": [
-            "royale with cheese",
-            "royale"
-          ],
-          "tier": 2
-        },
-        {
-          "text": "McLaks",
-          "tier": 3
-        },
-        {
-          "text": "McAfrika",
-          "tier": 3
-        },
-        {
-          "text": "Greek Mac",
-          "tier": 3
-        },
-        {
-          "text": "McRaclette",
-          "tier": 3
-        },
-        {
-          "text": "Chicken Legend",
-          "tier": 3
-        },
-        {
-          "text": "Bacon Roll",
-          "tier": 3
-        },
-        {
-          "text": "Veggie Dippers",
-          "tier": 3
-        },
-        {
-          "text": "Gazpacho",
+          "text": "Bareburger",
           "tier": 4
         },
         {
-          "text": "Caldo Verde",
+          "text": "Twin Peaks",
+          "tier": 5
+        },
+        {
+          "text": "Next Level Burger",
+          "tier": 5
+        }
+      ],
+      "golden": "Next Level Burger"
+    },
+    {
+      "text": "Name a country outside the U.S. where Shake Shack has restaurants (as of 2026)",
+      "answers": [
+        {
+          "text": "Japan",
+          "tier": 1
+        },
+        {
+          "text": "South Korea",
+          "tier": 1,
+          "aliases": [
+            "Korea"
+          ]
+        },
+        {
+          "text": "United Kingdom",
+          "tier": 1,
+          "aliases": [
+            "UK",
+            "Britain",
+            "England"
+          ]
+        },
+        {
+          "text": "United Arab Emirates",
+          "tier": 2,
+          "aliases": [
+            "UAE"
+          ]
+        },
+        {
+          "text": "China",
+          "tier": 2
+        },
+        {
+          "text": "Hong Kong",
+          "tier": 2
+        },
+        {
+          "text": "Singapore",
+          "tier": 2
+        },
+        {
+          "text": "Saudi Arabia",
+          "tier": 2
+        },
+        {
+          "text": "Kuwait",
+          "tier": 3
+        },
+        {
+          "text": "Qatar",
+          "tier": 3
+        },
+        {
+          "text": "Canada",
+          "tier": 3
+        },
+        {
+          "text": "Mexico",
+          "tier": 3
+        },
+        {
+          "text": "Philippines",
+          "tier": 3
+        },
+        {
+          "text": "Thailand",
+          "tier": 3
+        },
+        {
+          "text": "Turkey",
+          "tier": 3,
+          "aliases": [
+            "Turkiye"
+          ]
+        },
+        {
+          "text": "Bahrain",
+          "tier": 4
+        },
+        {
+          "text": "Oman",
+          "tier": 4
+        },
+        {
+          "text": "Malaysia",
+          "tier": 4
+        },
+        {
+          "text": "Israel",
           "tier": 4
         }
       ],
-      "golden": "McKroket"
+      "golden": "Oman"
     },
     {
-      "text": "Name a smoothie or frappé flavor sold at U.S. McDonald's (current or past)",
+      "text": "Name a restaurant brand owned wholly or partly by Roark Capital, directly or through Inspire Brands or CKE (as of 2025)",
       "answers": [
         {
-          "text": "Strawberry Banana Smoothie",
-          "aliases": [
-            "strawberry banana"
-          ],
+          "text": "Subway",
           "tier": 1
         },
         {
-          "text": "Caramel Frappé",
-          "aliases": [
-            "caramel frappe"
-          ],
+          "text": "Arby's",
           "tier": 1
         },
         {
-          "text": "Mocha Frappé",
+          "text": "Dunkin'",
+          "tier": 1,
           "aliases": [
-            "mocha frappe"
-          ],
+            "Dunkin Donuts"
+          ]
+        },
+        {
+          "text": "Sonic",
+          "tier": 1,
+          "aliases": [
+            "Sonic Drive-In"
+          ]
+        },
+        {
+          "text": "Buffalo Wild Wings",
+          "tier": 1,
+          "aliases": [
+            "BWW",
+            "B-Dubs"
+          ]
+        },
+        {
+          "text": "Jimmy John's",
           "tier": 2
         },
         {
-          "text": "Mango Pineapple Smoothie",
-          "aliases": [
-            "mango pineapple"
-          ],
+          "text": "Baskin-Robbins",
           "tier": 2
         },
         {
-          "text": "Chocolate Chip Frappé",
+          "text": "Carl's Jr.",
+          "tier": 2,
           "aliases": [
-            "chocolate chip frappe"
-          ],
+            "Carls Junior"
+          ]
+        },
+        {
+          "text": "Hardee's",
+          "tier": 2
+        },
+        {
+          "text": "Culver's",
           "tier": 3
         },
         {
-          "text": "Blueberry Pomegranate Smoothie",
-          "aliases": [
-            "blueberry pomegranate"
-          ],
+          "text": "Cinnabon",
           "tier": 3
+        },
+        {
+          "text": "Auntie Anne's",
+          "tier": 3
+        },
+        {
+          "text": "Jamba",
+          "tier": 3,
+          "aliases": [
+            "Jamba Juice"
+          ]
+        },
+        {
+          "text": "Dave's Hot Chicken",
+          "tier": 3
+        },
+        {
+          "text": "McAlister's Deli",
+          "tier": 4,
+          "aliases": [
+            "McAlister's"
+          ]
+        },
+        {
+          "text": "Moe's Southwest Grill",
+          "tier": 4,
+          "aliases": [
+            "Moe's"
+          ]
+        },
+        {
+          "text": "Schlotzsky's",
+          "tier": 4
+        },
+        {
+          "text": "Carvel",
+          "tier": 4
+        },
+        {
+          "text": "Miller's Ale House",
+          "tier": 5
+        },
+        {
+          "text": "Jim 'N Nick's",
+          "tier": 5,
+          "aliases": [
+            "Jim and Nick's"
+          ]
         }
       ],
-      "golden": "Blueberry Pomegranate Smoothie"
+      "golden": "Jim 'N Nick's"
+    },
+    {
+      "text": "Name a city that is home to the corporate headquarters of a U.S. burger chain (as of 2026)",
+      "answers": [
+        {
+          "text": "Miami",
+          "tier": 1
+        },
+        {
+          "text": "New York City",
+          "tier": 2,
+          "aliases": [
+            "New York",
+            "NYC"
+          ]
+        },
+        {
+          "text": "San Diego",
+          "tier": 2
+        },
+        {
+          "text": "San Antonio",
+          "tier": 2
+        },
+        {
+          "text": "Irvine",
+          "tier": 2
+        },
+        {
+          "text": "Dublin",
+          "tier": 3
+        },
+        {
+          "text": "Oklahoma City",
+          "tier": 3
+        },
+        {
+          "text": "Bloomington",
+          "tier": 3
+        },
+        {
+          "text": "Indianapolis",
+          "tier": 3
+        },
+        {
+          "text": "Franklin",
+          "tier": 4
+        },
+        {
+          "text": "Thomasville",
+          "tier": 4
+        },
+        {
+          "text": "Prairie du Sac",
+          "tier": 4
+        },
+        {
+          "text": "Dunwoody",
+          "tier": 5
+        }
+      ],
+      "golden": "Prairie du Sac"
     }
   ],
   "checkouts": [
     {
-      "text": "What board game has been the basis of a long-running McDonald's sweepstakes since 1987?",
+      "text": "What free snack does Five Guys offer customers while they wait?",
       "answers": [
         {
-          "text": "Monopoly"
-        }
-      ]
-    },
-    {
-      "text": "In what year did McDonald's start serving breakfast all day in the U.S.?",
-      "answers": [
-        {
-          "text": "2015"
-        }
-      ]
-    },
-    {
-      "text": "In what Illinois village did Hamburger University open in 1961?",
-      "answers": [
-        {
-          "text": "Elk Grove Village",
+          "text": "Peanuts",
           "aliases": [
-            "elk grove"
+            "Peanut"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Before it became Sonic in 1959, what was Troy Smith's Shawnee, Oklahoma root beer stand called?",
+      "answers": [
+        {
+          "text": "Top Hat",
+          "aliases": [
+            "Top Hat Drive-In"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Before founding Jack in the Box in 1951, Robert O. Peterson ran a San Diego drive-in. What was it called?",
+      "answers": [
+        {
+          "text": "Topsy's",
+          "aliases": [
+            "Topsy's Drive-In",
+            "Topsys"
           ]
         }
       ]
