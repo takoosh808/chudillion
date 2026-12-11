@@ -1,0 +1,284 @@
+{
+  "prompts": [
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Deluxe\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Deluxe McCrispy",
+          "aliases": [
+            "deluxe crispy chicken sandwich"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Arch Deluxe",
+          "tier": 1
+        },
+        {
+          "text": "Spicy Deluxe McCrispy",
+          "tier": 2
+        },
+        {
+          "text": "Quarter Pounder with Cheese Deluxe",
+          "aliases": [
+            "quarter pounder deluxe"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "McLean Deluxe",
+          "aliases": [
+            "mclean"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Deluxe Breakfast",
+          "tier": 3
+        }
+      ],
+      "golden": "McLean Deluxe"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Biscuit\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Sausage Biscuit",
+          "tier": 1
+        },
+        {
+          "text": "Bacon, Egg & Cheese Biscuit",
+          "aliases": [
+            "bacon egg and cheese biscuit"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Sausage Biscuit with Egg",
+          "tier": 2
+        },
+        {
+          "text": "McChicken Biscuit",
+          "aliases": [
+            "chicken biscuit"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Steak, Egg & Cheese Biscuit",
+          "aliases": [
+            "steak egg and cheese biscuit"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Southern Style Chicken Biscuit",
+          "aliases": [
+            "southern style biscuit"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Southern Style Chicken Biscuit"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Strawberry\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Strawberry Shake",
+          "tier": 1
+        },
+        {
+          "text": "Strawberry Banana Smoothie",
+          "tier": 1
+        },
+        {
+          "text": "Strawberry Sundae",
+          "tier": 2
+        },
+        {
+          "text": "Strawberry & Crème Pie",
+          "aliases": [
+            "strawberry and creme pie",
+            "strawberry creme pie"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Strawberry Preserves",
+          "tier": 3
+        }
+      ],
+      "golden": "Strawberry & Crème Pie"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Caramel\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Caramel Frappé",
+          "aliases": [
+            "caramel frappe"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Hot Caramel Sundae",
+          "tier": 1
+        },
+        {
+          "text": "Caramel Macchiato",
+          "tier": 2
+        },
+        {
+          "text": "Caramel Iced Coffee",
+          "tier": 2
+        },
+        {
+          "text": "Iced Caramel Macchiato",
+          "tier": 3
+        }
+      ],
+      "golden": "Iced Caramel Macchiato"
+    },
+    {
+      "text": "Name a McDonald's menu item (any country) with \"Angus\" in its official name",
+      "answers": [
+        {
+          "text": "Angus Third Pounder",
+          "tier": 1
+        },
+        {
+          "text": "Angus Deluxe",
+          "tier": 2
+        },
+        {
+          "text": "Angus Bacon & Cheese",
+          "aliases": [
+            "angus bacon and cheese"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Angus Mushroom & Swiss",
+          "aliases": [
+            "angus mushroom and swiss"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Mighty Angus",
+          "tier": 3
+        }
+      ],
+      "golden": "Angus Mushroom & Swiss"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Iced\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Iced Coffee",
+          "tier": 1
+        },
+        {
+          "text": "Iced Latte",
+          "tier": 1
+        },
+        {
+          "text": "Iced Mocha",
+          "tier": 2
+        },
+        {
+          "text": "Iced Caramel Macchiato",
+          "tier": 2
+        },
+        {
+          "text": "Unsweetened Iced Tea",
+          "tier": 3
+        },
+        {
+          "text": "Caramel Iced Coffee",
+          "tier": 3
+        }
+      ],
+      "golden": "Unsweetened Iced Tea"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Crispy\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "McCrispy",
+          "aliases": [
+            "crispy chicken sandwich"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Spicy McCrispy",
+          "tier": 1
+        },
+        {
+          "text": "Deluxe McCrispy",
+          "tier": 2
+        },
+        {
+          "text": "Spicy Deluxe McCrispy",
+          "tier": 2
+        },
+        {
+          "text": "Premium Crispy Chicken Sandwich",
+          "tier": 2
+        },
+        {
+          "text": "Buttermilk Crispy Chicken Sandwich",
+          "tier": 3
+        },
+        {
+          "text": "Buttermilk Crispy Tenders",
+          "tier": 3
+        },
+        {
+          "text": "Premium Crispy Chicken Club",
+          "tier": 3
+        }
+      ],
+      "golden": "Buttermilk Crispy Tenders"
+    }
+  ],
+  "checkouts": [
+    {
+      "text": "What are McDonald's bite-size breaded chicken pieces, sold in boxes of 4, 6, 10 and more, called?",
+      "answers": [
+        {
+          "text": "Chicken McNuggets",
+          "aliases": [
+            "mcnuggets",
+            "nuggets"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Who directed and starred in the 2004 McDonald's documentary \"Super Size Me\"?",
+      "answers": [
+        {
+          "text": "Morgan Spurlock",
+          "aliases": [
+            "spurlock"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "How much did Ray Kroc pay to buy out the McDonald brothers in 1961?",
+      "answers": [
+        {
+          "text": "$2.7 million",
+          "aliases": [
+            "2700000",
+            "2.7m"
+          ]
+        }
+      ]
+    }
+  ]
+}

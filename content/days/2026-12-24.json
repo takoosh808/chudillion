@@ -1,0 +1,281 @@
+{
+  "prompts": [
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Pounder\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Quarter Pounder with Cheese",
+          "aliases": [
+            "qpc"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Quarter Pounder",
+          "tier": 1
+        },
+        {
+          "text": "Double Quarter Pounder with Cheese",
+          "aliases": [
+            "dqpc"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Bacon Quarter Pounder with Cheese",
+          "aliases": [
+            "bacon quarter pounder"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Quarter Pounder with Cheese Deluxe",
+          "aliases": [
+            "quarter pounder deluxe"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Angus Third Pounder",
+          "aliases": [
+            "third pounder"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Angus Third Pounder"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Big\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Big Mac",
+          "aliases": [
+            "bigmac"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Big Breakfast",
+          "tier": 2
+        },
+        {
+          "text": "Big Breakfast with Hotcakes",
+          "tier": 2
+        },
+        {
+          "text": "Chicken Big Mac",
+          "tier": 2
+        },
+        {
+          "text": "Big N' Tasty",
+          "aliases": [
+            "big and tasty"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Big N' Tasty"
+    },
+    {
+      "text": "Name a McDonald's character, menu item, or promotion with \"Grimace\" in its name",
+      "answers": [
+        {
+          "text": "Grimace",
+          "tier": 1
+        },
+        {
+          "text": "Grimace Shake",
+          "tier": 1
+        },
+        {
+          "text": "Grimace Birthday Meal",
+          "aliases": [
+            "grimace birthday"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Grimace's Birthday Game",
+          "aliases": [
+            "grimaces birthday game"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Uncle O'Grimacey",
+          "tier": 3
+        },
+        {
+          "text": "Evil Grimace",
+          "tier": 3
+        }
+      ],
+      "golden": "Evil Grimace"
+    },
+    {
+      "text": "Name one of the four official Chicken McNugget shapes",
+      "answers": [
+        {
+          "text": "Boot",
+          "tier": 1
+        },
+        {
+          "text": "Ball",
+          "tier": 2
+        },
+        {
+          "text": "Bell",
+          "tier": 3
+        },
+        {
+          "text": "Bone",
+          "aliases": [
+            "bow tie",
+            "bowtie"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Bone"
+    },
+    {
+      "text": "Name a sauce with \"Sauce\" in its official name that McDonald's has offered in the U.S. (current or past)",
+      "answers": [
+        {
+          "text": "Big Mac Sauce",
+          "aliases": [
+            "mac sauce"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Tartar Sauce",
+          "tier": 1
+        },
+        {
+          "text": "Szechuan Sauce",
+          "tier": 2
+        },
+        {
+          "text": "Mighty Hot Sauce",
+          "tier": 2
+        },
+        {
+          "text": "Barbecue Sauce",
+          "aliases": [
+            "bbq sauce"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Picante Sauce",
+          "tier": 3
+        },
+        {
+          "text": "Arch Sauce",
+          "tier": 3
+        }
+      ],
+      "golden": "Arch Sauce"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item with \"McMuffin\" or \"McGriddles\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Egg McMuffin",
+          "tier": 1
+        },
+        {
+          "text": "Sausage McMuffin with Egg",
+          "tier": 1
+        },
+        {
+          "text": "Sausage McMuffin",
+          "tier": 1
+        },
+        {
+          "text": "Sausage McGriddles",
+          "tier": 2
+        },
+        {
+          "text": "Bacon, Egg & Cheese McGriddles",
+          "aliases": [
+            "bacon egg and cheese mcgriddles"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Sausage, Egg & Cheese McGriddles",
+          "aliases": [
+            "sausage egg and cheese mcgriddles"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Egg White Delight McMuffin",
+          "aliases": [
+            "egg white delight"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Egg White Delight McMuffin"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Snack\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Snack Wrap",
+          "tier": 1
+        },
+        {
+          "text": "Ranch Snack Wrap",
+          "tier": 2
+        },
+        {
+          "text": "Honey Mustard Snack Wrap",
+          "tier": 2
+        },
+        {
+          "text": "Snack Size McFlurry",
+          "tier": 2
+        },
+        {
+          "text": "Chipotle BBQ Snack Wrap",
+          "aliases": [
+            "chipotle barbecue snack wrap"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Chipotle BBQ Snack Wrap"
+    }
+  ],
+  "checkouts": [
+    {
+      "text": "What is McDonald's kids' meal that comes with a toy called?",
+      "answers": [
+        {
+          "text": "Happy Meal"
+        }
+      ]
+    },
+    {
+      "text": "What was the real first name of \"Mac\" McDonald, co-founder of McDonald's?",
+      "answers": [
+        {
+          "text": "Maurice"
+        }
+      ]
+    },
+    {
+      "text": "What is the title of Ray Kroc's 1977 autobiography?",
+      "answers": [
+        {
+          "text": "Grinding It Out"
+        }
+      ]
+    }
+  ]
+}

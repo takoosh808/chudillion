@@ -1,0 +1,544 @@
+{
+  "prompts": [
+    {
+      "text": "Name a vegetable used in a U.S. McDonald's menu item (current or past)",
+      "answers": [
+        {
+          "text": "Potato",
+          "aliases": [
+            "potatoes"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Lettuce",
+          "tier": 1
+        },
+        {
+          "text": "Onion",
+          "aliases": [
+            "onions"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Pickle",
+          "aliases": [
+            "pickles",
+            "cucumber",
+            "cucumbers"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Tomato",
+          "aliases": [
+            "tomatoes"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Carrot",
+          "aliases": [
+            "carrots"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Spinach",
+          "tier": 3
+        },
+        {
+          "text": "Corn",
+          "tier": 3
+        },
+        {
+          "text": "Black Beans",
+          "aliases": [
+            "beans"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Jalapeño",
+          "aliases": [
+            "jalapeno",
+            "jalapenos"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Green Chile",
+          "aliases": [
+            "chile"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Kale",
+          "tier": 4
+        },
+        {
+          "text": "Cabbage",
+          "tier": 4
+        }
+      ],
+      "golden": "Kale"
+    },
+    {
+      "text": "Name a movie that had a U.S. McDonald's Happy Meal tie-in",
+      "answers": [
+        {
+          "text": "Toy Story 2",
+          "tier": 1
+        },
+        {
+          "text": "Shrek",
+          "tier": 1
+        },
+        {
+          "text": "Minions",
+          "tier": 1
+        },
+        {
+          "text": "Despicable Me",
+          "tier": 1
+        },
+        {
+          "text": "101 Dalmatians",
+          "tier": 2
+        },
+        {
+          "text": "Finding Nemo",
+          "tier": 2
+        },
+        {
+          "text": "The Incredibles",
+          "aliases": [
+            "incredibles"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Monsters, Inc.",
+          "tier": 2
+        },
+        {
+          "text": "Space Jam",
+          "tier": 2
+        },
+        {
+          "text": "A Bug's Life",
+          "aliases": [
+            "bugs life"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Tarzan",
+          "tier": 3
+        },
+        {
+          "text": "Mulan",
+          "tier": 3
+        },
+        {
+          "text": "Hercules",
+          "tier": 3
+        },
+        {
+          "text": "Kung Fu Panda",
+          "tier": 3
+        },
+        {
+          "text": "Madagascar",
+          "tier": 3
+        },
+        {
+          "text": "Trolls",
+          "tier": 3
+        },
+        {
+          "text": "Batman Returns",
+          "tier": 3
+        }
+      ],
+      "golden": "Mulan"
+    },
+    {
+      "text": "Name a baked good (cookie, muffin, or pastry, but not a pie) that has been on the U.S. McDonald's menu (current or past)",
+      "answers": [
+        {
+          "text": "Chocolate Chip Cookie",
+          "aliases": [
+            "cookie"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Blueberry Muffin",
+          "aliases": [
+            "muffin"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Apple Fritter",
+          "tier": 2
+        },
+        {
+          "text": "Cinnamon Roll",
+          "tier": 2
+        },
+        {
+          "text": "Oatmeal Raisin Cookie",
+          "tier": 2
+        },
+        {
+          "text": "McDonaldland Cookies",
+          "tier": 3
+        },
+        {
+          "text": "Cinnamon Melts",
+          "tier": 3
+        },
+        {
+          "text": "Cheese Danish",
+          "tier": 4
+        },
+        {
+          "text": "Apple Danish",
+          "tier": 4
+        }
+      ],
+      "golden": "Cheese Danish"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item that was discontinued nationally (even if it later returned)",
+      "answers": [
+        {
+          "text": "Snack Wrap",
+          "tier": 1
+        },
+        {
+          "text": "Arch Deluxe",
+          "tier": 1
+        },
+        {
+          "text": "McPizza",
+          "tier": 1
+        },
+        {
+          "text": "Chicken Selects",
+          "tier": 1
+        },
+        {
+          "text": "McDLT",
+          "tier": 2
+        },
+        {
+          "text": "McLean Deluxe",
+          "tier": 2
+        },
+        {
+          "text": "Big N' Tasty",
+          "aliases": [
+            "big and tasty"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Mighty Wings",
+          "tier": 2
+        },
+        {
+          "text": "Fried Apple Pie",
+          "tier": 2
+        },
+        {
+          "text": "Angus Third Pounder",
+          "tier": 3
+        },
+        {
+          "text": "Chicken McBites",
+          "tier": 3
+        },
+        {
+          "text": "Fish McBites",
+          "tier": 3
+        },
+        {
+          "text": "Bacon Clubhouse Burger",
+          "tier": 3
+        },
+        {
+          "text": "McSkillet Burrito",
+          "tier": 3
+        },
+        {
+          "text": "Butterfinger McFlurry",
+          "tier": 3
+        },
+        {
+          "text": "Hi-C Orange Lavaburst",
+          "aliases": [
+            "hi c",
+            "hic"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Shaker Salad",
+          "tier": 4
+        },
+        {
+          "text": "Chicken Fajita",
+          "tier": 4
+        }
+      ],
+      "golden": "Fish McBites"
+    },
+    {
+      "text": "Name a type of meat or seafood McDonald's has served in a menu item somewhere in the world",
+      "answers": [
+        {
+          "text": "Beef",
+          "tier": 1
+        },
+        {
+          "text": "Chicken",
+          "tier": 1
+        },
+        {
+          "text": "Pork",
+          "tier": 2
+        },
+        {
+          "text": "Fish",
+          "tier": 2
+        },
+        {
+          "text": "Bacon",
+          "tier": 2
+        },
+        {
+          "text": "Shrimp",
+          "aliases": [
+            "prawn",
+            "prawns"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Lobster",
+          "tier": 3
+        },
+        {
+          "text": "Salmon",
+          "tier": 3
+        },
+        {
+          "text": "Lamb",
+          "aliases": [
+            "mutton"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Pollock",
+          "aliases": [
+            "alaska pollock"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Salmon"
+    },
+    {
+      "text": "Name a food or drink that has come in a U.S. McDonald's Happy Meal (current or past)",
+      "answers": [
+        {
+          "text": "Hamburger",
+          "tier": 1
+        },
+        {
+          "text": "Cheeseburger",
+          "tier": 1
+        },
+        {
+          "text": "Chicken McNuggets",
+          "aliases": [
+            "mcnuggets",
+            "nuggets"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "French Fries",
+          "aliases": [
+            "fries",
+            "kids fries"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Apple Slices",
+          "aliases": [
+            "apples"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Milk",
+          "aliases": [
+            "low fat milk",
+            "1% milk"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Chocolate Milk",
+          "tier": 2
+        },
+        {
+          "text": "Apple Juice",
+          "aliases": [
+            "honest kids",
+            "honest kids apple juice"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Soda",
+          "aliases": [
+            "soft drink",
+            "pop"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Go-GURT",
+          "aliases": [
+            "gogurt"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Cuties",
+          "aliases": [
+            "clementine"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Apple Dippers",
+          "tier": 3
+        }
+      ],
+      "golden": "Go-GURT"
+    },
+    {
+      "text": "Name a country in the Middle East or Africa where McDonald's operates restaurants today",
+      "answers": [
+        {
+          "text": "Saudi Arabia",
+          "tier": 1
+        },
+        {
+          "text": "United Arab Emirates",
+          "aliases": [
+            "uae",
+            "emirates"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Israel",
+          "tier": 1
+        },
+        {
+          "text": "Egypt",
+          "tier": 1
+        },
+        {
+          "text": "South Africa",
+          "tier": 1
+        },
+        {
+          "text": "Qatar",
+          "tier": 2
+        },
+        {
+          "text": "Kuwait",
+          "tier": 2
+        },
+        {
+          "text": "Morocco",
+          "tier": 2
+        },
+        {
+          "text": "Turkey",
+          "aliases": [
+            "turkiye"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Jordan",
+          "tier": 2
+        },
+        {
+          "text": "Lebanon",
+          "tier": 2
+        },
+        {
+          "text": "Bahrain",
+          "tier": 3
+        },
+        {
+          "text": "Oman",
+          "tier": 3
+        },
+        {
+          "text": "Mauritius",
+          "tier": 4
+        }
+      ],
+      "golden": "Mauritius"
+    }
+  ],
+  "checkouts": [
+    {
+      "text": "Which McDonald's fish sandwich comes with tartar sauce on a steamed bun?",
+      "answers": [
+        {
+          "text": "Filet-O-Fish",
+          "aliases": [
+            "fish filet"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "In what California city did the McDonald brothers open their first restaurant in 1940?",
+      "answers": [
+        {
+          "text": "San Bernardino"
+        }
+      ]
+    },
+    {
+      "text": "How many cents did a hamburger cost on the McDonald brothers' 1948 Speedee menu?",
+      "answers": [
+        {
+          "text": "15",
+          "aliases": [
+            "15 cents",
+            "fifteen",
+            "fifteen cents"
+          ]
+        }
+      ]
+    }
+  ]
+}

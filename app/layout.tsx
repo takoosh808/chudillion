@@ -1,0 +1,29 @@
+import type { Metadata, Viewport } from "next";
+import { Press_Start_2P, VT323 } from "next/font/google";
+import "./globals.css";
+
+const display = Press_Start_2P({ variable: "--font-display", weight: "400", subsets: ["latin"], display: "swap" });
+const body = VT323({ variable: "--font-body", weight: "400", subsets: ["latin"], display: "swap" });
+
+export const metadata: Metadata = {
+  title: "MC Daily: fast food trivia",
+  description: "Seven McDonald's trivia questions a day. Rare answers pay more. Bank it or lose it.",
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#D82800",
+  interactiveWidget: "resizes-content", // keeps the answer box above the mobile keyboard
+};
+
+export default function RootLayout({ children }: LayoutProps<"/">) {
+  return (
+    <html lang="en" className={`${display.variable} ${body.variable}`}>
+      <body>
+        <main className="shell">{children}</main>
+        <footer className="disclaimer">Unofficial fan trivia. Not affiliated with or endorsed by McDonald&apos;s.</footer>
+      </body>
+    </html>
+  );
+}

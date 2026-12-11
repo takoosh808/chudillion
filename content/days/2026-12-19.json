@@ -1,0 +1,502 @@
+{
+  "prompts": [
+    {
+      "text": "Name something that comes in a U.S. McDonald's Big Breakfast with Hotcakes",
+      "answers": [
+        {
+          "text": "Hotcakes",
+          "aliases": [
+            "pancakes",
+            "hot cakes"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Scrambled Eggs",
+          "aliases": [
+            "eggs"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Sausage",
+          "aliases": [
+            "sausage patty"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Hash Browns",
+          "aliases": [
+            "hash brown"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Biscuit",
+          "tier": 2
+        },
+        {
+          "text": "Syrup",
+          "aliases": [
+            "hotcake syrup"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Butter",
+          "aliases": [
+            "whipped butter"
+          ],
+          "tier": 2
+        }
+      ],
+      "golden": "Biscuit"
+    },
+    {
+      "text": "Name a \"Mc\" word or name tied to McDonald's that is not a menu item",
+      "answers": [
+        {
+          "text": "McDelivery",
+          "tier": 1
+        },
+        {
+          "text": "McJob",
+          "tier": 2
+        },
+        {
+          "text": "McDonaldization",
+          "tier": 2
+        },
+        {
+          "text": "McHappy Day",
+          "tier": 2
+        },
+        {
+          "text": "McDrive",
+          "tier": 2
+        },
+        {
+          "text": "Mayor McCheese",
+          "tier": 2
+        },
+        {
+          "text": "McDonaldland",
+          "aliases": [
+            "mcdonald land"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "McLibel",
+          "tier": 3
+        },
+        {
+          "text": "McMillions",
+          "tier": 3
+        },
+        {
+          "text": "McTeacher's Night",
+          "aliases": [
+            "mcteachers night"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "McHire",
+          "tier": 3
+        },
+        {
+          "text": "McKids",
+          "tier": 4
+        }
+      ],
+      "golden": "McKids"
+    },
+    {
+      "text": "Name an NBA or WNBA player who was selected as a McDonald's All American in high school",
+      "answers": [
+        {
+          "text": "LeBron James",
+          "aliases": [
+            "lebron"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Michael Jordan",
+          "aliases": [
+            "jordan"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Kobe Bryant",
+          "aliases": [
+            "kobe"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Shaquille O'Neal",
+          "aliases": [
+            "shaq",
+            "shaquille oneal"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Kevin Durant",
+          "aliases": [
+            "durant"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Kevin Garnett",
+          "aliases": [
+            "garnett"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Zion Williamson",
+          "aliases": [
+            "zion"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Anthony Davis",
+          "tier": 3
+        },
+        {
+          "text": "Chris Paul",
+          "tier": 3
+        },
+        {
+          "text": "Dwight Howard",
+          "tier": 3
+        },
+        {
+          "text": "Carmelo Anthony",
+          "aliases": [
+            "carmelo"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Derrick Rose",
+          "tier": 3
+        },
+        {
+          "text": "Kyrie Irving",
+          "aliases": [
+            "kyrie"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Jayson Tatum",
+          "aliases": [
+            "tatum"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Patrick Ewing",
+          "aliases": [
+            "ewing"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Candace Parker",
+          "tier": 4
+        },
+        {
+          "text": "Breanna Stewart",
+          "tier": 4
+        },
+        {
+          "text": "Maya Moore",
+          "tier": 4
+        },
+        {
+          "text": "Paige Bueckers",
+          "aliases": [
+            "bueckers"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Candace Parker"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Sausage\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Sausage McMuffin",
+          "tier": 1
+        },
+        {
+          "text": "Sausage McMuffin with Egg",
+          "tier": 1
+        },
+        {
+          "text": "Sausage Burrito",
+          "tier": 1
+        },
+        {
+          "text": "Sausage McGriddles",
+          "tier": 2
+        },
+        {
+          "text": "Sausage Biscuit",
+          "tier": 2
+        },
+        {
+          "text": "Sausage Biscuit with Egg",
+          "tier": 2
+        },
+        {
+          "text": "Sausage, Egg & Cheese McGriddles",
+          "aliases": [
+            "sausage egg and cheese mcgriddles"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Hotcakes and Sausage",
+          "aliases": [
+            "hotcakes with sausage"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Portuguese Sausage, Eggs and Rice",
+          "aliases": [
+            "portuguese sausage"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Hotcakes and Sausage"
+    },
+    {
+      "text": "Name a pie flavor McDonald's has sold somewhere in the world (current or past)",
+      "answers": [
+        {
+          "text": "Apple",
+          "tier": 1
+        },
+        {
+          "text": "Cherry",
+          "tier": 1
+        },
+        {
+          "text": "Holiday",
+          "aliases": [
+            "holiday pie"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Strawberry & Crème",
+          "aliases": [
+            "strawberry and creme",
+            "strawberry creme"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Pumpkin & Crème",
+          "aliases": [
+            "pumpkin and creme",
+            "pumpkin creme",
+            "pumpkin"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Taro",
+          "tier": 3
+        },
+        {
+          "text": "Red Bean",
+          "tier": 3
+        },
+        {
+          "text": "Pineapple",
+          "tier": 3
+        },
+        {
+          "text": "Haupia",
+          "tier": 3
+        },
+        {
+          "text": "Peach Mango",
+          "aliases": [
+            "peach and mango"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Corn",
+          "tier": 3
+        },
+        {
+          "text": "Bacon Potato",
+          "aliases": [
+            "bacon potato pie"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Taro"
+    },
+    {
+      "text": "Name a McDonald's menu item sold in Europe that has never been on the regular U.S. menu",
+      "answers": [
+        {
+          "text": "Big Tasty",
+          "tier": 1
+        },
+        {
+          "text": "McBaguette",
+          "tier": 1
+        },
+        {
+          "text": "Croque McDo",
+          "tier": 1
+        },
+        {
+          "text": "McKroket",
+          "tier": 2
+        },
+        {
+          "text": "Royal Cheese",
+          "aliases": [
+            "royale with cheese",
+            "royale"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "McLaks",
+          "tier": 3
+        },
+        {
+          "text": "McAfrika",
+          "tier": 3
+        },
+        {
+          "text": "Greek Mac",
+          "tier": 3
+        },
+        {
+          "text": "McRaclette",
+          "tier": 3
+        },
+        {
+          "text": "Chicken Legend",
+          "tier": 3
+        },
+        {
+          "text": "Bacon Roll",
+          "tier": 3
+        },
+        {
+          "text": "Veggie Dippers",
+          "tier": 3
+        },
+        {
+          "text": "Gazpacho",
+          "tier": 4
+        },
+        {
+          "text": "Caldo Verde",
+          "tier": 4
+        }
+      ],
+      "golden": "McKroket"
+    },
+    {
+      "text": "Name a smoothie or frappé flavor sold at U.S. McDonald's (current or past)",
+      "answers": [
+        {
+          "text": "Strawberry Banana Smoothie",
+          "aliases": [
+            "strawberry banana"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Caramel Frappé",
+          "aliases": [
+            "caramel frappe"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Mocha Frappé",
+          "aliases": [
+            "mocha frappe"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Mango Pineapple Smoothie",
+          "aliases": [
+            "mango pineapple"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Chocolate Chip Frappé",
+          "aliases": [
+            "chocolate chip frappe"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Blueberry Pomegranate Smoothie",
+          "aliases": [
+            "blueberry pomegranate"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Blueberry Pomegranate Smoothie"
+    }
+  ],
+  "checkouts": [
+    {
+      "text": "What board game has been the basis of a long-running McDonald's sweepstakes since 1987?",
+      "answers": [
+        {
+          "text": "Monopoly"
+        }
+      ]
+    },
+    {
+      "text": "In what year did McDonald's start serving breakfast all day in the U.S.?",
+      "answers": [
+        {
+          "text": "2015"
+        }
+      ]
+    },
+    {
+      "text": "In what Illinois village did Hamburger University open in 1961?",
+      "answers": [
+        {
+          "text": "Elk Grove Village",
+          "aliases": [
+            "elk grove"
+          ]
+        }
+      ]
+    }
+  ]
+}

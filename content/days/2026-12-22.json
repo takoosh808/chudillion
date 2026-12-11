@@ -1,0 +1,382 @@
+{
+  "prompts": [
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Cheese\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Cheeseburger",
+          "tier": 1
+        },
+        {
+          "text": "Quarter Pounder with Cheese",
+          "aliases": [
+            "quarter pounder",
+            "qpc"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Double Cheeseburger",
+          "tier": 1
+        },
+        {
+          "text": "Double Quarter Pounder with Cheese",
+          "aliases": [
+            "double quarter pounder",
+            "dqpc"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Bacon, Egg & Cheese Biscuit",
+          "aliases": [
+            "bacon egg and cheese biscuit"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Sausage, Egg & Cheese McGriddles",
+          "aliases": [
+            "sausage egg and cheese mcgriddles"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Bacon Quarter Pounder with Cheese",
+          "aliases": [
+            "bacon quarter pounder"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Triple Cheeseburger",
+          "tier": 2
+        },
+        {
+          "text": "Steak, Egg & Cheese Bagel",
+          "aliases": [
+            "steak egg and cheese bagel"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Bacon, Egg & Cheese Bagel",
+          "aliases": [
+            "bacon egg and cheese bagel"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Green Chile Double Cheeseburger",
+          "tier": 3
+        },
+        {
+          "text": "Quarter Pounder with Cheese Deluxe",
+          "aliases": [
+            "quarter pounder deluxe"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Cheese Danish",
+          "tier": 4
+        }
+      ],
+      "golden": "Cheese Danish"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Premium\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Premium Crispy Chicken Sandwich",
+          "aliases": [
+            "premium crispy chicken"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Premium Grilled Chicken Sandwich",
+          "aliases": [
+            "premium grilled chicken"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Premium Southwest Salad",
+          "tier": 2
+        },
+        {
+          "text": "Premium Caesar Salad",
+          "tier": 2
+        },
+        {
+          "text": "Premium Bacon Ranch Salad",
+          "tier": 2
+        },
+        {
+          "text": "Premium McWrap",
+          "tier": 2
+        },
+        {
+          "text": "Premium Asian Salad",
+          "tier": 3
+        },
+        {
+          "text": "Premium Roast Coffee",
+          "aliases": [
+            "premium roast"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Premium Crispy Chicken Club",
+          "tier": 3
+        }
+      ],
+      "golden": "Premium Roast Coffee"
+    },
+    {
+      "text": "Name a fast-food mascot from a chain other than McDonald's",
+      "answers": [
+        {
+          "text": "The Burger King",
+          "aliases": [
+            "burger king",
+            "king"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Colonel Sanders",
+          "aliases": [
+            "colonel",
+            "the colonel"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Wendy",
+          "tier": 1
+        },
+        {
+          "text": "Jack Box",
+          "aliases": [
+            "jack"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Taco Bell Chihuahua",
+          "aliases": [
+            "chihuahua",
+            "gidget"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Little Caesar",
+          "tier": 2
+        },
+        {
+          "text": "Chuck E. Cheese",
+          "tier": 2
+        },
+        {
+          "text": "The Noid",
+          "aliases": [
+            "noid"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Big Boy",
+          "tier": 3
+        },
+        {
+          "text": "Happy Star",
+          "tier": 3
+        }
+      ],
+      "golden": "The Noid"
+    },
+    {
+      "text": "Name a McDonald's menu item first created by a franchisee rather than by corporate chefs",
+      "answers": [
+        {
+          "text": "Big Mac",
+          "tier": 1
+        },
+        {
+          "text": "Filet-O-Fish",
+          "tier": 2
+        },
+        {
+          "text": "Egg McMuffin",
+          "tier": 2
+        },
+        {
+          "text": "McFlurry",
+          "tier": 3
+        },
+        {
+          "text": "Apple Pie",
+          "aliases": [
+            "baked apple pie",
+            "fried apple pie"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "McFlurry"
+    },
+    {
+      "text": "Name an ingredient in a U.S. Egg McMuffin",
+      "answers": [
+        {
+          "text": "English Muffin",
+          "aliases": [
+            "muffin"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Egg",
+          "aliases": [
+            "eggs",
+            "fresh egg"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Canadian Bacon",
+          "aliases": [
+            "canadian style bacon",
+            "bacon"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "American Cheese",
+          "aliases": [
+            "cheese"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Butter",
+          "aliases": [
+            "real butter",
+            "clarified butter"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Butter"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item or sauce with \"Hot\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Hot Fudge Sundae",
+          "tier": 1
+        },
+        {
+          "text": "Hotcakes",
+          "aliases": [
+            "hot cakes"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Hot Caramel Sundae",
+          "tier": 2
+        },
+        {
+          "text": "Hot Chocolate",
+          "tier": 2
+        },
+        {
+          "text": "Hotcakes and Sausage",
+          "tier": 2
+        },
+        {
+          "text": "Hot 'n Spicy McChicken",
+          "aliases": [
+            "hot and spicy mcchicken"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Hot Mustard",
+          "aliases": [
+            "hot mustard sauce"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Mighty Hot Sauce",
+          "tier": 3
+        }
+      ],
+      "golden": "Mighty Hot Sauce"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Chocolate\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Chocolate Shake",
+          "tier": 1
+        },
+        {
+          "text": "Chocolate Chip Cookie",
+          "tier": 1
+        },
+        {
+          "text": "Hot Chocolate",
+          "tier": 2
+        },
+        {
+          "text": "Chocolate Milk",
+          "tier": 2
+        },
+        {
+          "text": "Chocolate Chip Frappé",
+          "aliases": [
+            "chocolate chip frappe"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Chocolate Chip Frappé"
+    }
+  ],
+  "checkouts": [
+    {
+      "text": "What meat is the McRib patty made from?",
+      "answers": [
+        {
+          "text": "Pork"
+        }
+      ]
+    },
+    {
+      "text": "What crescent-moon-headed, piano-playing lounge singer starred in McDonald's late-1980s ads?",
+      "answers": [
+        {
+          "text": "Mac Tonight"
+        }
+      ]
+    },
+    {
+      "text": "Which architect designed the original Golden Arches for the McDonald brothers' 1953 Phoenix restaurant?",
+      "answers": [
+        {
+          "text": "Stanley Meston",
+          "aliases": [
+            "meston"
+          ]
+        }
+      ]
+    }
+  ]
+}

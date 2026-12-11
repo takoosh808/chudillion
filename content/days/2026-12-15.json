@@ -1,0 +1,521 @@
+{
+  "prompts": [
+    {
+      "text": "Name a McDonald's menu item (any country, any era) whose name begins with \"Mc\"",
+      "answers": [
+        {
+          "text": "McChicken",
+          "tier": 1
+        },
+        {
+          "text": "McFlurry",
+          "tier": 1
+        },
+        {
+          "text": "McRib",
+          "tier": 1
+        },
+        {
+          "text": "McDouble",
+          "tier": 1
+        },
+        {
+          "text": "McCrispy",
+          "tier": 2
+        },
+        {
+          "text": "McGriddles",
+          "tier": 2
+        },
+        {
+          "text": "McCafé",
+          "aliases": [
+            "mccafe"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "McWrap",
+          "tier": 2
+        },
+        {
+          "text": "McDLT",
+          "tier": 3
+        },
+        {
+          "text": "McPizza",
+          "tier": 3
+        },
+        {
+          "text": "McLobster",
+          "tier": 3
+        },
+        {
+          "text": "McPlant",
+          "tier": 3
+        },
+        {
+          "text": "McSpicy",
+          "tier": 3
+        },
+        {
+          "text": "McLean Deluxe",
+          "aliases": [
+            "mclean"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "McAloo Tikki",
+          "aliases": [
+            "mcaloo"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "McSkillet Burrito",
+          "tier": 3
+        },
+        {
+          "text": "McChicken Biscuit",
+          "tier": 3
+        },
+        {
+          "text": "McVeggie",
+          "tier": 3
+        },
+        {
+          "text": "McArabia",
+          "tier": 4
+        },
+        {
+          "text": "McBaguette",
+          "tier": 4
+        },
+        {
+          "text": "McSpaghetti",
+          "tier": 4
+        },
+        {
+          "text": "McKroket",
+          "tier": 4
+        },
+        {
+          "text": "McFalafel",
+          "tier": 4
+        },
+        {
+          "text": "McEgg",
+          "tier": 4
+        },
+        {
+          "text": "McMolletes",
+          "tier": 4
+        },
+        {
+          "text": "McCurry Pan",
+          "tier": 4
+        },
+        {
+          "text": "McLaks",
+          "tier": 5
+        },
+        {
+          "text": "McAfrika",
+          "tier": 5
+        }
+      ],
+      "golden": "McPizza"
+    },
+    {
+      "text": "Name a side item (not a dessert or drink) that has been on the U.S. McDonald's menu (current or past)",
+      "answers": [
+        {
+          "text": "French Fries",
+          "aliases": [
+            "fries",
+            "world famous fries"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Apple Slices",
+          "aliases": [
+            "apples"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Side Salad",
+          "tier": 2
+        },
+        {
+          "text": "Hash Browns",
+          "aliases": [
+            "hash brown"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Fruit 'n Yogurt Parfait",
+          "aliases": [
+            "parfait",
+            "yogurt parfait",
+            "fruit and yogurt parfait"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Apple Dippers",
+          "tier": 3
+        },
+        {
+          "text": "Cuties",
+          "aliases": [
+            "clementines",
+            "clementine"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Go-GURT",
+          "aliases": [
+            "gogurt"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Mozzarella Sticks",
+          "aliases": [
+            "mozzarella"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Mozzarella Sticks"
+    },
+    {
+      "text": "Name a salad that has been on the U.S. McDonald's menu (current or past)",
+      "answers": [
+        {
+          "text": "Side Salad",
+          "tier": 1
+        },
+        {
+          "text": "Caesar Salad",
+          "aliases": [
+            "chicken caesar salad",
+            "premium caesar salad"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Southwest Salad",
+          "aliases": [
+            "premium southwest salad",
+            "southwest"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Bacon Ranch Salad",
+          "aliases": [
+            "premium bacon ranch salad"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Asian Salad",
+          "aliases": [
+            "premium asian salad"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Fruit & Walnut Salad",
+          "aliases": [
+            "fruit and walnut salad"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Chef Salad",
+          "aliases": [
+            "chefs salad"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Shaker Salad",
+          "aliases": [
+            "salad shaker",
+            "salad shakers",
+            "shaker salads"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Chicken Salad Oriental",
+          "tier": 4
+        },
+        {
+          "text": "Garden Salad",
+          "tier": 4
+        }
+      ],
+      "golden": "Shaker Salad"
+    },
+    {
+      "text": "Name a city that is home to a famous or historic McDonald's location",
+      "answers": [
+        {
+          "text": "San Bernardino",
+          "tier": 1
+        },
+        {
+          "text": "Des Plaines",
+          "tier": 1
+        },
+        {
+          "text": "Chicago",
+          "tier": 1
+        },
+        {
+          "text": "Downey",
+          "tier": 2
+        },
+        {
+          "text": "Moscow",
+          "tier": 2
+        },
+        {
+          "text": "Sedona",
+          "tier": 2
+        },
+        {
+          "text": "Roswell",
+          "tier": 3
+        },
+        {
+          "text": "Freeport",
+          "tier": 3
+        },
+        {
+          "text": "Beijing",
+          "tier": 3
+        },
+        {
+          "text": "Tokyo",
+          "tier": 3
+        },
+        {
+          "text": "Oak Brook",
+          "tier": 3
+        },
+        {
+          "text": "Taupo",
+          "tier": 4
+        },
+        {
+          "text": "Rome",
+          "tier": 4
+        }
+      ],
+      "golden": "Taupo"
+    },
+    {
+      "text": "Name a country McDonald's has completely withdrawn from",
+      "answers": [
+        {
+          "text": "Russia",
+          "tier": 1
+        },
+        {
+          "text": "Iceland",
+          "tier": 2
+        },
+        {
+          "text": "Bolivia",
+          "tier": 2
+        },
+        {
+          "text": "Belarus",
+          "tier": 3
+        },
+        {
+          "text": "Kazakhstan",
+          "tier": 3
+        },
+        {
+          "text": "Jamaica",
+          "tier": 3
+        },
+        {
+          "text": "Barbados",
+          "tier": 4
+        },
+        {
+          "text": "North Macedonia",
+          "aliases": [
+            "macedonia"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Montenegro",
+          "tier": 4
+        }
+      ],
+      "golden": "Iceland"
+    },
+    {
+      "text": "Name a McDonald's menu item (any country, any era) with the word \"Burger\" in its name",
+      "answers": [
+        {
+          "text": "Hamburger",
+          "tier": 1
+        },
+        {
+          "text": "Cheeseburger",
+          "tier": 1
+        },
+        {
+          "text": "Double Cheeseburger",
+          "tier": 1
+        },
+        {
+          "text": "Triple Cheeseburger",
+          "tier": 2
+        },
+        {
+          "text": "Bacon Clubhouse Burger",
+          "tier": 2
+        },
+        {
+          "text": "Grilled Onion Cheddar Burger",
+          "tier": 2
+        },
+        {
+          "text": "Teriyaki McBurger",
+          "aliases": [
+            "teriyaki burger"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Hula Burger",
+          "tier": 3
+        },
+        {
+          "text": "Tsukimi Burger",
+          "tier": 3
+        },
+        {
+          "text": "Prosperity Burger",
+          "tier": 3
+        },
+        {
+          "text": "Samurai Pork Burger",
+          "tier": 3
+        },
+        {
+          "text": "Green Chile Double Cheeseburger",
+          "aliases": [
+            "green chile cheeseburger"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Bulgogi Burger",
+          "tier": 3
+        },
+        {
+          "text": "Nasi Lemak Burger",
+          "tier": 4
+        },
+        {
+          "text": "Big Brekkie Burger",
+          "tier": 4
+        }
+      ],
+      "golden": "Hula Burger"
+    },
+    {
+      "text": "Name a milkshake flavor that has been sold at U.S. McDonald's (current or past)",
+      "answers": [
+        {
+          "text": "Chocolate Shake",
+          "aliases": [
+            "chocolate"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Vanilla Shake",
+          "aliases": [
+            "vanilla"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Strawberry Shake",
+          "aliases": [
+            "strawberry"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Shamrock Shake",
+          "aliases": [
+            "shamrock"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Grimace Shake",
+          "aliases": [
+            "grimace"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Eggnog Shake",
+          "aliases": [
+            "eggnog"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Eggnog Shake"
+    }
+  ],
+  "checkouts": [
+    {
+      "text": "Which McDonaldland character is known for stealing hamburgers?",
+      "answers": [
+        {
+          "text": "Hamburglar",
+          "aliases": [
+            "the hamburglar"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The Filet-O-Fish was created to win back Catholic customers who skipped meat during which religious season?",
+      "answers": [
+        {
+          "text": "Lent"
+        }
+      ]
+    },
+    {
+      "text": "Which future TV weatherman was the first person to portray Ronald McDonald, in 1963?",
+      "answers": [
+        {
+          "text": "Willard Scott"
+        }
+      ]
+    }
+  ]
+}

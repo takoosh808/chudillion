@@ -1,0 +1,631 @@
+{
+  "prompts": [
+    {
+      "text": "Name a chicken sandwich that has been on the U.S. McDonald's menu (current or past)",
+      "answers": [
+        {
+          "text": "McChicken",
+          "tier": 1
+        },
+        {
+          "text": "McCrispy",
+          "aliases": [
+            "crispy chicken sandwich"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Spicy McCrispy",
+          "aliases": [
+            "spicy crispy chicken sandwich"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Deluxe McCrispy",
+          "aliases": [
+            "deluxe crispy chicken sandwich"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Spicy Deluxe McCrispy",
+          "tier": 2
+        },
+        {
+          "text": "Hot 'n Spicy McChicken",
+          "aliases": [
+            "hot and spicy mcchicken"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "McChicken Biscuit",
+          "aliases": [
+            "chicken biscuit"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Premium Crispy Chicken Sandwich",
+          "aliases": [
+            "premium crispy chicken"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Premium Grilled Chicken Sandwich",
+          "aliases": [
+            "premium grilled chicken"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Buttermilk Crispy Chicken Sandwich",
+          "aliases": [
+            "buttermilk crispy chicken"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Chicken Big Mac",
+          "tier": 3
+        },
+        {
+          "text": "Southern Style Chicken Sandwich",
+          "aliases": [
+            "southern style chicken"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Artisan Grilled Chicken Sandwich",
+          "aliases": [
+            "artisan grilled chicken"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Chicken McGrill",
+          "aliases": [
+            "mcgrill"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Premium Crispy Chicken Club",
+          "tier": 4
+        }
+      ],
+      "golden": "Southern Style Chicken Sandwich"
+    },
+    {
+      "text": "Name a breakfast sandwich that has been on the U.S. McDonald's menu (current or past)",
+      "answers": [
+        {
+          "text": "Egg McMuffin",
+          "tier": 1
+        },
+        {
+          "text": "Sausage McMuffin with Egg",
+          "tier": 1
+        },
+        {
+          "text": "Sausage McMuffin",
+          "tier": 1
+        },
+        {
+          "text": "Sausage McGriddles",
+          "aliases": [
+            "mcgriddles"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Bacon, Egg & Cheese McGriddles",
+          "aliases": [
+            "bacon egg and cheese mcgriddles"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Sausage, Egg & Cheese McGriddles",
+          "aliases": [
+            "sausage egg and cheese mcgriddles"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Bacon, Egg & Cheese Biscuit",
+          "aliases": [
+            "bacon egg and cheese biscuit"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Sausage Biscuit",
+          "tier": 2
+        },
+        {
+          "text": "Sausage Biscuit with Egg",
+          "tier": 2
+        },
+        {
+          "text": "Egg White Delight McMuffin",
+          "aliases": [
+            "egg white delight"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Steak, Egg & Cheese Bagel",
+          "aliases": [
+            "steak bagel",
+            "steak egg and cheese bagel"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Bacon, Egg & Cheese Bagel",
+          "aliases": [
+            "bacon egg and cheese bagel"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "McChicken Biscuit",
+          "aliases": [
+            "chicken biscuit"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Steak, Egg & Cheese Biscuit",
+          "aliases": [
+            "steak egg and cheese biscuit"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Southern Style Chicken Biscuit",
+          "aliases": [
+            "southern style biscuit"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Steak, Egg & Cheese Bagel"
+    },
+    {
+      "text": "Name a toy brand or franchise that has appeared in a U.S. McDonald's Happy Meal",
+      "answers": [
+        {
+          "text": "Hot Wheels",
+          "tier": 1
+        },
+        {
+          "text": "Barbie",
+          "tier": 1
+        },
+        {
+          "text": "Pokémon",
+          "aliases": [
+            "pokemon"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Teenie Beanie Babies",
+          "aliases": [
+            "beanie babies",
+            "teenie beanies"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Lego",
+          "tier": 2
+        },
+        {
+          "text": "Furby",
+          "tier": 2
+        },
+        {
+          "text": "Minions",
+          "tier": 2
+        },
+        {
+          "text": "Super Mario",
+          "aliases": [
+            "mario"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "My Little Pony",
+          "tier": 2
+        },
+        {
+          "text": "Transformers",
+          "tier": 3
+        },
+        {
+          "text": "Littlest Pet Shop",
+          "tier": 3
+        },
+        {
+          "text": "Hello Kitty",
+          "tier": 3
+        },
+        {
+          "text": "Polly Pocket",
+          "tier": 3
+        },
+        {
+          "text": "Squishmallows",
+          "tier": 3
+        },
+        {
+          "text": "Muppet Babies",
+          "tier": 3
+        },
+        {
+          "text": "Sonic the Hedgehog",
+          "aliases": [
+            "sonic"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Changeables",
+          "aliases": [
+            "mcdonaldland changeables"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Fraggle Rock",
+          "tier": 4
+        },
+        {
+          "text": "Inspector Gadget",
+          "tier": 4
+        }
+      ],
+      "golden": "Changeables"
+    },
+    {
+      "text": "Name a McCafé coffee or espresso drink sold in the U.S. (current or past)",
+      "answers": [
+        {
+          "text": "Latte",
+          "tier": 1
+        },
+        {
+          "text": "Iced Coffee",
+          "tier": 1
+        },
+        {
+          "text": "Cappuccino",
+          "tier": 1
+        },
+        {
+          "text": "Mocha",
+          "tier": 1
+        },
+        {
+          "text": "Caramel Macchiato",
+          "tier": 2
+        },
+        {
+          "text": "Iced Latte",
+          "tier": 2
+        },
+        {
+          "text": "Iced Mocha",
+          "tier": 2
+        },
+        {
+          "text": "Americano",
+          "tier": 2
+        },
+        {
+          "text": "Espresso",
+          "tier": 2
+        },
+        {
+          "text": "French Vanilla Latte",
+          "tier": 3
+        },
+        {
+          "text": "Iced Caramel Macchiato",
+          "tier": 3
+        },
+        {
+          "text": "Peppermint Mocha",
+          "tier": 3
+        },
+        {
+          "text": "Premium Roast Coffee",
+          "aliases": [
+            "premium roast"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Pumpkin Spice Latte",
+          "aliases": [
+            "psl"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Pumpkin Spice Latte"
+    },
+    {
+      "text": "Name someone who has served as CEO of McDonald's Corporation",
+      "answers": [
+        {
+          "text": "Ray Kroc",
+          "aliases": [
+            "kroc"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Chris Kempczinski",
+          "aliases": [
+            "kempczinski"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Steve Easterbrook",
+          "aliases": [
+            "easterbrook"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Fred Turner",
+          "tier": 3
+        },
+        {
+          "text": "Don Thompson",
+          "tier": 3
+        },
+        {
+          "text": "Jim Skinner",
+          "aliases": [
+            "skinner"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Jack Greenberg",
+          "aliases": [
+            "greenberg"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Jim Cantalupo",
+          "aliases": [
+            "cantalupo"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Michael Quinlan",
+          "aliases": [
+            "mike quinlan",
+            "quinlan"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Charlie Bell",
+          "tier": 4
+        },
+        {
+          "text": "Harry Sonneborn",
+          "aliases": [
+            "sonneborn"
+          ],
+          "tier": 5
+        }
+      ],
+      "golden": "Charlie Bell"
+    },
+    {
+      "text": "Name a nickname for McDonald's used somewhere in the world",
+      "answers": [
+        {
+          "text": "Mickey D's",
+          "aliases": [
+            "mickey ds",
+            "mickey d"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "McD's",
+          "aliases": [
+            "mcds"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Macca's",
+          "aliases": [
+            "maccas"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Maccies",
+          "aliases": [
+            "maccy d's",
+            "maccy ds"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Golden Arches",
+          "tier": 2
+        },
+        {
+          "text": "McDo",
+          "tier": 3
+        },
+        {
+          "text": "Makku",
+          "tier": 3
+        },
+        {
+          "text": "Donken",
+          "tier": 3
+        },
+        {
+          "text": "Makudo",
+          "tier": 4
+        },
+        {
+          "text": "Mäkkäri",
+          "aliases": [
+            "makkari"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Makudo"
+    },
+    {
+      "text": "Name an ingredient listed for McDonald's U.S. World Famous Fries (including the frying oil)",
+      "answers": [
+        {
+          "text": "Potatoes",
+          "aliases": [
+            "potato"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Salt",
+          "tier": 1
+        },
+        {
+          "text": "Vegetable Oil",
+          "aliases": [
+            "oil"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Canola Oil",
+          "aliases": [
+            "canola"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Soybean Oil",
+          "aliases": [
+            "soybean"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Natural Beef Flavor",
+          "aliases": [
+            "beef flavor",
+            "beef flavoring"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Dextrose",
+          "tier": 3
+        },
+        {
+          "text": "Corn Oil",
+          "aliases": [
+            "corn"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Hydrogenated Soybean Oil",
+          "tier": 4
+        },
+        {
+          "text": "Citric Acid",
+          "tier": 4
+        },
+        {
+          "text": "Sodium Acid Pyrophosphate",
+          "aliases": [
+            "sapp"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Hydrolyzed Wheat",
+          "aliases": [
+            "wheat"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Hydrolyzed Milk",
+          "aliases": [
+            "milk"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Dimethylpolysiloxane",
+          "tier": 5
+        },
+        {
+          "text": "TBHQ",
+          "aliases": [
+            "tertiary butylhydroquinone"
+          ],
+          "tier": 5
+        }
+      ],
+      "golden": "Dimethylpolysiloxane"
+    }
+  ],
+  "checkouts": [
+    {
+      "text": "In what city is McDonald's global headquarters?",
+      "answers": [
+        {
+          "text": "Chicago"
+        }
+      ]
+    },
+    {
+      "text": "In what year did the Happy Meal debut nationally in the U.S.?",
+      "answers": [
+        {
+          "text": "1979"
+        }
+      ]
+    },
+    {
+      "text": "Which Cincinnati franchisee created the Filet-O-Fish?",
+      "answers": [
+        {
+          "text": "Lou Groen",
+          "aliases": [
+            "groen",
+            "louis groen"
+          ]
+        }
+      ]
+    }
+  ]
+}

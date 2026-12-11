@@ -1,0 +1,569 @@
+{
+  "prompts": [
+    {
+      "text": "Name a menu item McDonald's has sold in Japan that has never been on the regular U.S. menu",
+      "answers": [
+        {
+          "text": "Ebi Filet-O",
+          "aliases": [
+            "ebi",
+            "shrimp burger",
+            "ebi burger"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Teriyaki McBurger",
+          "aliases": [
+            "teriyaki burger"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Shaka Shaka Chicken",
+          "tier": 2
+        },
+        {
+          "text": "Tsukimi Burger",
+          "aliases": [
+            "moon viewing burger",
+            "tsukimi"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Gracoro",
+          "aliases": [
+            "gracoro burger"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Chicken Tatsuta",
+          "aliases": [
+            "tatsuta"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Mega Mac",
+          "tier": 3
+        },
+        {
+          "text": "Bacon Potato Pie",
+          "tier": 3
+        },
+        {
+          "text": "Shaka Shaka Potato",
+          "tier": 3
+        },
+        {
+          "text": "Samurai Mac",
+          "tier": 4
+        }
+      ],
+      "golden": "Gracoro"
+    },
+    {
+      "text": "Name a breakfast item that is not a sandwich and has been on the U.S. McDonald's menu (current or past)",
+      "answers": [
+        {
+          "text": "Hash Browns",
+          "aliases": [
+            "hash brown"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Hotcakes",
+          "aliases": [
+            "pancakes",
+            "hot cakes"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Hotcakes and Sausage",
+          "aliases": [
+            "hotcakes with sausage"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Big Breakfast",
+          "tier": 2
+        },
+        {
+          "text": "Big Breakfast with Hotcakes",
+          "tier": 2
+        },
+        {
+          "text": "Sausage Burrito",
+          "aliases": [
+            "breakfast burrito"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Fruit & Maple Oatmeal",
+          "aliases": [
+            "oatmeal",
+            "fruit and maple oatmeal"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Fruit 'n Yogurt Parfait",
+          "aliases": [
+            "parfait",
+            "yogurt parfait",
+            "fruit and yogurt parfait"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "McSkillet Burrito",
+          "aliases": [
+            "mcskillet"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Cinnamon Melts",
+          "tier": 4
+        },
+        {
+          "text": "Deluxe Breakfast",
+          "tier": 4
+        }
+      ],
+      "golden": "Cinnamon Melts"
+    },
+    {
+      "text": "Name a dessert or sweet treat that has been on the U.S. McDonald's menu, other than McFlurries and shakes (current or past)",
+      "answers": [
+        {
+          "text": "Baked Apple Pie",
+          "aliases": [
+            "apple pie"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Vanilla Cone",
+          "aliases": [
+            "ice cream cone",
+            "cone"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Hot Fudge Sundae",
+          "tier": 1
+        },
+        {
+          "text": "Hot Caramel Sundae",
+          "aliases": [
+            "caramel sundae"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Chocolate Chip Cookie",
+          "tier": 2
+        },
+        {
+          "text": "Holiday Pie",
+          "tier": 2
+        },
+        {
+          "text": "Strawberry Sundae",
+          "tier": 2
+        },
+        {
+          "text": "Fried Apple Pie",
+          "aliases": [
+            "fried pie"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Strawberry & Crème Pie",
+          "aliases": [
+            "strawberry and creme pie",
+            "strawberry creme pie"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Pumpkin & Crème Pie",
+          "aliases": [
+            "pumpkin and creme pie",
+            "pumpkin creme pie"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Cherry Pie",
+          "tier": 3
+        },
+        {
+          "text": "Oatmeal Raisin Cookie",
+          "tier": 3
+        },
+        {
+          "text": "McDonaldland Cookies",
+          "tier": 4
+        },
+        {
+          "text": "Haupia Pie",
+          "aliases": [
+            "haupia"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Taro Pie",
+          "tier": 4
+        }
+      ],
+      "golden": "McDonaldland Cookies"
+    },
+    {
+      "text": "Name a McDonald's item sold only in certain U.S. states or regions, not nationwide (current or past)",
+      "answers": [
+        {
+          "text": "McLobster",
+          "aliases": [
+            "lobster roll"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Spam, Eggs and Rice",
+          "aliases": [
+            "spam eggs rice",
+            "spam breakfast"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Haupia Pie",
+          "aliases": [
+            "haupia"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Taro Pie",
+          "tier": 2
+        },
+        {
+          "text": "Saimin",
+          "tier": 3
+        },
+        {
+          "text": "Green Chile Double Cheeseburger",
+          "aliases": [
+            "green chile cheeseburger"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Denali Mac",
+          "tier": 3
+        },
+        {
+          "text": "Portuguese Sausage, Eggs and Rice",
+          "aliases": [
+            "portuguese sausage"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Saimin"
+    },
+    {
+      "text": "Name one of the ingredients sung in McDonald's 1970s Big Mac jingle (\"Two all-beef patties...\")",
+      "answers": [
+        {
+          "text": "Two All-Beef Patties",
+          "aliases": [
+            "all beef patties",
+            "beef patties",
+            "patties",
+            "beef"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Special Sauce",
+          "aliases": [
+            "sauce",
+            "big mac sauce",
+            "mac sauce"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Lettuce",
+          "tier": 1
+        },
+        {
+          "text": "Cheese",
+          "tier": 1
+        },
+        {
+          "text": "Pickles",
+          "aliases": [
+            "pickle"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Onions",
+          "aliases": [
+            "onion"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Sesame Seed Bun",
+          "aliases": [
+            "sesame bun",
+            "bun",
+            "sesame seed"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Sesame Seed Bun"
+    },
+    {
+      "text": "Name a company, chain, or spin-off brand that McDonald's Corporation has owned or invested in, other than McDonald's restaurants",
+      "answers": [
+        {
+          "text": "Chipotle",
+          "aliases": [
+            "chipotle mexican grill"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "McCafé",
+          "aliases": [
+            "mccafe"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Boston Market",
+          "tier": 2
+        },
+        {
+          "text": "CosMc's",
+          "aliases": [
+            "cosmcs"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Donatos Pizza",
+          "aliases": [
+            "donatos"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Pret A Manger",
+          "aliases": [
+            "pret"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Redbox",
+          "tier": 4
+        },
+        {
+          "text": "Dynamic Yield",
+          "tier": 4
+        },
+        {
+          "text": "Golden Arch Hotel",
+          "tier": 4
+        },
+        {
+          "text": "Apprente",
+          "tier": 5
+        }
+      ],
+      "golden": "Redbox"
+    },
+    {
+      "text": "Name a country in Asia or Oceania where McDonald's operates restaurants today",
+      "answers": [
+        {
+          "text": "Japan",
+          "tier": 1
+        },
+        {
+          "text": "China",
+          "tier": 1
+        },
+        {
+          "text": "Australia",
+          "tier": 1
+        },
+        {
+          "text": "India",
+          "tier": 1
+        },
+        {
+          "text": "Philippines",
+          "tier": 2
+        },
+        {
+          "text": "South Korea",
+          "aliases": [
+            "korea"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Singapore",
+          "tier": 2
+        },
+        {
+          "text": "Malaysia",
+          "tier": 2
+        },
+        {
+          "text": "Indonesia",
+          "tier": 2
+        },
+        {
+          "text": "Thailand",
+          "tier": 2
+        },
+        {
+          "text": "New Zealand",
+          "tier": 2
+        },
+        {
+          "text": "Taiwan",
+          "tier": 2
+        },
+        {
+          "text": "Vietnam",
+          "tier": 3
+        },
+        {
+          "text": "Pakistan",
+          "tier": 3
+        },
+        {
+          "text": "Saudi Arabia",
+          "tier": 3
+        },
+        {
+          "text": "United Arab Emirates",
+          "aliases": [
+            "uae",
+            "emirates"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Israel",
+          "tier": 3
+        },
+        {
+          "text": "Turkey",
+          "aliases": [
+            "turkiye"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Qatar",
+          "tier": 4
+        },
+        {
+          "text": "Kuwait",
+          "tier": 4
+        },
+        {
+          "text": "Bahrain",
+          "tier": 4
+        },
+        {
+          "text": "Oman",
+          "tier": 4
+        },
+        {
+          "text": "Jordan",
+          "tier": 4
+        },
+        {
+          "text": "Lebanon",
+          "tier": 4
+        },
+        {
+          "text": "Georgia",
+          "tier": 4
+        },
+        {
+          "text": "Azerbaijan",
+          "tier": 4
+        },
+        {
+          "text": "Sri Lanka",
+          "tier": 4
+        },
+        {
+          "text": "Brunei",
+          "tier": 5
+        },
+        {
+          "text": "Fiji",
+          "tier": 5
+        }
+      ],
+      "golden": "Sri Lanka"
+    }
+  ],
+  "checkouts": [
+    {
+      "text": "What green, mint-flavored shake does McDonald's sell around St. Patrick's Day?",
+      "answers": [
+        {
+          "text": "Shamrock Shake",
+          "aliases": [
+            "shamrock"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "In what year did Chicken McNuggets go on sale nationwide in the U.S.?",
+      "answers": [
+        {
+          "text": "1983"
+        }
+      ]
+    },
+    {
+      "text": "Which Santa Barbara franchisee invented the Egg McMuffin?",
+      "answers": [
+        {
+          "text": "Herb Peterson",
+          "aliases": [
+            "peterson",
+            "herbert peterson"
+          ]
+        }
+      ]
+    }
+  ]
+}

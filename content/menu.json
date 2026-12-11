@@ -1,0 +1,23 @@
+[
+  { "id": "hamburger", "name": "Hamburger", "price": 3, "sprite": "burger", "group": "Burgers" },
+  { "id": "cheeseburger", "name": "Cheeseburger", "price": 4, "sprite": "burger", "group": "Burgers" },
+  { "id": "big-mac", "name": "Big Mac", "price": 8, "sprite": "bigburger", "group": "Burgers" },
+  { "id": "quarter-pounder", "name": "Quarter Pounder", "price": 8, "sprite": "bigburger", "group": "Burgers" },
+  { "id": "mcrib", "name": "McRib", "price": 9, "sprite": "rib", "group": "Burgers" },
+  { "id": "mcchicken", "name": "McChicken", "price": 5, "sprite": "burger", "group": "Burgers" },
+  { "id": "filet-o-fish", "name": "Filet-O-Fish", "price": 6, "sprite": "burger", "group": "Burgers" },
+  { "id": "nuggets-10", "name": "10 McNuggets", "price": 7, "sprite": "nuggets", "group": "Chicken" },
+  { "id": "nuggets-20", "name": "20 McNuggets", "price": 12, "sprite": "nuggets", "group": "Chicken" },
+  { "id": "fries-small", "name": "Small Fries", "price": 2, "sprite": "fries", "group": "Sides" },
+  { "id": "fries-large", "name": "Large Fries", "price": 4, "sprite": "fries", "group": "Sides" },
+  { "id": "hash-brown", "name": "Hash Brown", "price": 2, "sprite": "hashbrown", "group": "Sides" },
+  { "id": "apple-pie", "name": "Apple Pie", "price": 3, "sprite": "pie", "group": "Sides" },
+  { "id": "egg-mcmuffin", "name": "Egg McMuffin", "price": 5, "sprite": "muffin", "group": "Breakfast" },
+  { "id": "hotcakes", "name": "Hotcakes", "price": 5, "sprite": "hotcakes", "group": "Breakfast" },
+  { "id": "soda", "name": "Soda", "price": 3, "sprite": "drink", "group": "Drinks" },
+  { "id": "sweet-tea", "name": "Sweet Tea", "price": 2, "sprite": "drink", "group": "Drinks" },
+  { "id": "shake", "name": "Shake", "price": 5, "sprite": "shake", "group": "Drinks" },
+  { "id": "mcflurry", "name": "McFlurry", "price": 5, "sprite": "shake", "group": "Desserts" },
+  { "id": "cone", "name": "Vanilla Cone", "price": 1, "sprite": "cone", "group": "Desserts" },
+  { "id": "happy-meal", "name": "Happy Meal", "price": 6, "sprite": "box", "group": "Meals" }
+]

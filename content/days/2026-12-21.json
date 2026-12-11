@@ -1,0 +1,458 @@
+{
+  "prompts": [
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Egg\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Egg McMuffin",
+          "tier": 1
+        },
+        {
+          "text": "Sausage McMuffin with Egg",
+          "tier": 1
+        },
+        {
+          "text": "Bacon, Egg & Cheese Biscuit",
+          "aliases": [
+            "bacon egg and cheese biscuit"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Sausage, Egg & Cheese McGriddles",
+          "aliases": [
+            "sausage egg and cheese mcgriddles"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Bacon, Egg & Cheese McGriddles",
+          "aliases": [
+            "bacon egg and cheese mcgriddles"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Sausage Biscuit with Egg",
+          "tier": 2
+        },
+        {
+          "text": "Egg White Delight McMuffin",
+          "aliases": [
+            "egg white delight"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Steak, Egg & Cheese Bagel",
+          "aliases": [
+            "steak egg and cheese bagel"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Bacon, Egg & Cheese Bagel",
+          "aliases": [
+            "bacon egg and cheese bagel"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Steak, Egg & Cheese Biscuit",
+          "aliases": [
+            "steak egg and cheese biscuit"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Spam, Eggs and Rice",
+          "aliases": [
+            "spam eggs rice"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Portuguese Sausage, Eggs and Rice",
+          "tier": 4
+        },
+        {
+          "text": "Eggnog Shake",
+          "tier": 4
+        }
+      ],
+      "golden": "Egg White Delight McMuffin"
+    },
+    {
+      "text": "Name a brand-name product that has been sold as, or inside, a U.S. McDonald's menu item",
+      "answers": [
+        {
+          "text": "Coca-Cola",
+          "aliases": [
+            "coke"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Oreo",
+          "aliases": [
+            "oreos"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "M&M's",
+          "aliases": [
+            "m&m",
+            "m and m",
+            "m&ms",
+            "m and ms"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Sprite",
+          "tier": 2
+        },
+        {
+          "text": "Dr Pepper",
+          "tier": 2
+        },
+        {
+          "text": "Hi-C",
+          "aliases": [
+            "hic"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Minute Maid",
+          "tier": 2
+        },
+        {
+          "text": "Dasani",
+          "tier": 2
+        },
+        {
+          "text": "Snickers",
+          "tier": 2
+        },
+        {
+          "text": "Butterfinger",
+          "tier": 2
+        },
+        {
+          "text": "Rolo",
+          "tier": 2
+        },
+        {
+          "text": "Reese's",
+          "aliases": [
+            "reeses"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Honest Kids",
+          "tier": 3
+        },
+        {
+          "text": "Go-GURT",
+          "aliases": [
+            "gogurt"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Cuties",
+          "tier": 3
+        },
+        {
+          "text": "Powerade",
+          "tier": 3
+        },
+        {
+          "text": "Fanta",
+          "tier": 3
+        },
+        {
+          "text": "Newman's Own",
+          "aliases": [
+            "newmans own"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Beyond Meat",
+          "tier": 3
+        }
+      ],
+      "golden": "Newman's Own"
+    },
+    {
+      "text": "Name a company that has been a major food or distribution supplier to McDonald's",
+      "answers": [
+        {
+          "text": "Coca-Cola",
+          "aliases": [
+            "coke"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "J.R. Simplot",
+          "aliases": [
+            "simplot",
+            "jr simplot"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Tyson Foods",
+          "aliases": [
+            "tyson"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Lamb Weston",
+          "tier": 2
+        },
+        {
+          "text": "McCain Foods",
+          "aliases": [
+            "mccain"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Cargill",
+          "tier": 3
+        },
+        {
+          "text": "Keystone Foods",
+          "aliases": [
+            "keystone"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "OSI Group",
+          "aliases": [
+            "osi"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Golden State Foods",
+          "tier": 4
+        },
+        {
+          "text": "Martin-Brower",
+          "tier": 4
+        }
+      ],
+      "golden": "Martin-Brower"
+    },
+    {
+      "text": "Name a potato-based menu item McDonald's has sold somewhere in the world (current or past)",
+      "answers": [
+        {
+          "text": "French Fries",
+          "aliases": [
+            "fries"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Hash Browns",
+          "aliases": [
+            "hash brown"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Poutine",
+          "tier": 2
+        },
+        {
+          "text": "McAloo Tikki",
+          "aliases": [
+            "aloo tikki"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Twister Fries",
+          "tier": 3
+        },
+        {
+          "text": "Bacon Potato Pie",
+          "tier": 3
+        },
+        {
+          "text": "Shaka Shaka Potato",
+          "tier": 3
+        },
+        {
+          "text": "Potato Chips",
+          "aliases": [
+            "chips"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Poutine"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Apple\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Baked Apple Pie",
+          "aliases": [
+            "apple pie"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Apple Slices",
+          "aliases": [
+            "apples"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Fried Apple Pie",
+          "tier": 2
+        },
+        {
+          "text": "Apple Dippers",
+          "tier": 2
+        },
+        {
+          "text": "Apple Fritter",
+          "tier": 2
+        },
+        {
+          "text": "Honest Kids Apple Juice",
+          "aliases": [
+            "apple juice"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Apple Danish",
+          "tier": 3
+        }
+      ],
+      "golden": "Apple Danish"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Double\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Double Cheeseburger",
+          "tier": 1
+        },
+        {
+          "text": "McDouble",
+          "tier": 1
+        },
+        {
+          "text": "Double Quarter Pounder with Cheese",
+          "aliases": [
+            "double quarter pounder",
+            "dqpc"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Bacon McDouble",
+          "tier": 2
+        },
+        {
+          "text": "Double Filet-O-Fish",
+          "aliases": [
+            "double fish",
+            "double fish filet"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Green Chile Double Cheeseburger",
+          "tier": 3
+        }
+      ],
+      "golden": "Double Filet-O-Fish"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item or sauce with \"Spicy\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Spicy McCrispy",
+          "aliases": [
+            "spicy crispy chicken sandwich"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Spicy Chicken McNuggets",
+          "aliases": [
+            "spicy mcnuggets"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Spicy Deluxe McCrispy",
+          "tier": 2
+        },
+        {
+          "text": "Spicy Buffalo",
+          "aliases": [
+            "spicy buffalo sauce"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Hot 'n Spicy McChicken",
+          "aliases": [
+            "hot and spicy mcchicken"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Hot 'n Spicy McChicken"
+    }
+  ],
+  "checkouts": [
+    {
+      "text": "How many pieces are in the smallest standard Chicken McNuggets order in the U.S.?",
+      "answers": [
+        {
+          "text": "4",
+          "aliases": [
+            "four"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Which publication created the Big Mac Index in 1986?",
+      "answers": [
+        {
+          "text": "The Economist",
+          "aliases": [
+            "economist"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "In what city did the first Ronald McDonald House open, in 1974?",
+      "answers": [
+        {
+          "text": "Philadelphia"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,716 @@
+{
+  "prompts": [
+    {
+      "text": "Name a beef burger that has been on the U.S. McDonald's menu (current or past)",
+      "answers": [
+        {
+          "text": "Big Mac",
+          "aliases": [
+            "bigmac"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Quarter Pounder with Cheese",
+          "aliases": [
+            "quarter pounder",
+            "qpc"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Cheeseburger",
+          "tier": 1
+        },
+        {
+          "text": "Hamburger",
+          "tier": 1
+        },
+        {
+          "text": "McDouble",
+          "tier": 2
+        },
+        {
+          "text": "Double Cheeseburger",
+          "tier": 2
+        },
+        {
+          "text": "Double Quarter Pounder with Cheese",
+          "aliases": [
+            "double quarter pounder",
+            "dqpc"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Bacon McDouble",
+          "tier": 3
+        },
+        {
+          "text": "Grand Mac",
+          "tier": 3
+        },
+        {
+          "text": "Mac Jr.",
+          "aliases": [
+            "mac junior"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Big N' Tasty",
+          "aliases": [
+            "big and tasty"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Angus Third Pounder",
+          "aliases": [
+            "angus burger"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Triple Cheeseburger",
+          "tier": 3
+        },
+        {
+          "text": "Quarter Pounder with Cheese Deluxe",
+          "aliases": [
+            "quarter pounder deluxe"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Bacon Quarter Pounder with Cheese",
+          "aliases": [
+            "bacon quarter pounder"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "McDLT",
+          "tier": 4
+        },
+        {
+          "text": "McLean Deluxe",
+          "tier": 4
+        },
+        {
+          "text": "Arch Deluxe",
+          "tier": 4
+        },
+        {
+          "text": "Bacon Clubhouse Burger",
+          "aliases": [
+            "bacon clubhouse"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Grilled Onion Cheddar Burger",
+          "tier": 4
+        },
+        {
+          "text": "McJordan",
+          "tier": 5
+        }
+      ],
+      "golden": "Arch Deluxe"
+    },
+    {
+      "text": "Name a dipping sauce that has been offered with Chicken McNuggets in the U.S. (current or past)",
+      "answers": [
+        {
+          "text": "Sweet 'N Sour",
+          "aliases": [
+            "sweet and sour"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Tangy Barbeque",
+          "aliases": [
+            "barbecue",
+            "bbq",
+            "barbeque"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Honey Mustard",
+          "aliases": [
+            "tangy honey mustard"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Ranch",
+          "aliases": [
+            "creamy ranch"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Spicy Buffalo",
+          "aliases": [
+            "buffalo"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Hot Mustard",
+          "tier": 2
+        },
+        {
+          "text": "Honey",
+          "tier": 2
+        },
+        {
+          "text": "Sweet Chili",
+          "aliases": [
+            "sweet chili sauce"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Chipotle Barbecue",
+          "aliases": [
+            "chipotle bbq"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Mighty Hot Sauce",
+          "aliases": [
+            "mighty hot"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Szechuan Sauce",
+          "aliases": [
+            "szechuan",
+            "schezwan"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Szechuan Sauce"
+    },
+    {
+      "text": "Name a McDonaldland character or other McDonald's advertising character (any era)",
+      "answers": [
+        {
+          "text": "Ronald McDonald",
+          "aliases": [
+            "ronald"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Grimace",
+          "tier": 1
+        },
+        {
+          "text": "Hamburglar",
+          "aliases": [
+            "the hamburglar"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Birdie the Early Bird",
+          "aliases": [
+            "birdie"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Mayor McCheese",
+          "tier": 2
+        },
+        {
+          "text": "Fry Kids",
+          "aliases": [
+            "fry guys",
+            "fryguys",
+            "fry girls"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Officer Big Mac",
+          "tier": 3
+        },
+        {
+          "text": "Captain Crook",
+          "tier": 3
+        },
+        {
+          "text": "The Professor",
+          "aliases": [
+            "professor"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Mac Tonight",
+          "tier": 3
+        },
+        {
+          "text": "Speedee",
+          "tier": 3
+        },
+        {
+          "text": "CosMc",
+          "tier": 4
+        },
+        {
+          "text": "Uncle O'Grimacey",
+          "tier": 4
+        },
+        {
+          "text": "Evil Grimace",
+          "tier": 4
+        },
+        {
+          "text": "Happy",
+          "tier": 4
+        }
+      ],
+      "golden": "Uncle O'Grimacey"
+    },
+    {
+      "text": "Name a menu item McDonald's has sold in India (current or past)",
+      "answers": [
+        {
+          "text": "McAloo Tikki",
+          "aliases": [
+            "aloo tikki",
+            "mcaloo"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Maharaja Mac",
+          "tier": 1
+        },
+        {
+          "text": "McVeggie",
+          "tier": 1
+        },
+        {
+          "text": "McSpicy Paneer",
+          "tier": 1
+        },
+        {
+          "text": "Chicken Maharaja Mac",
+          "tier": 2
+        },
+        {
+          "text": "McSpicy Chicken",
+          "tier": 2
+        },
+        {
+          "text": "McChicken",
+          "tier": 2
+        },
+        {
+          "text": "Veg Maharaja Mac",
+          "tier": 2
+        },
+        {
+          "text": "Pizza McPuff",
+          "aliases": [
+            "mcpuff"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Chicken McGrill",
+          "tier": 3
+        },
+        {
+          "text": "McEgg",
+          "tier": 3
+        },
+        {
+          "text": "Filet-O-Fish",
+          "aliases": [
+            "fish filet"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Big Spicy Paneer Wrap",
+          "tier": 3
+        },
+        {
+          "text": "McCurry Pan",
+          "tier": 4
+        },
+        {
+          "text": "Masala Grill",
+          "tier": 4
+        }
+      ],
+      "golden": "Pizza McPuff"
+    },
+    {
+      "text": "Name a McFlurry flavor that has been sold in the U.S. (current or past)",
+      "answers": [
+        {
+          "text": "Oreo McFlurry",
+          "aliases": [
+            "oreo"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "M&M McFlurry",
+          "aliases": [
+            "m&m",
+            "m and m",
+            "m&ms",
+            "m and ms"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Snickers McFlurry",
+          "aliases": [
+            "snickers"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Butterfinger McFlurry",
+          "aliases": [
+            "butterfinger"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Reese's McFlurry",
+          "aliases": [
+            "reeses",
+            "reese s"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Rolo McFlurry",
+          "aliases": [
+            "rolo"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Oreo Shamrock McFlurry",
+          "aliases": [
+            "shamrock mcflurry",
+            "shamrock"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Oreo Fudge McFlurry",
+          "aliases": [
+            "oreo fudge"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Stroopwafel McFlurry",
+          "aliases": [
+            "stroopwafel"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Grandma McFlurry",
+          "aliases": [
+            "grandma"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Grandma McFlurry"
+    },
+    {
+      "text": "Name a McDonald's advertising slogan or tagline (any era, any country)",
+      "answers": [
+        {
+          "text": "I'm Lovin' It",
+          "aliases": [
+            "im lovin it",
+            "i'm loving it",
+            "im loving it"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "You Deserve a Break Today",
+          "tier": 1
+        },
+        {
+          "text": "Did Somebody Say McDonald's?",
+          "aliases": [
+            "did somebody say mcdonalds"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Billions and Billions Served",
+          "aliases": [
+            "billions served"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "We Love to See You Smile",
+          "tier": 3
+        },
+        {
+          "text": "Have You Had Your Break Today?",
+          "tier": 3
+        },
+        {
+          "text": "Nobody Can Do It Like McDonald's Can",
+          "aliases": [
+            "nobody can do it like mcdonalds can"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "It's a Good Time for the Great Taste of McDonald's",
+          "aliases": [
+            "good time for the great taste"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "McDonald's Is Your Kind of Place",
+          "aliases": [
+            "your kind of place"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "What You Want Is What You Get",
+          "tier": 5
+        },
+        {
+          "text": "Food, Folks and Fun",
+          "tier": 5
+        }
+      ],
+      "golden": "Nobody Can Do It Like McDonald's Can"
+    },
+    {
+      "text": "Name a European country where McDonald's operates restaurants today",
+      "answers": [
+        {
+          "text": "United Kingdom",
+          "aliases": [
+            "uk",
+            "britain",
+            "great britain",
+            "england"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "France",
+          "tier": 1
+        },
+        {
+          "text": "Germany",
+          "tier": 1
+        },
+        {
+          "text": "Italy",
+          "tier": 1
+        },
+        {
+          "text": "Spain",
+          "tier": 1
+        },
+        {
+          "text": "Netherlands",
+          "aliases": [
+            "holland"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Ireland",
+          "tier": 2
+        },
+        {
+          "text": "Poland",
+          "tier": 2
+        },
+        {
+          "text": "Portugal",
+          "tier": 2
+        },
+        {
+          "text": "Sweden",
+          "tier": 2
+        },
+        {
+          "text": "Switzerland",
+          "tier": 2
+        },
+        {
+          "text": "Austria",
+          "tier": 2
+        },
+        {
+          "text": "Belgium",
+          "tier": 2
+        },
+        {
+          "text": "Greece",
+          "tier": 2
+        },
+        {
+          "text": "Norway",
+          "tier": 3
+        },
+        {
+          "text": "Denmark",
+          "tier": 3
+        },
+        {
+          "text": "Finland",
+          "tier": 3
+        },
+        {
+          "text": "Czech Republic",
+          "aliases": [
+            "czechia"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Hungary",
+          "tier": 3
+        },
+        {
+          "text": "Romania",
+          "tier": 3
+        },
+        {
+          "text": "Ukraine",
+          "tier": 3
+        },
+        {
+          "text": "Turkey",
+          "aliases": [
+            "turkiye"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Croatia",
+          "tier": 4
+        },
+        {
+          "text": "Serbia",
+          "tier": 4
+        },
+        {
+          "text": "Slovakia",
+          "tier": 4
+        },
+        {
+          "text": "Slovenia",
+          "tier": 4
+        },
+        {
+          "text": "Bulgaria",
+          "tier": 4
+        },
+        {
+          "text": "Estonia",
+          "tier": 4
+        },
+        {
+          "text": "Latvia",
+          "tier": 4
+        },
+        {
+          "text": "Lithuania",
+          "tier": 4
+        },
+        {
+          "text": "Luxembourg",
+          "tier": 4
+        },
+        {
+          "text": "Cyprus",
+          "tier": 4
+        },
+        {
+          "text": "Bosnia and Herzegovina",
+          "aliases": [
+            "bosnia"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Malta",
+          "tier": 4
+        },
+        {
+          "text": "Monaco",
+          "tier": 5
+        },
+        {
+          "text": "Andorra",
+          "tier": 5
+        },
+        {
+          "text": "Moldova",
+          "tier": 5
+        }
+      ],
+      "golden": "Malta"
+    }
+  ],
+  "checkouts": [
+    {
+      "text": "What color is the McDonaldland character Grimace?",
+      "answers": [
+        {
+          "text": "Purple"
+        }
+      ]
+    },
+    {
+      "text": "In 1967, McDonald's opened its first restaurant outside the U.S. In which country?",
+      "answers": [
+        {
+          "text": "Canada"
+        }
+      ]
+    },
+    {
+      "text": "Which Pittsburgh-area franchisee created the Big Mac in 1967?",
+      "answers": [
+        {
+          "text": "Jim Delligatti",
+          "aliases": [
+            "delligatti",
+            "michael james delligatti",
+            "james delligatti"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "prompts": [
+    {
+      "text": "Name a job Ray Kroc held before he started franchising McDonald's",
+      "answers": [
+        {
+          "text": "Milkshake Mixer Salesman",
+          "aliases": [
+            "multimixer salesman",
+            "mixer salesman",
+            "salesman"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Paper Cup Salesman",
+          "aliases": [
+            "cup salesman"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Piano Player",
+          "aliases": [
+            "pianist",
+            "musician"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Ambulance Driver",
+          "tier": 4
+        },
+        {
+          "text": "Real Estate Salesman",
+          "aliases": [
+            "real estate agent",
+            "real estate"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Ambulance Driver"
+    },
+    {
+      "text": "Name a beef burger with two or more patties that has been on the U.S. McDonald's menu (current or past)",
+      "answers": [
+        {
+          "text": "Big Mac",
+          "aliases": [
+            "bigmac"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "McDouble",
+          "tier": 1
+        },
+        {
+          "text": "Double Cheeseburger",
+          "tier": 1
+        },
+        {
+          "text": "Double Quarter Pounder with Cheese",
+          "aliases": [
+            "double quarter pounder",
+            "dqpc"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Grand Mac",
+          "tier": 2
+        },
+        {
+          "text": "Bacon McDouble",
+          "tier": 2
+        },
+        {
+          "text": "Triple Cheeseburger",
+          "tier": 3
+        },
+        {
+          "text": "Green Chile Double Cheeseburger",
+          "aliases": [
+            "green chile cheeseburger"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Triple Cheeseburger"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Chicken\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Chicken McNuggets",
+          "aliases": [
+            "mcnuggets"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "McChicken",
+          "tier": 1
+        },
+        {
+          "text": "Spicy Chicken McNuggets",
+          "aliases": [
+            "spicy mcnuggets"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "McChicken Biscuit",
+          "tier": 2
+        },
+        {
+          "text": "Hot 'n Spicy McChicken",
+          "aliases": [
+            "hot and spicy mcchicken"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Chicken Big Mac",
+          "tier": 2
+        },
+        {
+          "text": "Chicken Selects",
+          "tier": 2
+        },
+        {
+          "text": "Premium Crispy Chicken Sandwich",
+          "tier": 3
+        },
+        {
+          "text": "Premium Grilled Chicken Sandwich",
+          "tier": 3
+        },
+        {
+          "text": "Southern Style Chicken Sandwich",
+          "tier": 3
+        },
+        {
+          "text": "Buttermilk Crispy Chicken Sandwich",
+          "tier": 3
+        },
+        {
+          "text": "Chicken McBites",
+          "tier": 3
+        },
+        {
+          "text": "Chicken Fajita",
+          "tier": 3
+        },
+        {
+          "text": "Chicken McGrill",
+          "tier": 3
+        },
+        {
+          "text": "Artisan Grilled Chicken Sandwich",
+          "tier": 4
+        },
+        {
+          "text": "Chicken Salad Oriental",
+          "tier": 4
+        },
+        {
+          "text": "Southern Style Chicken Biscuit",
+          "tier": 4
+        }
+      ],
+      "golden": "Chicken McBites"
+    },
+    {
+      "text": "Name an item that was on McDonald's U.S. Dollar Menu at some point between 2002 and 2013",
+      "answers": [
+        {
+          "text": "McChicken",
+          "tier": 1
+        },
+        {
+          "text": "McDouble",
+          "tier": 1
+        },
+        {
+          "text": "Double Cheeseburger",
+          "tier": 1
+        },
+        {
+          "text": "Small Fries",
+          "aliases": [
+            "fries",
+            "small french fries"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Side Salad",
+          "tier": 2
+        },
+        {
+          "text": "Sausage Burrito",
+          "tier": 2
+        },
+        {
+          "text": "Fruit 'n Yogurt Parfait",
+          "aliases": [
+            "parfait",
+            "yogurt parfait",
+            "fruit and yogurt parfait"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Big N' Tasty",
+          "aliases": [
+            "big and tasty"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Hot Fudge Sundae",
+          "aliases": [
+            "sundae"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Sausage McMuffin",
+          "tier": 3
+        },
+        {
+          "text": "Sausage Biscuit",
+          "tier": 3
+        },
+        {
+          "text": "Baked Apple Pie",
+          "aliases": [
+            "apple pie"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Big N' Tasty"
+    },
+    {
+      "text": "Name a country in North America, Central America, or the Caribbean, other than the U.S., where McDonald's operates restaurants today",
+      "answers": [
+        {
+          "text": "Canada",
+          "tier": 1
+        },
+        {
+          "text": "Mexico",
+          "tier": 1
+        },
+        {
+          "text": "Panama",
+          "tier": 2
+        },
+        {
+          "text": "Costa Rica",
+          "tier": 2
+        },
+        {
+          "text": "Guatemala",
+          "tier": 2
+        },
+        {
+          "text": "Dominican Republic",
+          "tier": 2
+        },
+        {
+          "text": "El Salvador",
+          "tier": 3
+        },
+        {
+          "text": "Honduras",
+          "tier": 3
+        },
+        {
+          "text": "Nicaragua",
+          "tier": 3
+        },
+        {
+          "text": "Bahamas",
+          "aliases": [
+            "the bahamas"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Aruba",
+          "tier": 4
+        },
+        {
+          "text": "Curaçao",
+          "aliases": [
+            "curacao"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Guatemala"
+    },
+    {
+      "text": "Name a Teenie Beanie Baby from McDonald's original 1997 Happy Meal set",
+      "answers": [
+        {
+          "text": "Patti the Platypus",
+          "aliases": [
+            "patti"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Pinky the Flamingo",
+          "aliases": [
+            "pinky"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Chops the Lamb",
+          "aliases": [
+            "chops"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Chocolate the Moose",
+          "aliases": [
+            "chocolate"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Goldie the Goldfish",
+          "aliases": [
+            "goldie"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Speedy the Turtle",
+          "aliases": [
+            "speedy"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Seamore the Seal",
+          "aliases": [
+            "seamore"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Snort the Bull",
+          "aliases": [
+            "snort"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Quacks the Duck",
+          "aliases": [
+            "quacks"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Lizz the Lizard",
+          "aliases": [
+            "lizz"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Chops the Lamb"
+    },
+    {
+      "text": "Name a U.S. burger chain that competes with McDonald's",
+      "answers": [
+        {
+          "text": "Burger King",
+          "tier": 1
+        },
+        {
+          "text": "Wendy's",
+          "aliases": [
+            "wendys"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "In-N-Out",
+          "aliases": [
+            "innout",
+            "in n out burger"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Five Guys",
+          "tier": 2
+        },
+        {
+          "text": "Shake Shack",
+          "tier": 2
+        },
+        {
+          "text": "Whataburger",
+          "tier": 2
+        },
+        {
+          "text": "Jack in the Box",
+          "tier": 2
+        },
+        {
+          "text": "Sonic",
+          "aliases": [
+            "sonic drive in"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Carl's Jr.",
+          "aliases": [
+            "carls jr"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Hardee's",
+          "aliases": [
+            "hardees"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "White Castle",
+          "tier": 3
+        },
+        {
+          "text": "Culver's",
+          "aliases": [
+            "culvers"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Checkers",
+          "tier": 3
+        },
+        {
+          "text": "Rally's",
+          "aliases": [
+            "rallys"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Steak 'n Shake",
+          "aliases": [
+            "steak and shake"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "A&W",
+          "aliases": [
+            "a and w"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Smashburger",
+          "tier": 3
+        },
+        {
+          "text": "Fatburger",
+          "tier": 3
+        },
+        {
+          "text": "Dairy Queen",
+          "aliases": [
+            "dq"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Krystal",
+          "tier": 4
+        },
+        {
+          "text": "Freddy's",
+          "aliases": [
+            "freddys"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "The Habit Burger Grill",
+          "aliases": [
+            "habit burger",
+            "the habit"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Burgerville",
+          "tier": 4
+        }
+      ],
+      "golden": "Krystal"
+    }
+  ],
+  "checkouts": [
+    {
+      "text": "Which McDonald's dessert is soft serve blended with mix-ins like Oreo pieces?",
+      "answers": [
+        {
+          "text": "McFlurry",
+          "aliases": [
+            "mcflurries"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Which rapper's 2020 meal kicked off McDonald's \"Famous Orders\" celebrity meals?",
+      "answers": [
+        {
+          "text": "Travis Scott",
+          "aliases": [
+            "travis"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "In what Arizona city did McDonald's open its first drive-thru, in 1975?",
+      "answers": [
+        {
+          "text": "Sierra Vista"
+        }
+      ]
+    }
+  ]
+}

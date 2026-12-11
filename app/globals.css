@@ -1,0 +1,252 @@
+/* "Pixel Counter": an 8-bit fast food counter. The receipt is the hero; everything else is quiet. */
+:root {
+  --red: #D82800;
+  --ketchup: #A81000;
+  --yellow: #F8B800;
+  --mustard: #AC7C00;
+  --white: #FCFCFC;
+  --ink: #1C1C1C;
+  --px: 4px;
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-body), monospace;
+  font-size: 24px;
+  line-height: 1.15;
+  color: var(--ink);
+  /* Counter tiles: 16px checker in two reds. */
+  background:
+    conic-gradient(var(--ketchup) 25%, var(--red) 0 50%, var(--ketchup) 0 75%, var(--red) 0) 0 0 / 32px 32px;
+}
+
+.shell {
+  flex: 1;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 16px 16px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.disclaimer {
+  text-align: center;
+  color: var(--white);
+  font-size: 18px;
+  padding: 8px 16px 16px;
+}
+
+h1, h2, .display {
+  font-family: var(--font-display), monospace;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+h2.display { font-size: 16px; }
+
+a { color: inherit; }
+
+:focus-visible { outline: var(--px) solid var(--yellow); outline-offset: var(--px); }
+
+svg { image-rendering: pixelated; flex-shrink: 0; }
+
+/* ---------- Buttons: press down 4px, like a real counter button ---------- */
+.btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 8px 20px;
+  border: var(--px) solid var(--ink);
+  background: var(--yellow);
+  color: var(--ink);
+  font: inherit;
+  font-size: 28px;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 var(--px) 0 var(--ink);
+  touch-action: manipulation;
+}
+.btn:active:not(:disabled) { transform: translateY(var(--px)); box-shadow: none; }
+.btn:disabled { opacity: .5; cursor: default; }
+.btn.secondary { background: var(--white); }
+.btn.big { width: 100%; min-height: 72px; font-family: var(--font-display), monospace; font-size: 16px; }
+
+.link-row { display: flex; justify-content: center; gap: 24px; color: var(--white); }
+
+/* ---------- Home: backlit menu board ---------- */
+.board {
+  background: var(--ink);
+  border: var(--px) solid var(--ink);
+  box-shadow: 0 0 0 var(--px) var(--yellow), 0 12px 0 var(--px) var(--ketchup);
+  color: var(--white);
+  padding: 24px 20px;
+  text-align: center;
+  display: grid;
+  gap: 16px;
+}
+.board h1 { color: var(--yellow); font-size: clamp(28px, 9vw, 40px); text-shadow: 4px 4px 0 var(--red); }
+.board .order-no { font-size: 22px; color: var(--yellow); }
+.board .sprites { display: flex; justify-content: center; gap: 8px; }
+.rules { text-align: left; display: grid; gap: 8px; list-style: none; padding: 0; }
+.rules li { display: grid; grid-template-columns: 32px 1fr; align-items: start; }
+.rules .price { color: var(--yellow); }
+
+/* ---------- HUD ---------- */
+.hud {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 8px;
+  align-items: stretch;
+}
+.hud > div {
+  background: var(--ink);
+  color: var(--white);
+  padding: 6px 10px;
+  border: var(--px) solid var(--ink);
+}
+.hud .label { font-size: 18px; display: block; }
+.hud .amount { font-family: var(--font-display), monospace; font-size: 16px; }
+.hud .tray .amount { color: var(--yellow); }
+.hud .tray.bump .amount { animation: bump .4s steps(4); }
+@keyframes bump { 50% { transform: scale(1.25); } }
+
+.icon-btn {
+  appearance: none; border: 0; background: none; color: var(--white);
+  font: inherit; font-size: 20px; cursor: pointer; min-height: 44px; padding: 0 4px;
+}
+
+/* ---------- Question card ---------- */
+.ticket {
+  background: var(--white);
+  border: var(--px) solid var(--ink);
+  box-shadow: var(--px) var(--px) 0 var(--ink);
+  padding: 16px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr); /* stops the input's intrinsic width from widening the card */
+  gap: 12px;
+}
+.ticket .kicker { font-size: 20px; color: var(--red); }
+.ticket .question { font-size: 30px; line-height: 1.1; }
+
+.timer { height: 16px; border: var(--px) solid var(--ink); background: var(--white); }
+.timer > div { height: 100%; background: var(--yellow); transition: width .25s steps(2); }
+.timer.low > div { background: var(--red); }
+
+.answer-row { display: flex; gap: 8px; }
+.answer-row input {
+  flex: 1;
+  min-width: 0;
+  min-height: 52px;
+  font: inherit;
+  font-size: 28px; /* never below 16px, or iOS zooms in */
+  padding: 4px 10px;
+  border: var(--px) solid var(--ink);
+  background: var(--white);
+  border-radius: 0;
+}
+.answer-row input:read-only { background: #e8e8e8; }
+
+.verdict { font-size: 26px; }
+.verdict.good { color: #006800; }
+.verdict.bad { color: var(--ketchup); }
+
+/* ---------- The receipt (the hero) ---------- */
+.receipt {
+  position: relative;
+  background: var(--white);
+  padding: 16px 16px 8px;
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+.receipt::after { /* torn thermal-paper edge */
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: -12px;
+  height: 12px;
+  background:
+    linear-gradient(-45deg, transparent 8px, var(--white) 0) 0 0 / 16px 12px,
+    linear-gradient(45deg, transparent 8px, var(--white) 0) 0 0 / 16px 12px;
+}
+.receipt h2 { font-size: 12px; text-align: center; margin-bottom: 8px; }
+.receipt ol { list-style: none; padding: 0; display: grid; gap: 2px; }
+.line { display: flex; gap: 8px; }
+.line .what { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.line.miss { color: #8a8a8a; }
+.line.banked { color: #006800; }
+.line.lost { color: var(--ketchup); text-decoration: line-through; }
+.receipt .rule { border-top: 3px dashed var(--ink); margin: 8px 0; }
+.receipt .total { font-weight: bold; }
+.line.new { animation: print .3s steps(3); }
+@keyframes print { from { clip-path: inset(0 100% 0 0); } }
+
+/* ---------- Checkout Stop ---------- */
+.stop { text-align: center; }
+.stop .amount { font-family: var(--font-display), monospace; font-size: 28px; color: var(--red); }
+.stop .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; } /* gap: no mis-taps */
+
+/* ---------- Order builder ---------- */
+.menu-group h3 { font-weight: 400; color: var(--red); font-size: 22px; margin: 8px 0 4px; }
+.menu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+.menu-item {
+  appearance: none;
+  font: inherit; font-size: 19px; line-height: 1;
+  display: grid; justify-items: center; gap: 4px;
+  text-align: center; overflow-wrap: anywhere;
+  padding: 8px 4px;
+  min-height: 44px;
+  background: var(--white);
+  border: var(--px) solid var(--ink);
+  box-shadow: 0 var(--px) 0 var(--ink);
+  cursor: pointer;
+}
+.menu-item:active:not(:disabled) { transform: translateY(var(--px)); box-shadow: none; }
+.menu-item:disabled { opacity: .4; cursor: default; }
+.menu-item .price { color: var(--red); }
+.tray-items { display: flex; flex-wrap: wrap; gap: 4px; }
+.tray-items button { appearance: none; border: 0; background: none; padding: 0; cursor: pointer; }
+.field { display: grid; gap: 4px; }
+.field input { font: inherit; font-size: 26px; min-height: 52px; padding: 4px 10px; border: var(--px) solid var(--ink); border-radius: 0; }
+.error { color: var(--ketchup); }
+
+/* ---------- Wall ---------- */
+.wall { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding-top: 8px; }
+.bubble {
+  appearance: none;
+  font: inherit; font-size: 20px; line-height: 1;
+  display: grid; justify-items: center; gap: 4px;
+  width: 132px; min-height: 132px; padding: 16px 8px;
+  border-radius: 50%;
+  background: var(--white);
+  border: var(--px) solid var(--ink);
+  box-shadow: inset -8px -8px 0 #dcdcdc;
+  cursor: pointer;
+  animation: float 6s steps(6) infinite alternate;
+}
+.bubble:nth-child(3n) { animation-duration: 7s; animation-delay: -2s; }
+.bubble:nth-child(3n+1) { animation-duration: 5s; animation-delay: -4s; }
+.bubble .sprites { display: flex; flex-wrap: wrap; justify-content: center; max-width: 96px; }
+.bubble .total { color: var(--red); }
+.bubble.mine { border-color: var(--yellow); box-shadow: inset -8px -8px 0 #dcdcdc, 0 0 0 var(--px) var(--ink); }
+@keyframes float { to { transform: translateY(-12px); } }
+.wall-note { color: var(--white); text-align: center; }
+.paused .bubble { animation-play-state: paused; }
+
+dialog.receipt-dialog { border: var(--px) solid var(--ink); padding: 0; max-width: min(400px, 92vw); }
+dialog.receipt-dialog::backdrop { background: rgb(28 28 28 / .6); }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

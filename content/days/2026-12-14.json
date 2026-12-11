@@ -1,0 +1,635 @@
+{
+  "prompts": [
+    {
+      "text": "Name a drink other than coffee that has been on the U.S. McDonald's menu (current or past)",
+      "answers": [
+        {
+          "text": "Coca-Cola",
+          "aliases": [
+            "coke"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Sprite",
+          "tier": 1
+        },
+        {
+          "text": "Diet Coke",
+          "tier": 1
+        },
+        {
+          "text": "Sweet Tea",
+          "aliases": [
+            "sweet iced tea"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Dr Pepper",
+          "aliases": [
+            "doctor pepper"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Fanta Orange",
+          "aliases": [
+            "fanta"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Minute Maid Orange Juice",
+          "aliases": [
+            "orange juice",
+            "oj"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Milk",
+          "aliases": [
+            "1% milk",
+            "low fat milk"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Chocolate Milk",
+          "tier": 2
+        },
+        {
+          "text": "Hi-C Orange Lavaburst",
+          "aliases": [
+            "hi c",
+            "hic",
+            "hi c orange",
+            "orange hi c"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Unsweetened Iced Tea",
+          "aliases": [
+            "iced tea"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Dasani Water",
+          "aliases": [
+            "dasani",
+            "bottled water"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Honest Kids Apple Juice",
+          "aliases": [
+            "apple juice",
+            "honest kids"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Coke Zero Sugar",
+          "aliases": [
+            "coke zero"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Hot Chocolate",
+          "aliases": [
+            "hot cocoa"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Powerade Mountain Berry Blast",
+          "aliases": [
+            "powerade",
+            "mountain berry blast"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Frozen Fanta Blue Raspberry",
+          "aliases": [
+            "blue raspberry"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Frozen Coke",
+          "aliases": [
+            "frozen coca cola"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Hi-C Orange Lavaburst"
+    },
+    {
+      "text": "Name a chicken menu item that is not a sandwich and has been on the U.S. McDonald's menu (current or past)",
+      "answers": [
+        {
+          "text": "Chicken McNuggets",
+          "aliases": [
+            "mcnuggets",
+            "nuggets"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Spicy Chicken McNuggets",
+          "aliases": [
+            "spicy mcnuggets",
+            "spicy nuggets"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Snack Wrap",
+          "aliases": [
+            "chicken snack wrap"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Chicken Selects",
+          "aliases": [
+            "selects"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Mighty Wings",
+          "aliases": [
+            "wings"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Buttermilk Crispy Tenders",
+          "aliases": [
+            "chicken tenders",
+            "tenders"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "McWrap",
+          "aliases": [
+            "premium mcwrap"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Chicken McBites",
+          "aliases": [
+            "mcbites"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Chicken Fajita",
+          "aliases": [
+            "chicken fajitas",
+            "fajita"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Chicken McBites"
+    },
+    {
+      "text": "Name one of the nine items on the McDonald brothers' original 1948 Speedee Service menu",
+      "answers": [
+        {
+          "text": "Hamburger",
+          "tier": 1
+        },
+        {
+          "text": "Cheeseburger",
+          "tier": 1
+        },
+        {
+          "text": "Coca-Cola",
+          "aliases": [
+            "coke"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Milk",
+          "tier": 2
+        },
+        {
+          "text": "Coffee",
+          "tier": 2
+        },
+        {
+          "text": "Potato Chips",
+          "aliases": [
+            "chips"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Pie",
+          "tier": 3
+        },
+        {
+          "text": "Root Beer",
+          "tier": 3
+        },
+        {
+          "text": "Orangeade",
+          "aliases": [
+            "orange drink"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Orangeade"
+    },
+    {
+      "text": "Name a property or railroad from the classic U.S. Monopoly board used in McDonald's Monopoly",
+      "answers": [
+        {
+          "text": "Boardwalk",
+          "tier": 1
+        },
+        {
+          "text": "Park Place",
+          "tier": 1
+        },
+        {
+          "text": "Marvin Gardens",
+          "aliases": [
+            "marvin"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Illinois Avenue",
+          "aliases": [
+            "illinois",
+            "illinois ave"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Pennsylvania Avenue",
+          "aliases": [
+            "pennsylvania ave"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Atlantic Avenue",
+          "aliases": [
+            "atlantic",
+            "atlantic ave"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Ventnor Avenue",
+          "aliases": [
+            "ventnor",
+            "ventnor ave"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Reading Railroad",
+          "aliases": [
+            "reading"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Mediterranean Avenue",
+          "aliases": [
+            "mediterranean",
+            "mediterranean ave"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Baltic Avenue",
+          "aliases": [
+            "baltic",
+            "baltic ave"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Oriental Avenue",
+          "aliases": [
+            "oriental",
+            "oriental ave"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Vermont Avenue",
+          "aliases": [
+            "vermont",
+            "vermont ave"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Connecticut Avenue",
+          "aliases": [
+            "connecticut",
+            "connecticut ave"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "St. Charles Place",
+          "aliases": [
+            "saint charles place",
+            "st charles"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Virginia Avenue",
+          "aliases": [
+            "virginia",
+            "virginia ave"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "States Avenue",
+          "aliases": [
+            "states",
+            "states ave"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "St. James Place",
+          "aliases": [
+            "saint james place",
+            "st james"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Tennessee Avenue",
+          "aliases": [
+            "tennessee",
+            "tennessee ave"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "New York Avenue",
+          "aliases": [
+            "new york",
+            "new york ave"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Kentucky Avenue",
+          "aliases": [
+            "kentucky",
+            "kentucky ave"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Indiana Avenue",
+          "aliases": [
+            "indiana",
+            "indiana ave"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Pacific Avenue",
+          "aliases": [
+            "pacific",
+            "pacific ave"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "North Carolina Avenue",
+          "aliases": [
+            "north carolina",
+            "north carolina ave"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "B&O Railroad",
+          "aliases": [
+            "b and o railroad",
+            "b&o",
+            "b and o"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Pennsylvania Railroad",
+          "tier": 3
+        },
+        {
+          "text": "Short Line",
+          "aliases": [
+            "short line railroad"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Electric Company",
+          "tier": 4
+        },
+        {
+          "text": "Water Works",
+          "tier": 4
+        }
+      ],
+      "golden": "Boardwalk"
+    },
+    {
+      "text": "Name an actor who appeared in the 2016 film The Founder",
+      "answers": [
+        {
+          "text": "Michael Keaton",
+          "aliases": [
+            "keaton"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Nick Offerman",
+          "aliases": [
+            "offerman"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Laura Dern",
+          "aliases": [
+            "dern"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "John Carroll Lynch",
+          "tier": 3
+        },
+        {
+          "text": "Linda Cardellini",
+          "aliases": [
+            "cardellini"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "B.J. Novak",
+          "aliases": [
+            "bj novak",
+            "novak"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Patrick Wilson",
+          "tier": 4
+        }
+      ],
+      "golden": "B.J. Novak"
+    },
+    {
+      "text": "Name a video game starring McDonald's characters or set in McDonaldland",
+      "answers": [
+        {
+          "text": "M.C. Kids",
+          "aliases": [
+            "mc kids"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "McDonald's Treasure Land Adventure",
+          "aliases": [
+            "treasure land adventure"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Global Gladiators",
+          "aliases": [
+            "mick and mack global gladiators"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Grimace's Birthday",
+          "aliases": [
+            "grimace birthday"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Donald Land",
+          "aliases": [
+            "donaldland"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Global Gladiators"
+    },
+    {
+      "text": "Name a country in South America where McDonald's operates restaurants today",
+      "answers": [
+        {
+          "text": "Brazil",
+          "tier": 1
+        },
+        {
+          "text": "Argentina",
+          "tier": 1
+        },
+        {
+          "text": "Chile",
+          "tier": 2
+        },
+        {
+          "text": "Colombia",
+          "tier": 2
+        },
+        {
+          "text": "Peru",
+          "tier": 2
+        },
+        {
+          "text": "Uruguay",
+          "tier": 3
+        },
+        {
+          "text": "Venezuela",
+          "tier": 3
+        },
+        {
+          "text": "Ecuador",
+          "tier": 3
+        },
+        {
+          "text": "Paraguay",
+          "tier": 3
+        },
+        {
+          "text": "Suriname",
+          "tier": 4
+        }
+      ],
+      "golden": "Suriname"
+    }
+  ],
+  "checkouts": [
+    {
+      "text": "How many beef patties are in a standard Big Mac?",
+      "answers": [
+        {
+          "text": "2",
+          "aliases": [
+            "two"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "In what year did McDonald's launch its \"I'm Lovin' It\" campaign?",
+      "answers": [
+        {
+          "text": "2003"
+        }
+      ]
+    },
+    {
+      "text": "Whose lawsuit over a 1992 McDonald's coffee spill went to trial in 1994 and became world famous?",
+      "answers": [
+        {
+          "text": "Stella Liebeck",
+          "aliases": [
+            "liebeck"
+          ]
+        }
+      ]
+    }
+  ]
+}

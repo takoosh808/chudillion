@@ -1,0 +1,460 @@
+{
+  "prompts": [
+    {
+      "text": "Name an ingredient listed in McDonald's U.S. Big Mac Sauce",
+      "answers": [
+        {
+          "text": "Soybean Oil",
+          "aliases": [
+            "oil"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Sweet Relish",
+          "aliases": [
+            "relish",
+            "pickle relish"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Egg Yolks",
+          "aliases": [
+            "egg yolk",
+            "egg"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Vinegar",
+          "tier": 2
+        },
+        {
+          "text": "Onion Powder",
+          "aliases": [
+            "onion"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Mustard Flour",
+          "aliases": [
+            "mustard"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Garlic Powder",
+          "aliases": [
+            "garlic"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Salt",
+          "tier": 2
+        },
+        {
+          "text": "Sugar",
+          "tier": 2
+        },
+        {
+          "text": "Water",
+          "tier": 2
+        },
+        {
+          "text": "Spices",
+          "tier": 2
+        },
+        {
+          "text": "Paprika",
+          "aliases": [
+            "extractives of paprika",
+            "paprika extract"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Caramel Color",
+          "tier": 3
+        },
+        {
+          "text": "Soy Lecithin",
+          "tier": 3
+        },
+        {
+          "text": "Turmeric",
+          "tier": 3
+        },
+        {
+          "text": "Propylene Glycol Alginate",
+          "tier": 4
+        },
+        {
+          "text": "Sodium Benzoate",
+          "tier": 4
+        },
+        {
+          "text": "Potassium Sorbate",
+          "tier": 4
+        },
+        {
+          "text": "Calcium Disodium EDTA",
+          "aliases": [
+            "edta"
+          ],
+          "tier": 4
+        }
+      ],
+      "golden": "Turmeric"
+    },
+    {
+      "text": "Name a condiment or spread offered with U.S. McDonald's breakfast items",
+      "answers": [
+        {
+          "text": "Syrup",
+          "aliases": [
+            "hotcake syrup",
+            "maple syrup"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Butter",
+          "aliases": [
+            "whipped butter"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Ketchup",
+          "tier": 1
+        },
+        {
+          "text": "Grape Jam",
+          "aliases": [
+            "grape jelly",
+            "jelly"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Strawberry Preserves",
+          "aliases": [
+            "strawberry jam"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Honey",
+          "tier": 2
+        },
+        {
+          "text": "Picante Sauce",
+          "aliases": [
+            "picante",
+            "salsa"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Picante Sauce"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item with \"Bacon\" in its official name (current or past)",
+      "answers": [
+        {
+          "text": "Bacon, Egg & Cheese Biscuit",
+          "aliases": [
+            "bacon egg and cheese biscuit"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Bacon McDouble",
+          "tier": 1
+        },
+        {
+          "text": "Bacon, Egg & Cheese McGriddles",
+          "aliases": [
+            "bacon egg and cheese mcgriddles"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Bacon Quarter Pounder with Cheese",
+          "aliases": [
+            "bacon quarter pounder"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Bacon, Egg & Cheese Bagel",
+          "aliases": [
+            "bacon egg and cheese bagel"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Bacon Ranch Salad",
+          "tier": 3
+        },
+        {
+          "text": "Bacon Clubhouse Burger",
+          "aliases": [
+            "bacon clubhouse"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Bacon Clubhouse Burger"
+    },
+    {
+      "text": "Name a McDonald's menu item sold in Asia, outside India and Japan, that has never been on the regular U.S. menu",
+      "answers": [
+        {
+          "text": "McSpaghetti",
+          "tier": 1
+        },
+        {
+          "text": "Chicken McDo",
+          "tier": 1
+        },
+        {
+          "text": "Prosperity Burger",
+          "tier": 1
+        },
+        {
+          "text": "McSpicy",
+          "tier": 2
+        },
+        {
+          "text": "Taro Pie",
+          "tier": 2
+        },
+        {
+          "text": "Red Bean Pie",
+          "tier": 2
+        },
+        {
+          "text": "Samurai Pork Burger",
+          "tier": 2
+        },
+        {
+          "text": "Nasi Lemak Burger",
+          "tier": 2
+        },
+        {
+          "text": "Bubur Ayam McD",
+          "aliases": [
+            "bubur ayam"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Ayam Goreng McD",
+          "aliases": [
+            "ayam goreng"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Burger McDo",
+          "tier": 3
+        },
+        {
+          "text": "Peach Mango Pie",
+          "tier": 3
+        },
+        {
+          "text": "Twister Fries",
+          "tier": 3
+        },
+        {
+          "text": "Bulgogi Burger",
+          "tier": 3
+        }
+      ],
+      "golden": "McSpaghetti"
+    },
+    {
+      "text": "Name a McDonald's product, place, or thing with \"Arch\" in its name",
+      "answers": [
+        {
+          "text": "Golden Arches",
+          "tier": 1
+        },
+        {
+          "text": "Arch Deluxe",
+          "tier": 1
+        },
+        {
+          "text": "Arch Card",
+          "tier": 2
+        },
+        {
+          "text": "Arch Sauce",
+          "tier": 2
+        },
+        {
+          "text": "Golden Arch Hotel",
+          "tier": 3
+        }
+      ],
+      "golden": "Golden Arch Hotel"
+    },
+    {
+      "text": "Name a U.S. McDonald's menu item served in a tortilla (current or past)",
+      "answers": [
+        {
+          "text": "Snack Wrap",
+          "tier": 1
+        },
+        {
+          "text": "Sausage Burrito",
+          "aliases": [
+            "breakfast burrito"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "McWrap",
+          "aliases": [
+            "premium mcwrap"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Ranch Snack Wrap",
+          "tier": 2
+        },
+        {
+          "text": "Honey Mustard Snack Wrap",
+          "tier": 2
+        },
+        {
+          "text": "McSkillet Burrito",
+          "aliases": [
+            "mcskillet"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Chicken Fajita",
+          "aliases": [
+            "fajita"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Chipotle BBQ Snack Wrap",
+          "aliases": [
+            "chipotle barbecue snack wrap"
+          ],
+          "tier": 3
+        }
+      ],
+      "golden": "Chicken Fajita"
+    },
+    {
+      "text": "Name a type of bread used in a U.S. McDonald's menu item (current or past)",
+      "answers": [
+        {
+          "text": "Sesame Seed Bun",
+          "aliases": [
+            "sesame bun",
+            "bun"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "English Muffin",
+          "tier": 1
+        },
+        {
+          "text": "Biscuit",
+          "aliases": [
+            "biscuits"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Bagel",
+          "aliases": [
+            "bagels"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "McGriddles Griddle Cakes",
+          "aliases": [
+            "griddle cakes",
+            "mcgriddle cakes",
+            "mcgriddles"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Tortilla",
+          "aliases": [
+            "tortillas",
+            "flour tortilla"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Potato Roll",
+          "aliases": [
+            "potato bun"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Artisan Roll",
+          "tier": 3
+        },
+        {
+          "text": "Steamed Bun",
+          "tier": 3
+        }
+      ],
+      "golden": "Bagel"
+    }
+  ],
+  "checkouts": [
+    {
+      "text": "What is the name of McDonald's coffee and café brand?",
+      "answers": [
+        {
+          "text": "McCafé",
+          "aliases": [
+            "mccafe"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Which cartoon's 2017 episode set off a frenzy for McDonald's Szechuan Sauce?",
+      "answers": [
+        {
+          "text": "Rick and Morty",
+          "aliases": [
+            "rick & morty"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Which Japanese businessman founded McDonald's Japan in 1971?",
+      "answers": [
+        {
+          "text": "Den Fujita",
+          "aliases": [
+            "fujita"
+          ]
+        }
+      ]
+    }
+  ]
+}
