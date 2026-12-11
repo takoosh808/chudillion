@@ -1,6 +1,6 @@
 # Flipillion
 
-A daily burger-joint trivia game. Each day has seven rarity questions about burger chains: the rarer your answer, the bigger the treat (10 to 200 calories) you feed your Buddy. Three trivia questions pay cash, which you spend at the end on food or hats and shirts for your Buddy. Your order goes on the shared Wall. It's an unofficial fan project, not affiliated with any restaurant brand.
+A daily chud trivia game. Each day has seven rarity questions about burger chains: the rarer your answer, the bigger the treat (10 to 200 calories) you feed your Buddy. Three trivia questions pay cash, which you spend at the end on food or hats and shirts for your Buddy. Your order goes on the shared Wall. It's an unofficial fan project, not affiliated with any restaurant brand.
 
 The game's vocabulary is defined in [GLOSSARY.md](GLOSSARY.md).
 

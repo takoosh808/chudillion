@@ -7,7 +7,7 @@ const body = VT323({ variable: "--font-body", weight: "400", subsets: ["latin"],
 
 export const metadata: Metadata = {
   title: "Flipillion: daily chud trivia",
-  description: "Seven burger-joint trivia questions a day. Rare answers pay more. Bank it or lose it.",
+  description: "Seven chud trivia questions a day. Rare answers feed your Buddy bigger treats. Trivia pays cash.",
 };
 
 export const viewport: Viewport = {

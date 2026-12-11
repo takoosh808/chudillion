@@ -16,7 +16,7 @@ export default function Home() {
         <h1 id="title">FLIPILLION</h1>
         <p className="order-no"><DayNumber /></p>
         <ol className="rules">
-          <li><span className="price">1</span><span>Seven burger-joint questions, 25 seconds each. Wrong guesses cost a second.</span></li>
+          <li><span className="price">1</span><span>Seven chud trivia questions, 25 seconds each. Wrong guesses cost a second.</span></li>
           <li><span className="price">2</span><span>The rarer your answer, the bigger the treat for your Buddy: 10 calories up to 200.</span></li>
           <li><span className="price">3</span><span>Three trivia questions pay cash. Right answers only, no risk.</span></li>
           <li><span className="price">4</span><span>Spend cash on food or things to wear, and show your order off on the Wall.</span></li>
