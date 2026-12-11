@@ -461,3 +461,6 @@ svg { image-rendering: pixelated; flex-shrink: 0; }
 .mb-food span.gone { visibility: hidden; }
 .mb-bite { position: absolute; left: 50%; top: 118px; margin-left: -16px; z-index: 4; animation: mb-bite .45s steps(5) forwards; }
 @keyframes mb-bite { to { top: 84px; transform: scale(.35); opacity: 0; } }
+
+.shop-buddy { display: grid; place-items: center; background: linear-gradient(#3a2a5a 0 76%, #281c40 76%); padding: 16px 0; }
+.shop-nav { color: var(--ink); }

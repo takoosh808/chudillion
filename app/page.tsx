@@ -30,6 +30,7 @@ export default function Home() {
         <Link className="btn big press-start" href="/play">▶ Press start</Link>
         <div className="link-row">
           <Link className="btn secondary" href="/wall">The Wall</Link>
+          <Link className="btn secondary" href="/shop">Shop</Link>
           <SoundToggle />
         </div>
       </div>

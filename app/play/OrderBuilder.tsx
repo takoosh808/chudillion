@@ -1,7 +1,8 @@
 "use client";
 import { useState } from "react";
 import { MENU, byId, MAX_ITEMS } from "@/lib/menu";
-import { COSMETICS, cosmeticById } from "@/lib/cosmetics";
+import { cosmeticById } from "@/lib/cosmetics";
+import { CosmeticPicker } from "../components/CosmeticPicker";
 import { Sprite } from "../components/Sprite";
 import { setMe, useMe } from "../components/account";
 
@@ -62,24 +63,7 @@ export function OrderBuilder({ day, bank, onPlaced }: { day: string; bank: numbe
 
       <div className="menu-group">
         <h3>For your Buddy</h3>
-        <div className="menu-grid">
-          {COSMETICS.map((c) => {
-            const have = owned.includes(c.id);
-            const picked = dress.includes(c.id);
-            return (
-              <button
-                type="button" key={c.id} className="menu-item" aria-pressed={picked}
-                disabled={have || (!picked && c.price > left)}
-                onClick={() => setDress(picked ? dress.filter((d) => d !== c.id) : [...dress, c.id])}
-                aria-label={have ? `${c.name}, owned` : `${picked ? "Remove" : "Add"} ${c.name}, $${c.price}`}
-              >
-                <Sprite name={c.kind} size={40} />
-                <span>{c.name}</span>
-                <span className="price">{have ? "Owned" : picked ? "OK" : `$${c.price}`}</span>
-              </button>
-            );
-          })}
-        </div>
+        <CosmeticPicker owned={owned} picked={dress} left={left} onChange={setDress} />
       </div>
 
       {GROUPS.map((g) => (

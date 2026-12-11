@@ -4,7 +4,7 @@ import { cosmeticById, priceCosmetics } from "@/lib/cosmetics";
 import { addCosmetics, feed } from "@/lib/buddy";
 import { currentPlayer } from "@/lib/auth";
 import { rejectUnsafe } from "@/lib/guard";
-import { settleDay } from "@/lib/players";
+import { getPlayer, settleDay } from "@/lib/players";
 import { readSession, writeSession } from "@/lib/session";
 import { postOrder } from "@/lib/wall";
 import { summarize } from "@/lib/summary";
@@ -45,7 +45,10 @@ export async function POST(request: Request) {
   try {
     // Run stats come from the signed log, so the Wall can't be fed made-up scores. Safe to retry: one Order per player per Day.
     await postOrder({ day: s.run.day, device_id: player.id, nickname, items, total: player.tester ? Math.min(food, 70) : food, run: summarize(s.run.log, s.run.bank) });
-    if (!(await settleDay(player.id, s.run.day, cash, buddy))) return json({ error: "played" }, 409);
+    if (!(await settleDay(player.id, s.run.day, cash, buddy, player.savedCash))) {
+      const now = await getPlayer(player.id); // lost a race: either the Day is already paid, or the wallet moved under us
+      return now?.lastDay && now.lastDay >= s.run.day ? json({ error: "played" }, 409) : json({ error: "busy", message: "Your wallet changed. Try placing the order again." }, 409);
+    }
   } catch {
     return json({ error: "wall_busy" }, 503); // nothing was charged yet, so the order is safe to resubmit
   }

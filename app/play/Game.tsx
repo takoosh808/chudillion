@@ -335,7 +335,7 @@ function Done({ day, lines, bank, placed }: { day: string; lines: Line[]; bank: 
       <button className="btn big" onClick={share}>Share my receipt</button>
       <p className="wall-note" role="status">{shared}</p>
       <AnswerKey day={day} />
-      <nav className="link-row"><Link className="btn secondary" href="/wall">See the Wall</Link><Link href="/">Home</Link><button className="link-btn" onClick={logOut}>Log out</button></nav>
+      <nav className="link-row"><Link className="btn secondary" href="/wall">See the Wall</Link><Link className="btn secondary" href="/shop">Shop</Link><Link href="/">Home</Link><button className="link-btn" onClick={logOut}>Log out</button></nav>
     </div>
   );
 }

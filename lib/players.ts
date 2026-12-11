@@ -75,18 +75,35 @@ export async function setBuddy(id: string, buddy: Buddy): Promise<void> {
   if (!res.ok) throw new Error(`setBuddy ${res.status}`);
 }
 
-// Finishing a Day: new wallet and Buddy, and the Day marked as paid. Only succeeds if this Day hasn't been settled yet,
-// so a replayed or racing request can't pay out twice. Returns false if it lost that race.
-export async function settleDay(id: string, day: string, cash: number, buddy: Buddy): Promise<boolean> {
+// Finishing a Day: new wallet and Buddy, and the Day marked as paid. Only succeeds if this Day hasn't been settled yet and the
+// wallet still holds `expectedCash`, so a replayed or racing request can't pay out twice. Returns false if it lost that race.
+export async function settleDay(id: string, day: string, cash: number, buddy: Buddy, expectedCash: number): Promise<boolean> {
   if (!configured()) {
     const p = memory.get(id);
-    if (!p || (p.lastDay && p.lastDay >= day)) return false;
+    if (!p || p.cash !== expectedCash || (p.lastDay && p.lastDay >= day)) return false;
     Object.assign(p, { cash, buddy, lastDay: day });
     return true;
   }
-  const res = await rest(`?id=eq.${id}&or=(last_day.is.null,last_day.lt.${day})`, {
+  // `cash=eq.` makes this fail if a shop purchase changed the wallet since it was read, so money can't be duplicated.
+  const res = await rest(`?id=eq.${id}&cash=eq.${expectedCash}&or=(last_day.is.null,last_day.lt.${day})`, {
     method: "PATCH", headers: { Prefer: "return=representation" }, body: JSON.stringify({ cash, buddy, last_day: day }),
   });
   if (!res.ok) throw new Error(`settleDay ${res.status}`);
+  return (await res.json()).length === 1;
+}
+
+// A purchase outside a Run: swap the wallet and Buddy, but only if the wallet still holds `expectedCash` (so two
+// purchases at once can't both spend the same money). Returns false if it lost that race.
+export async function spendCash(id: string, expectedCash: number, cash: number, buddy: Buddy): Promise<boolean> {
+  if (!configured()) {
+    const p = memory.get(id);
+    if (!p || p.cash !== expectedCash) return false;
+    Object.assign(p, { cash, buddy });
+    return true;
+  }
+  const res = await rest(`?id=eq.${id}&cash=eq.${expectedCash}`, {
+    method: "PATCH", headers: { Prefer: "return=representation" }, body: JSON.stringify({ cash, buddy }),
+  });
+  if (!res.ok) throw new Error(`spendCash ${res.status}`);
   return (await res.json()).length === 1;
 }

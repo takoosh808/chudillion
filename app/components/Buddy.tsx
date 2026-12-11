@@ -48,7 +48,7 @@ export function BuddyCard() {
 }
 
 // Switch between the cosmetics you own. Nothing owned, nothing shown.
-function Wardrobe({ b }: { b: Buddy }) {
+export function Wardrobe({ b }: { b: Buddy }) {
   const { me } = useMe();
   const mine = COSMETICS.filter((c) => b.owned?.includes(c.id));
   if (!me || mine.length === 0) return null;
