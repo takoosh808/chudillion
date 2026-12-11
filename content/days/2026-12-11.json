@@ -344,6 +344,505 @@
           "aliases": [
             "Oreo Zero Gravity"
           ]
+        },
+        {
+          "text": "Peppermint Bark",
+          "tier": 3
+        },
+        {
+          "text": "Peanut Butter Blossom",
+          "aliases": [
+            "Peanut Butter Blossom made with Hershey's Mini Kisses"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Brown Sugar Cookie Dough",
+          "tier": 3
+        },
+        {
+          "text": "Caramel Apple Cheesecake",
+          "tier": 3
+        },
+        {
+          "text": "Biscoff Cookie",
+          "aliases": [
+            "Biscoff"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Mexican-Style Hot Chocolate Made with Abuelita",
+          "aliases": [
+            "Mexican Hot Chocolate",
+            "Abuelita"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Strawberry Mango Mochi",
+          "aliases": [
+            "Mango Mochi"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Choco Frosted Donut",
+          "aliases": [
+            "Frosted Donut"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Strawberry Angel Food Cake",
+          "aliases": [
+            "Angel Food Cake"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Mocha Brownie Mudslide",
+          "aliases": [
+            "Mudslide"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Frosted Sugar Cookie",
+          "aliases": [
+            "Sugar Cookie"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Oreo Reese's",
+          "aliases": [
+            "Reese's Oreo"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Pumpkin Pie",
+          "tier": 3
+        },
+        {
+          "text": "Caramel Toffee Cookie",
+          "tier": 4
+        },
+        {
+          "text": "Reese's Caramel Craze",
+          "aliases": [
+            "Caramel Craze"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Superman Cake Batter Cookie Dough",
+          "aliases": [
+            "Superman"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Confetti Cake",
+          "tier": 3
+        },
+        {
+          "text": "Reese's Pieces Cookie Dough",
+          "tier": 4
+        },
+        {
+          "text": "Peppermint Hot Cocoa",
+          "tier": 3
+        },
+        {
+          "text": "Oreo Fudge Brownie",
+          "tier": 3
+        },
+        {
+          "text": "Caramel Java Chip",
+          "tier": 4
+        },
+        {
+          "text": "French Silk Pie",
+          "tier": 4
+        },
+        {
+          "text": "Ultimate Cookie",
+          "tier": 4
+        },
+        {
+          "text": "Peanut Butter Cookie Dough Party",
+          "tier": 4
+        },
+        {
+          "text": "Picnic Peach Cobbler",
+          "aliases": [
+            "Peach Cobbler"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Brownie Batter",
+          "tier": 3
+        },
+        {
+          "text": "Mint Brownie",
+          "tier": 3
+        },
+        {
+          "text": "Caramel Fudge Cheesecake",
+          "tier": 4
+        },
+        {
+          "text": "Candy Cane Chill",
+          "tier": 3
+        },
+        {
+          "text": "Reese's Peanut Butter Cup Pie",
+          "tier": 4
+        },
+        {
+          "text": "Oreo Hot Cocoa",
+          "tier": 3
+        },
+        {
+          "text": "Cake Batter Cookie Dough",
+          "tier": 4
+        },
+        {
+          "text": "Oreo Brookie",
+          "tier": 4
+        },
+        {
+          "text": "Peanut Butter Puppy Chow",
+          "aliases": [
+            "Puppy Chow"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Triple Truffle",
+          "tier": 4
+        },
+        {
+          "text": "Reese's Take 5",
+          "aliases": [
+            "Take 5"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Snickers Brownie",
+          "tier": 4
+        },
+        {
+          "text": "Cinnamon Roll Centers",
+          "aliases": [
+            "Cinnamon Roll"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Caramel Drumstick with Peanuts",
+          "tier": 4
+        },
+        {
+          "text": "Oreo Mocha Fudge",
+          "tier": 4
+        },
+        {
+          "text": "Sea Salt Toffee Fudge",
+          "tier": 4
+        },
+        {
+          "text": "Pecan Pie",
+          "tier": 4
+        },
+        {
+          "text": "Reese's Extreme",
+          "tier": 4
+        },
+        {
+          "text": "Nestle Toll House Chocolate Chip Cookie",
+          "aliases": [
+            "Toll House",
+            "Toll House Cookie"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Brownie Dough",
+          "tier": 4
+        },
+        {
+          "text": "Snickerdoodle Cookie Dough",
+          "aliases": [
+            "Snickerdoodle"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Caramel Apple Pie",
+          "tier": 4
+        },
+        {
+          "text": "Oreo Cheesecake",
+          "tier": 4
+        },
+        {
+          "text": "Double Fudge Cookie Dough",
+          "tier": 4
+        },
+        {
+          "text": "Heath Caramel Brownie",
+          "tier": 4
+        },
+        {
+          "text": "Harvest Berry Pie",
+          "tier": 5
+        },
+        {
+          "text": "Snickers Peanut Butter Pie",
+          "tier": 5
+        },
+        {
+          "text": "Reese's Peanut Butter Lovers",
+          "tier": 5
+        },
+        {
+          "text": "Reese's Chocolate Lovers",
+          "tier": 5
+        },
+        {
+          "text": "Dipped Strawberry with Ghirardelli",
+          "aliases": [
+            "Ghirardelli"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Reese's Outrageous",
+          "tier": 5
+        },
+        {
+          "text": "Oreo Firework",
+          "tier": 5
+        },
+        {
+          "text": "Jurassic Chomp with Peanut Butter",
+          "aliases": [
+            "Jurassic Chomp"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Peanut Butter Cookie Dough",
+          "tier": 4
+        },
+        {
+          "text": "Royal Reese's Brownie",
+          "tier": 5
+        },
+        {
+          "text": "Best Chocolate Cake",
+          "tier": 5
+        },
+        {
+          "text": "Frosted Fudge Brownie",
+          "tier": 5
+        },
+        {
+          "text": "Salted Caramel Blondie",
+          "tier": 5
+        },
+        {
+          "text": "Guardians Awesome Mix",
+          "aliases": [
+            "Awesome Mix"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Royal Ultimate Choco Brownie",
+          "tier": 4
+        },
+        {
+          "text": "M&M's Peanut Butter Monster Cookie",
+          "aliases": [
+            "Peanut Butter Monster Cookie"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Royal Oreo",
+          "tier": 5
+        },
+        {
+          "text": "Oreo S'mores",
+          "tier": 5
+        },
+        {
+          "text": "Rolo Minis",
+          "aliases": [
+            "Rolo"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Jurassic Smash",
+          "tier": 5
+        },
+        {
+          "text": "Birthday Cake Oreo",
+          "tier": 5
+        },
+        {
+          "text": "Apple Pie",
+          "tier": 5
+        },
+        {
+          "text": "Chips Ahoy",
+          "tier": 5
+        },
+        {
+          "text": "Strawberry Shortcake",
+          "tier": 5
+        },
+        {
+          "text": "Choco Covered Cheesecake",
+          "tier": 5
+        },
+        {
+          "text": "Tripleberry Brownie",
+          "tier": 5
+        },
+        {
+          "text": "Lemon Meringue Pie",
+          "tier": 5
+        },
+        {
+          "text": "Choco Peanut Butter Brownie",
+          "tier": 5
+        },
+        {
+          "text": "Choco Covered Pretzel",
+          "tier": 5
+        },
+        {
+          "text": "Choco Covered Strawberry",
+          "tier": 5
+        },
+        {
+          "text": "Chocolate Candy Shop",
+          "tier": 5
+        },
+        {
+          "text": "Choco Mint Brownie",
+          "tier": 5
+        },
+        {
+          "text": "M&M's Brownie",
+          "tier": 5
+        },
+        {
+          "text": "Turtle Brownie with Pecans",
+          "tier": 5
+        },
+        {
+          "text": "Caramel Delight Pie",
+          "tier": 5
+        },
+        {
+          "text": "Choco Cherry Love",
+          "tier": 5
+        },
+        {
+          "text": "Strawberry Cheesequake",
+          "tier": 5
+        },
+        {
+          "text": "Caramel Nut Roll",
+          "tier": 5
+        },
+        {
+          "text": "Ooey Gooey Caramel Brownie",
+          "tier": 5
+        },
+        {
+          "text": "Nutter Butter",
+          "tier": 5
+        },
+        {
+          "text": "Triple Chocoholic",
+          "tier": 5
+        },
+        {
+          "text": "German Chocolate Brownie with Pecans and Coconut",
+          "aliases": [
+            "German Chocolate Brownie"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Midnight Truffle",
+          "tier": 5
+        },
+        {
+          "text": "Nutty Banana",
+          "tier": 5
+        },
+        {
+          "text": "Reindeer Bites",
+          "tier": 5
+        },
+        {
+          "text": "Oreo Brownie Earthquake",
+          "tier": 5
+        },
+        {
+          "text": "Strawberry Golden Oreo",
+          "tier": 5
+        },
+        {
+          "text": "Buster Bar",
+          "tier": 5
+        },
+        {
+          "text": "Girl Scout Tagalongs Peanut Butter Patty",
+          "aliases": [
+            "Tagalongs",
+            "Girl Scout Tagalongs",
+            "Girl Scout Tagalongs Peanut Butter Patties"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Raspberry Truffle",
+          "tier": 5
+        },
+        {
+          "text": "Nerds",
+          "tier": 5
+        },
+        {
+          "text": "Pinata Party",
+          "aliases": [
+            "Piñata Party"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Hawaiian",
+          "tier": 5
+        },
+        {
+          "text": "Star Spangled",
+          "tier": 5
+        },
+        {
+          "text": "Summer Berry Cheesecake",
+          "tier": 5
         }
       ],
       "golden": "Wonder Woman Cookie Collision"
@@ -441,6 +940,28 @@
             "Frostyccino"
           ],
           "tier": 4
+        },
+        {
+          "text": "Classic Bacon, Egg & Cheese Sandwich",
+          "aliases": [
+            "Classic Bacon Egg and Cheese"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Sausage, Egg & Cheese Burrito",
+          "aliases": [
+            "Sausage Egg and Cheese Burrito"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Breakfast Bar",
+          "tier": 5
+        },
+        {
+          "text": "Frosty Cream Cold Brew",
+          "tier": 4
         }
       ],
       "golden": "Frosty-ccino"
@@ -523,6 +1044,29 @@
         },
         {
           "text": "Black Truffle Burger",
+          "tier": 3
+        },
+        {
+          "text": "Shackmeister",
+          "tier": 4
+        },
+        {
+          "text": "Big Shack",
+          "tier": 3
+        },
+        {
+          "text": "French Onion Soup Burger",
+          "aliases": [
+            "French Onion Burger"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Hot Chick'n",
+          "tier": 4
+        },
+        {
+          "text": "Double SmokeShack",
           "tier": 3
         }
       ],
@@ -700,6 +1244,18 @@
           "aliases": [
             "Club Chicken Sandwich"
           ]
+        },
+        {
+          "text": "Spicy Ch'King",
+          "tier": 3
+        },
+        {
+          "text": "Crispy Chicken Sandwich",
+          "tier": 2
+        },
+        {
+          "text": "BK Chicken Club",
+          "tier": 4
         }
       ],
       "golden": "Italian Original Chicken Sandwich"

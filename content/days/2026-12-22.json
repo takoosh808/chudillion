@@ -434,6 +434,21 @@
         {
           "text": "Chicken Rings",
           "tier": 4
+        },
+        {
+          "text": "Apple Bites",
+          "aliases": [
+            "Apple Slices"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Side Salad",
+          "tier": 3
+        },
+        {
+          "text": "Hash Browns",
+          "tier": 2
         }
       ],
       "golden": "Chicken Rings"

@@ -170,6 +170,18 @@
             "Oreo Mint"
           ],
           "tier": 4
+        },
+        {
+          "text": "Oreo White Chocolate",
+          "tier": 4
+        },
+        {
+          "text": "Peppermint Chocolate Chip",
+          "tier": 4
+        },
+        {
+          "text": "Cookies & Cream",
+          "tier": 2
         }
       ],
       "golden": "Oreo Red Velvet"
@@ -329,6 +341,51 @@
           "aliases": [
             "Unicorn Dreams Slush"
           ]
+        },
+        {
+          "text": "Blue Coconut",
+          "tier": 3
+        },
+        {
+          "text": "Peach",
+          "tier": 3
+        },
+        {
+          "text": "Mango",
+          "tier": 3
+        },
+        {
+          "text": "Strawberry Cream",
+          "aliases": [
+            "Strawberry Cream Slush"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Cherry Cream",
+          "aliases": [
+            "Cherry Cream Slush"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Blue Coconut Cream",
+          "aliases": [
+            "Blue Coconut Cream Slush"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Santa Slush Float",
+          "tier": 4
+        },
+        {
+          "text": "Lemonberry",
+          "tier": 4
+        },
+        {
+          "text": "Orange",
+          "tier": 3
         }
       ],
       "golden": "Cranberry"

@@ -152,6 +152,77 @@
           "aliases": [
             "Banana Split"
           ]
+        },
+        {
+          "text": "Mint Ogre-Load",
+          "aliases": [
+            "Shrek Swamp Sludge",
+            "Swamp Sludge",
+            "Shrek McFlurry"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Peanut M&M's",
+          "aliases": [
+            "Peanut M&M"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "Holiday Mint",
+          "tier": 4
+        },
+        {
+          "text": "Chocolatey Pretzel",
+          "aliases": [
+            "Chocolate Pretzel"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Oreo Fudge",
+          "tier": 4
+        },
+        {
+          "text": "Caramel Brownie",
+          "tier": 4
+        },
+        {
+          "text": "Red Velvet Oreo",
+          "tier": 4
+        },
+        {
+          "text": "Snickerdoodle",
+          "tier": 4
+        },
+        {
+          "text": "Strawberry Cheesecake",
+          "tier": 4
+        },
+        {
+          "text": "Oreo Cookies and Cream",
+          "tier": 1
+        },
+        {
+          "text": "Heath Bar",
+          "tier": 3
+        },
+        {
+          "text": "Kit Kat",
+          "tier": 3
+        },
+        {
+          "text": "Mini M&M's",
+          "tier": 2
+        },
+        {
+          "text": "Oreo Cookie",
+          "tier": 1
+        },
+        {
+          "text": "Reese's Peanut Butter Cup",
+          "tier": 3
         }
       ],
       "golden": "Stroopwafel"
@@ -241,6 +312,50 @@
         {
           "text": "Bacon Mushroom Melt",
           "tier": 4
+        },
+        {
+          "text": "Single",
+          "aliases": [
+            "Wendy's Single"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Double",
+          "aliases": [
+            "Wendy's Double"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Triple",
+          "aliases": [
+            "Wendy's Triple"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Double Baconator",
+          "tier": 2
+        },
+        {
+          "text": "Triple Baconator",
+          "tier": 3
+        },
+        {
+          "text": "Big Classic",
+          "tier": 3
+        },
+        {
+          "text": "Bacon Portabella Melt",
+          "tier": 4
+        },
+        {
+          "text": "Hot 'N Juicy",
+          "aliases": [
+            "Dave's Hot N Juicy"
+          ],
+          "tier": 3
         }
       ],
       "golden": "Bacon & Blue Burger"
@@ -356,6 +471,14 @@
         {
           "text": "French Toast Sticks",
           "tier": 2
+        },
+        {
+          "text": "Pancake Platter",
+          "tier": 4
+        },
+        {
+          "text": "Scrambled Egg Pocket",
+          "tier": 4
         }
       ],
       "golden": "Extreme Sausage Sandwich"

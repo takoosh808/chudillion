@@ -91,10 +91,12 @@ export async function POST(request: Request) {
   if (body.action === "guess" && run.phase === "prompt") {
     if (!typed.trim()) return json({ error: "empty" }, 400); // an empty guess shouldn't cost a second
     const prompt = content!.prompts[run.answered];
-    const hit = matchAnswer(typed, prompt.answers);
+    const hit = matchAnswer(typed, prompt.answers, true);
     const treat = hit && treatFor(hit.tier, hit.text === prompt.golden);
     event = { type: "guess", hit: hit && treat && { treat: treat.id, cal: treat.cal, golden: hit.text === prompt.golden, text: hit.text }, at: now };
     result = { matched: hit?.text ?? null };
+    // Rejected guesses are the content gaps (a real answer we never listed). The Vercel logs list them so they can be added.
+    if (!hit) console.log(`[miss] ${run.day} P${run.answered + 1} ${JSON.stringify(typed)}`);
   } else if (body.action === "trivia" && run.phase === "trivia") {
     const q = content!.checkouts[TRIVIA_AFTER.indexOf(run.answered)];
     event = { type: "trivia", pass: !!matchAnswer(typed, q.answers), at: now };

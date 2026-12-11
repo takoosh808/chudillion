@@ -353,6 +353,18 @@
         {
           "text": "Cinnamon Roll",
           "tier": 3
+        },
+        {
+          "text": "Loaded Breakfast Burrito",
+          "tier": 3
+        },
+        {
+          "text": "Big Country Breakfast",
+          "tier": 4
+        },
+        {
+          "text": "Sunrise Croissant",
+          "tier": 4
         }
       ],
       "golden": "Pork Chop 'N' Gravy Biscuit"

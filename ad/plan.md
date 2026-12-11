@@ -1,0 +1,1 @@
+2d 8-bit animation. overview of a blocky city, then zoom in to a non-specific fast-food restaurant where the main character is eating vigorously. the character is also live streaming their eating. suddenly they get pinged with a notification that someone has joined their stream, then another, and another, all denoted by a 

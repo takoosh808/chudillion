@@ -79,7 +79,9 @@ export function FeedBuddy({ day, ids, weightBefore }: { day: string; ids: string
   const { me } = useMe();
   const [sound] = useSound();
   const doneKey = `fl-fed-${day}`;
-  const [shown, setShown] = useState(() => !!localStorage.getItem(doneKey)); // the first show was already watched
+  // The page always opens on "Feed", even on a device that watched the first show (that only decides whether the Buddy grows).
+  const [watchedBefore] = useState(() => !!localStorage.getItem(doneKey));
+  const [shown, setShown] = useState(false); // has the show played during this visit
   const [playing, setPlaying] = useState(false);
   const [eating, setEating] = useState<number | null>(null);
   const [bite, setBite] = useState(0);
@@ -88,7 +90,7 @@ export function FeedBuddy({ day, ids, weightBefore }: { day: string; ids: string
   const b = me.buddy;
   const food = ids.map((id) => byId.get(id)).filter((m) => m !== undefined);
   const plan = eatPlan(food.map((m) => m.sprite));
-  const first = !shown && weightBefore !== undefined; // the first show also grows the Buddy
+  const first = !watchedBefore && !shown && weightBefore !== undefined; // only the first show ever grows the Buddy
   const weight = first ? weightBefore : b.weight;
   // Items on the desk: all of them before the show, the ones not yet reached during it, none once it is over.
   const onDesk = (i: number) => (playing ? eating === null || i > eating : !shown);

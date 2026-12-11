@@ -114,6 +114,22 @@
             "Southern Style Chicken"
           ],
           "tier": 5
+        },
+        {
+          "text": "Chicken McGrill",
+          "tier": 4
+        },
+        {
+          "text": "Premium Grilled Chicken Classic",
+          "tier": 4
+        },
+        {
+          "text": "Premium Crispy Chicken Classic",
+          "tier": 4
+        },
+        {
+          "text": "Premium Crispy Chicken Club",
+          "tier": 4
         }
       ],
       "golden": "Southern Style Chicken Sandwich"
@@ -375,6 +391,30 @@
           "aliases": [
             "Bacon Wrangler"
           ]
+        },
+        {
+          "text": "Monterey Melt",
+          "tier": 3
+        },
+        {
+          "text": "Mushroom Swiss Burger",
+          "tier": 3
+        },
+        {
+          "text": "Big Bacon Cheddar Cheeseburger",
+          "tier": 4
+        },
+        {
+          "text": "Southern Bacon Double",
+          "tier": 4
+        },
+        {
+          "text": "Justinburger",
+          "tier": 3
+        },
+        {
+          "text": "Whataburger with Cheese",
+          "tier": 2
         }
       ],
       "golden": "Green Chile Double"

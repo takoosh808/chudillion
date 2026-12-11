@@ -413,6 +413,30 @@
         {
           "text": "Satisfries",
           "tier": 4
+        },
+        {
+          "text": "Animal Style Fries",
+          "tier": 3
+        },
+        {
+          "text": "Truffle Fries",
+          "tier": 4
+        },
+        {
+          "text": "Sweet Potato Fries",
+          "tier": 3
+        },
+        {
+          "text": "Cheese Fries",
+          "tier": 3
+        },
+        {
+          "text": "Chili Cheese Fries",
+          "tier": 3
+        },
+        {
+          "text": "Loaded Fries",
+          "tier": 3
         }
       ],
       "golden": "Satisfries"

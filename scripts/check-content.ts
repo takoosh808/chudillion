@@ -1,5 +1,6 @@
 // npm run check:content: validates every day file, and warns when fewer than 7 upcoming days exist.
 import { readdirSync, readFileSync } from "node:fs";
+import { matchAnswer } from "../lib/match.ts";
 
 const dir = new URL("../content/days/", import.meta.url);
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -24,6 +25,11 @@ for (const f of files) {
       for (const form of [a.text, ...(a.aliases ?? [])].map(norm)) {
         if (seen.has(form)) fail(`prompt ${i + 1}: "${form}" appears twice`);
         seen.add(form);
+      }
+      // The forgiving matcher must never read one answer as a different one.
+      for (const form of [a.text, ...(a.aliases ?? [])]) {
+        const hit = matchAnswer(form, p.answers ?? [], true);
+        if (hit !== a) fail(`prompt ${i + 1}: "${form}" is read as "${hit?.text}" (too similar to another answer)`);
       }
     }
   });

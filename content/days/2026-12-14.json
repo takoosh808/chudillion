@@ -100,6 +100,54 @@
         {
           "text": "Maple Bourbon BBQ Whopper",
           "tier": 4
+        },
+        {
+          "text": "Double Whopper",
+          "tier": 1
+        },
+        {
+          "text": "Triple Whopper",
+          "tier": 2
+        },
+        {
+          "text": "Whopper with Cheese",
+          "tier": 1
+        },
+        {
+          "text": "Hamburger",
+          "tier": 1
+        },
+        {
+          "text": "Cheeseburger",
+          "tier": 1
+        },
+        {
+          "text": "Double Cheeseburger",
+          "tier": 2
+        },
+        {
+          "text": "Bacon Double Cheeseburger",
+          "tier": 3
+        },
+        {
+          "text": "Texas Double Whopper",
+          "tier": 3
+        },
+        {
+          "text": "Double Stacker",
+          "tier": 3
+        },
+        {
+          "text": "Triple Stacker",
+          "tier": 3
+        },
+        {
+          "text": "Quad Stacker",
+          "tier": 3
+        },
+        {
+          "text": "Big King XL",
+          "tier": 3
         }
       ],
       "golden": "Burger Bundles"
@@ -219,6 +267,37 @@
           "aliases": [
             "Apple Crumble"
           ]
+        },
+        {
+          "text": "Birthday Cake",
+          "tier": 4
+        },
+        {
+          "text": "Banana Frosty Swirl",
+          "aliases": [
+            "Banana Swirl"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Snickerdoodle Frosty Swirl",
+          "tier": 4
+        },
+        {
+          "text": "Frosty-ccino",
+          "tier": 4
+        },
+        {
+          "text": "Frosty Fusion",
+          "tier": 3
+        },
+        {
+          "text": "Frosty Swirl",
+          "tier": 3
+        },
+        {
+          "text": "Chocolate Peppermint",
+          "tier": 4
         }
       ],
       "golden": "Pineapple Under the Sea"
@@ -307,6 +386,230 @@
           "text": "Malt",
           "aliases": [
             "Malts"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "DQ Jet",
+          "aliases": [
+            "Jets"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Old-Fashioned Soda",
+          "aliases": [
+            "Old Fashioned Sodas"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Mr. Maltie",
+          "aliases": [
+            "Mr Maltie Ice Cream Pops"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Monkey Tails",
+          "tier": 5
+        },
+        {
+          "text": "Mr. Misty Kiss",
+          "tier": 5
+        },
+        {
+          "text": "Dillywich",
+          "tier": 5
+        },
+        {
+          "text": "Starkiss",
+          "tier": 5
+        },
+        {
+          "text": "DQ Chipper Sandwich",
+          "aliases": [
+            "Chipper Sandwich",
+            "Chipper"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "DQ Fudge Bar",
+          "aliases": [
+            "Fudge Bar"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Royal Fudge 'n' Cake",
+          "tier": 5
+        },
+        {
+          "text": "Treatzza Pizza",
+          "aliases": [
+            "Treatza Pizza"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "The Chocolate Rock",
+          "aliases": [
+            "Chocolate Rock"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "The Great Steakmelt",
+          "aliases": [
+            "Steakmelt"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Pecan Mudslide",
+          "tier": 5
+        },
+        {
+          "text": "Oreo Brownie Earthquake Sundae",
+          "aliases": [
+            "Oreo Brownie Earthquake"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "DQ Bakes",
+          "tier": 5
+        },
+        {
+          "text": "Loaded A1 Steakhouse Burger",
+          "aliases": [
+            "A1 Steakhouse Burger"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Butterscotch Dipped Cone",
+          "tier": 4
+        },
+        {
+          "text": "Wet Walnut Sundae",
+          "tier": 5
+        },
+        {
+          "text": "Mint Dilly Bar",
+          "tier": 4
+        },
+        {
+          "text": "Cherry Dipped Cone",
+          "tier": 4
+        },
+        {
+          "text": "Waffle Cone",
+          "tier": 3
+        },
+        {
+          "text": "S'mores Shake",
+          "tier": 4
+        },
+        {
+          "text": "BBQ Pulled Pork Sandwich",
+          "tier": 5
+        },
+        {
+          "text": "Buffalo Chicken Snack Melt",
+          "aliases": [
+            "Snack Melt"
+          ],
+          "tier": 5
+        },
+        {
+          "text": "Cherry Sundae",
+          "tier": 4
+        },
+        {
+          "text": "Banana Split",
+          "tier": 2
+        },
+        {
+          "text": "MooLatte",
+          "aliases": [
+            "Mocha MooLatte"
+          ],
+          "tier": 4
+        },
+        {
+          "text": "Flamethrower Burger",
+          "aliases": [
+            "Flamethrower"
+          ],
+          "tier": 3
+        },
+        {
+          "text": "DQ Sandwich",
+          "aliases": [
+            "Ice Cream Sandwich"
+          ],
+          "tier": 2
+        },
+        {
+          "text": "Cheeseburger",
+          "tier": 1
+        },
+        {
+          "text": "Hamburger",
+          "tier": 1
+        },
+        {
+          "text": "Chili Cheese Dog",
+          "tier": 3
+        },
+        {
+          "text": "Hot Dog",
+          "tier": 2
+        },
+        {
+          "text": "Onion Rings",
+          "tier": 1
+        },
+        {
+          "text": "French Fries",
+          "aliases": [
+            "Fries"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Chicken Sandwich",
+          "tier": 2
+        },
+        {
+          "text": "Cheese Curds",
+          "tier": 3
+        },
+        {
+          "text": "Cone",
+          "aliases": [
+            "Soft Serve Cone",
+            "Ice Cream Cone"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Shake",
+          "aliases": [
+            "Milkshake"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Float",
+          "tier": 2
+        },
+        {
+          "text": "Dairy Queen Original Burger",
+          "aliases": [
+            "Original Burger"
           ],
           "tier": 3
         }
@@ -400,6 +703,21 @@
         {
           "text": "Grilled Chicken Sandwich",
           "tier": 2
+        },
+        {
+          "text": "Pork Tenderloin Sandwich",
+          "tier": 3
+        },
+        {
+          "text": "ButterBurger Double",
+          "aliases": [
+            "Double ButterBurger"
+          ],
+          "tier": 1
+        },
+        {
+          "text": "Chicken Cordon Bleu Sandwich",
+          "tier": 4
         }
       ],
       "golden": "Beef Pot Roast Sandwich"
@@ -467,6 +785,22 @@
             "Jalapeno Crunch"
           ],
           "tier": 4
+        },
+        {
+          "text": "Single Steakburger",
+          "tier": 2
+        },
+        {
+          "text": "Double Steakburger",
+          "tier": 2
+        },
+        {
+          "text": "Mushroom 'n Swiss Steakburger",
+          "tier": 3
+        },
+        {
+          "text": "Bacon 'n Cheese Steakburger",
+          "tier": 3
         }
       ],
       "golden": "White Truffle Prime Steakburger"

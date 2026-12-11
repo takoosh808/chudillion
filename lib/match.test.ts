@@ -33,3 +33,48 @@ test("a trailing product word doesn't make a right answer wrong", () => {
   assert.equal(matchAnswer("Mint Oreo Blizzard", flavors)?.text, "Mint Oreo");
   assert.equal(matchAnswer("blizzard", flavors), null);
 });
+
+test("spacing, plurals, 'the' and word order don't make a right answer wrong", () => {
+  const a = [{ text: "Wendy's" }, { text: "Oreo Brownie Earthquake" }, { text: "The Fry Scoop" }, { text: "Choco Dipped Strawberry" }];
+  assert.equal(matchAnswer("wendys", a)?.text, "Wendy's");
+  assert.equal(matchAnswer("Oreo Brownie Earthquakes", a)?.text, "Oreo Brownie Earthquake");
+  assert.equal(matchAnswer("fry scoop", a)?.text, "The Fry Scoop");
+  assert.equal(matchAnswer("strawberry choco dipped", a)?.text, "Choco Dipped Strawberry");
+  assert.equal(matchAnswer("oreobrownieearthquake", a)?.text, "Oreo Brownie Earthquake");
+});
+
+test("a chain name in front of the item is ignored", () => {
+  const a = [{ text: "Oreo Brownie Earthquake" }, { text: "Baconator" }];
+  assert.equal(matchAnswer("DQ Oreo Brownie Earthquake Blizzard", a)?.text, "Oreo Brownie Earthquake");
+  assert.equal(matchAnswer("Wendy's Baconator", a)?.text, "Baconator");
+  assert.equal(matchAnswer("Dairy Queen", a), null);
+});
+
+test("long names forgive two typos, short ones stay strict", () => {
+  const a = [{ text: "Royal New York Cheesecake" }, { text: "Heath" }];
+  assert.equal(matchAnswer("royal new yark cheescake", a)?.text, "Royal New York Cheesecake");
+  assert.equal(matchAnswer("haeth", a), null);
+});
+
+test("partial names count in guesses only when they point at exactly one answer", () => {
+  const a = [{ text: "Wisconsin Cheese Curds" }, { text: "Original Chicken Sandwich" }, { text: "Spicy Chicken Sandwich" }, { text: "Mocha Brownie Mudslide" }, { text: "Oreo Mocha Fudge" }, { text: "Papua New Guinea" }, { text: "Equatorial Guinea" }];
+  assert.equal(matchAnswer("cheese curds", a, true)?.text, "Wisconsin Cheese Curds");
+  assert.equal(matchAnswer("mudslide", a, true)?.text, "Mocha Brownie Mudslide");
+  assert.equal(matchAnswer("cheese curds", a), null); // trivia stays strict
+  assert.equal(matchAnswer("chicken sandwich", a, true), null); // generic and ambiguous
+  assert.equal(matchAnswer("mocha", a, true), null); // two answers
+  assert.equal(matchAnswer("guinea", a, true), null); // two answers
+  assert.equal(matchAnswer("burger", [{ text: "Burger King" }], true), null); // generic word alone
+});
+
+test("a trailing 'sandwich' or 'burger' doesn't make a right answer wrong", () => {
+  const a = [{ text: "Royal Crispy Chicken" }, { text: "Whopper" }];
+  assert.equal(matchAnswer("Royal Crispy Chicken Sandwich", a)?.text, "Royal Crispy Chicken");
+  assert.equal(matchAnswer("whopper burger", a)?.text, "Whopper");
+});
+
+test("a filler word alone never counts as a partial match", () => {
+  const flavors = [{ text: "Enchanted Oreo", aliases: ["Enchanted Oreo Blizzard"] }, { text: "Mint Oreo" }];
+  assert.equal(matchAnswer("blizzard", flavors, true), null);
+  assert.equal(matchAnswer("dq", flavors, true), null);
+});
