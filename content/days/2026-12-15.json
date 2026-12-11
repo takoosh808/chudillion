@@ -401,20 +401,15 @@
           "tier": 3
         },
         {
-          "text": "Big Bacon Cheddar Cheeseburger",
-          "tier": 4
-        },
-        {
           "text": "Southern Bacon Double",
           "tier": 4
         },
         {
-          "text": "Justinburger",
+          "text": "Justaburger",
+          "aliases": [
+            "Just a Burger"
+          ],
           "tier": 3
-        },
-        {
-          "text": "Whataburger with Cheese",
-          "tier": 2
         }
       ],
       "golden": "Green Chile Double"

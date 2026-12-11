@@ -197,19 +197,7 @@
           "tier": 4
         },
         {
-          "text": "Strawberry Cheesecake",
-          "tier": 4
-        },
-        {
-          "text": "Oreo Cookies and Cream",
-          "tier": 1
-        },
-        {
           "text": "Heath Bar",
-          "tier": 3
-        },
-        {
-          "text": "Kit Kat",
           "tier": 3
         },
         {
@@ -314,27 +302,6 @@
           "tier": 4
         },
         {
-          "text": "Single",
-          "aliases": [
-            "Wendy's Single"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Double",
-          "aliases": [
-            "Wendy's Double"
-          ],
-          "tier": 1
-        },
-        {
-          "text": "Triple",
-          "aliases": [
-            "Wendy's Triple"
-          ],
-          "tier": 2
-        },
-        {
           "text": "Double Baconator",
           "tier": 2
         },
@@ -345,10 +312,6 @@
         {
           "text": "Big Classic",
           "tier": 3
-        },
-        {
-          "text": "Bacon Portabella Melt",
-          "tier": 4
         },
         {
           "text": "Hot 'N Juicy",
@@ -471,14 +434,6 @@
         {
           "text": "French Toast Sticks",
           "tier": 2
-        },
-        {
-          "text": "Pancake Platter",
-          "tier": 4
-        },
-        {
-          "text": "Scrambled Egg Pocket",
-          "tier": 4
         }
       ],
       "golden": "Extreme Sausage Sandwich"

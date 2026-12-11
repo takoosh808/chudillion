@@ -949,15 +949,13 @@
           "tier": 3
         },
         {
-          "text": "Sausage, Egg & Cheese Burrito",
+          "text": "Sausage & Egg Burrito",
           "aliases": [
-            "Sausage Egg and Cheese Burrito"
+            "Sausage, Egg & Cheese Burrito",
+            "Sausage Egg and Cheese Burrito",
+            "Sausage Burrito"
           ],
           "tier": 3
-        },
-        {
-          "text": "Breakfast Bar",
-          "tier": 5
         },
         {
           "text": "Frosty Cream Cold Brew",
@@ -1059,10 +1057,6 @@
           "aliases": [
             "French Onion Burger"
           ],
-          "tier": 4
-        },
-        {
-          "text": "Hot Chick'n",
           "tier": 4
         },
         {
@@ -1254,7 +1248,11 @@
           "tier": 2
         },
         {
-          "text": "BK Chicken Club",
+          "text": "Original Chicken Club Sandwich",
+          "aliases": [
+            "Original Chicken Club",
+            "Chicken Club"
+          ],
           "tier": 4
         }
       ],

@@ -420,6 +420,10 @@
         },
         {
           "text": "Truffle Fries",
+          "aliases": [
+            "Black Truffle Fries",
+            "White Truffle Fries"
+          ],
           "tier": 4
         },
         {

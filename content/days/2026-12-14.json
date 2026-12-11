@@ -280,10 +280,6 @@
           "tier": 4
         },
         {
-          "text": "Snickerdoodle Frosty Swirl",
-          "tier": 4
-        },
-        {
           "text": "Frosty-ccino",
           "tier": 4
         },
@@ -294,10 +290,6 @@
         {
           "text": "Frosty Swirl",
           "tier": 3
-        },
-        {
-          "text": "Chocolate Peppermint",
-          "tier": 4
         }
       ],
       "golden": "Pineapple Under the Sea"
@@ -605,13 +597,6 @@
         {
           "text": "Float",
           "tier": 2
-        },
-        {
-          "text": "Dairy Queen Original Burger",
-          "aliases": [
-            "Original Burger"
-          ],
-          "tier": 3
         }
       ],
       "golden": "The Dude"
@@ -714,10 +699,6 @@
             "Double ButterBurger"
           ],
           "tier": 1
-        },
-        {
-          "text": "Chicken Cordon Bleu Sandwich",
-          "tier": 4
         }
       ],
       "golden": "Beef Pot Roast Sandwich"
@@ -793,10 +774,6 @@
         {
           "text": "Double Steakburger",
           "tier": 2
-        },
-        {
-          "text": "Mushroom 'n Swiss Steakburger",
-          "tier": 3
         },
         {
           "text": "Bacon 'n Cheese Steakburger",

@@ -153,7 +153,8 @@
           "text": "Oreo Cookies 'n Cream",
           "aliases": [
             "Oreo",
-            "Cookies and Cream"
+            "Cookies and Cream",
+            "Cookies & Cream"
           ],
           "tier": 2
         },
@@ -178,10 +179,6 @@
         {
           "text": "Peppermint Chocolate Chip",
           "tier": 4
-        },
-        {
-          "text": "Cookies & Cream",
-          "tier": 2
         }
       ],
       "golden": "Oreo Red Velvet"
@@ -382,10 +379,6 @@
         {
           "text": "Lemonberry",
           "tier": 4
-        },
-        {
-          "text": "Orange",
-          "tier": 3
         }
       ],
       "golden": "Cranberry"
