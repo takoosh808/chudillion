@@ -459,8 +459,17 @@ svg { image-rendering: pixelated; flex-shrink: 0; }
 }
 .mb-food { position: absolute; left: 12px; right: 12px; top: 106px; z-index: 3; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; min-height: 32px; }
 .mb-food span.gone { visibility: hidden; }
-.mb-bite { position: absolute; left: 50%; top: 118px; margin-left: -16px; z-index: 4; animation: mb-bite .45s steps(5) forwards; }
-@keyframes mb-bite { to { top: 84px; transform: scale(.35); opacity: 0; } }
+.mb-bite { position: absolute; left: 50%; top: 118px; margin-left: -16px; z-index: 4; animation-timing-function: steps(1); animation-fill-mode: forwards; }
+.mb-bite.big { animation-name: mb-big; }
+.mb-bite.quick { animation-name: mb-quick; }
+.mb-bite.sip { animation-name: mb-sip; }
+.mb-bite.lick { animation-name: mb-lick; }
+.mb-caption { position: absolute; left: 0; right: 0; top: 34px; z-index: 3; text-align: center; color: var(--yellow); font-family: var(--font-display), monospace; font-size: 11px; text-shadow: 2px 2px 0 var(--ink); animation: pop-in .2s steps(2); }
+/* Every style carries the food up to the mouth (top 84px) and then makes it smaller, one chunky step at a time. */
+@keyframes mb-big { 0% { top: 118px; } 14% { top: 84px; } 30% { transform: scale(.8); } 52% { transform: scale(.55); } 74% { transform: scale(.3); } 96%, 100% { transform: scale(0); } }
+@keyframes mb-quick { 0% { top: 118px; } 12% { top: 84px; transform: translateX(-4px); } 28% { transform: translateX(4px) scale(.8); } 44% { transform: translateX(-4px) scale(.6); } 60% { transform: translateX(4px) scale(.4); } 76%, 100% { transform: scale(0); } }
+@keyframes mb-sip { 0% { top: 118px; } 14% { top: 90px; transform: rotate(-35deg); } 36% { transform: rotate(-50deg) scale(.85); } 58% { transform: rotate(-35deg) scale(.6); } 80% { transform: rotate(-50deg) scale(.35); } 96%, 100% { transform: scale(0); } }
+@keyframes mb-lick { 0% { top: 118px; } 14% { top: 86px; transform: rotate(-12deg); } 34% { transform: rotate(12deg) scale(.85); } 54% { transform: rotate(-12deg) scale(.6); } 74% { transform: rotate(12deg) scale(.35); } 94%, 100% { transform: scale(0); } }
 
 .shop-buddy { display: grid; place-items: center; background: linear-gradient(#3a2a5a 0 76%, #281c40 76%); padding: 16px 0; }
 .shop-nav { color: var(--ink); }

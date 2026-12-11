@@ -4,6 +4,7 @@ import { titleFor, type Buddy } from "@/lib/buddy";
 import { COSMETICS } from "@/lib/cosmetics";
 import { byId } from "@/lib/menu";
 import { PAL, SIZE, drawBuddy, type Cell, type Outfit } from "@/lib/buddy-art";
+import { eatPlan } from "@/lib/eating";
 import { Counter } from "../play/fx";
 import { beep, useSound } from "../play/sound";
 import { Sprite } from "./Sprite";
@@ -72,34 +73,52 @@ export function Wardrobe({ b }: { b: Buddy }) {
 }
 
 // End of the Run: the Buddy was already fed on the server when the order was placed (that is what makes it count once).
-// This is the show: it starts at the old weight and eats its way up to the real one.
+// This is the show, and it only ever starts from the Feed button: the Buddy starts at the old weight and eats its way
+// up to the real one. Each item is eaten its own way (see lib/eating.ts), so what you bought changes what you watch.
 export function FeedBuddy({ day, ids, weightBefore }: { day: string; ids: string[]; weightBefore?: number }) {
   const { me } = useMe();
   const [sound] = useSound();
   const doneKey = `fl-fed-${day}`;
-  const [shown, setShown] = useState(() => !!localStorage.getItem(doneKey)); // the show was already watched
+  const [shown, setShown] = useState(() => !!localStorage.getItem(doneKey)); // the first show was already watched
+  const [playing, setPlaying] = useState(false);
   const [eating, setEating] = useState<number | null>(null);
+  const [bite, setBite] = useState(0);
   const [levelUp, setLevelUp] = useState("");
   if (!me) return null;
   const b = me.buddy;
   const food = ids.map((id) => byId.get(id)).filter((m) => m !== undefined);
-  const skip = shown || weightBefore === undefined;
-  const weight = skip ? b.weight : weightBefore;
-  // Items still on the desk: all of them before the show, none after, and the ones not yet reached during it.
-  const onDesk = (i: number) => (skip ? false : eating === null ? true : i > eating);
-  const bites = skip ? food.length : eating === null ? 0 : eating + 1;
+  const plan = eatPlan(food.map((m) => m.sprite));
+  const first = !shown && weightBefore !== undefined; // the first show also grows the Buddy
+  const weight = first ? weightBefore : b.weight;
+  // Items on the desk: all of them before the show, the ones not yet reached during it, none once it is over.
+  const onDesk = (i: number) => (playing ? eating === null || i > eating : !shown);
+  const bites = playing ? (eating === null ? 0 : eating + 1) : shown ? food.length : 0;
   const viewers = 24 + bites * 37;
+  const now = eating !== null ? plan[eating] : null;
 
   const start = () => {
-    const step = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 450;
-    food.forEach((_, i) => setTimeout(() => { setEating(i); if (sound) beep("chomp"); }, i * step));
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const grow = first;
+    setPlaying(true);
+    setBite(0);
+    let t = 0;
+    plan.forEach((p, i) => {
+      const ms = reduced ? 0 : p.ms;
+      setTimeout(() => setEating(i), t);
+      for (let k = 0; k < p.bites; k++) {
+        setTimeout(() => { setBite((n) => n + 1); if (sound) beep(p.kind === "sip" ? "slurp" : "chomp"); }, t + (ms * (k + 0.5)) / p.bites);
+      }
+      t += ms;
+    });
     setTimeout(() => {
       setEating(null);
+      setPlaying(false);
       setShown(true);
       localStorage.setItem(doneKey, "1");
-      const now = titleFor(b.weight).name;
-      if (now !== titleFor(weightBefore!).name) { setLevelUp(now); if (sound) beep("golden"); }
-    }, food.length * step + 200);
+      const was = titleFor(weightBefore ?? b.weight).name;
+      const nowName = titleFor(b.weight).name;
+      if (grow && nowName !== was) { setLevelUp(nowName); if (sound) beep("golden"); }
+    }, t + 200);
   };
 
   return (
@@ -110,24 +129,25 @@ export function FeedBuddy({ day, ids, weightBefore }: { day: string; ids: string
         <div className="mukbang" aria-hidden>
           <span className="mb-live">LIVE</span>
           <span className="mb-viewers">{viewers} watching</span>
-          <div className={`buddy mb-buddy${eating !== null ? " munch" : ""}${levelUp ? " grew" : ""}`} key={levelUp}>
-            <BuddySprite weight={weight} chomp={eating !== null && eating % 2 === 0} outfit={b} />
+          {now && eating !== null && food[eating] && <span className="mb-caption" key={`cap-${eating}`}>{now.verb}! {food[eating].name}</span>}
+          <div className={`buddy mb-buddy${playing ? " munch" : ""}${levelUp ? " grew" : ""}`} key={levelUp}>
+            <BuddySprite weight={weight} chomp={playing && eating !== null && bite % 2 === 1} outfit={b} />
           </div>
           <div className="mb-desk" />
           <div className="mb-food">
             {food.map((m, i) => <span key={i} className={onDesk(i) ? undefined : "gone"}><Sprite name={m.sprite} size={28} /></span>)}
           </div>
-          {eating !== null && food[eating] && <span className="mb-bite" key={eating}><Sprite name={food[eating].sprite} size={32} /></span>}
+          {now && eating !== null && food[eating] && (
+            <span className={`mb-bite ${now.kind}`} key={`bite-${eating}`} style={{ animationDuration: `${now.ms}ms` }}><Sprite name={food[eating].sprite} size={32} /></span>
+          )}
         </div>
         {levelUp && <p className="fx-stamp gold feed-level" role="status">{levelUp}!</p>}
       </div>
-      <p className="sr-only" role="status">{eating !== null ? `Eating ${food[eating]?.name}` : skip ? "All eaten." : ""}</p>
-      {!skip && eating === null && (
-        <button className="btn big" onClick={start}>
-          {food.length ? `Feed ${food.length} item${food.length > 1 ? "s" : ""} (${food.reduce((a, m) => a + m.cal, 0)} cal)` : "Give a cup of water"}
-        </button>
-      )}
-      {skip && eating === null && <p className="hint">Fed for today. Come back tomorrow with a new order.</p>}
+      <p className="sr-only" role="status">{now && eating !== null ? `${now.verb}! ${food[eating]?.name}` : ""}</p>
+      <button className="btn big" onClick={start} disabled={playing}>
+        {playing ? "Eating…" : shown ? "Feed again" : food.length ? `Feed ${food.length} item${food.length > 1 ? "s" : ""} (${food.reduce((a, m) => a + m.cal, 0)} cal)` : "Give a cup of water"}
+      </button>
+      {shown && !playing && <p className="hint">Fed for today. Come back tomorrow with a new order.</p>}
       <Scale weight={weight} />
       <Wardrobe b={b} />
     </section>

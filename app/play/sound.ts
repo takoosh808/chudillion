@@ -28,6 +28,7 @@ const SFX = {
   drop: [[392, 330, 262, 196], 0.1, "triangle"],
   coin: [[988, 1319], 0.05, "square"],
   chomp: [[220, 165], 0.05, "square"],
+  slurp: [[500, 700, 900, 700, 500], 0.05, "triangle"],
 } as const;
 
 export type Sfx = keyof typeof SFX;
