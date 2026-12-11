@@ -4,6 +4,7 @@ import { DayNumber } from "./components/DayNumber";
 import { SoundToggle } from "./components/SoundToggle";
 import { BuddyCard } from "./components/Buddy";
 import { AccountBar } from "./components/AccountBar";
+import { DevTools } from "./components/DevTools";
 
 // Static page: served from the CDN, works even if every function is down.
 export default function Home() {
@@ -13,7 +14,7 @@ export default function Home() {
         <div className="sprites" aria-hidden>
           <Sprite name="fries" /> <Sprite name="bigburger" size={72} /> <Sprite name="drink" />
         </div>
-        <h1 id="title">FLIPILLION</h1>
+        <h1 id="title">CHUDILLION</h1>
         <p className="order-no"><DayNumber /></p>
         <ol className="rules">
           <li><span className="price">1</span><span>Seven chud trivia questions, 25 seconds each. Wrong guesses cost a second.</span></li>
@@ -24,6 +25,7 @@ export default function Home() {
       </section>
       <AccountBar />
       <BuddyCard />
+      <DevTools />
       <div className="title-actions">
         <Link className="btn big press-start" href="/play">▶ Press start</Link>
         <div className="link-row">

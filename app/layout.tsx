@@ -6,7 +6,7 @@ const display = Press_Start_2P({ variable: "--font-display", weight: "400", subs
 const body = VT323({ variable: "--font-body", weight: "400", subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Flipillion: daily chud trivia",
+  title: "Chudillion: daily chud trivia",
   description: "Seven chud trivia questions a day. Rare answers feed your Buddy bigger treats. Trivia pays cash.",
 };
 

@@ -5,7 +5,8 @@ import { setBuddy } from "@/lib/players";
 
 const json = (body: unknown, status = 200) => Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 
-// POST /api/buddy { hat?: id | null, shirt?: id | null }: change what the Buddy wears. Only owned items; null takes it off.
+// POST /api/buddy { hat?, shirt?, weight? }: change what the Buddy wears (owned items only; null takes it off).
+// `weight` is the dev control and only works for testers (TEST_CASH_USERS).
 export async function POST(request: Request) {
   const unsafe = rejectUnsafe(request);
   if (unsafe) return unsafe;
@@ -15,6 +16,11 @@ export async function POST(request: Request) {
   if (!body) return json({ error: "bad_request" }, 400);
 
   const buddy = { ...p.buddy };
+  if ("weight" in body) {
+    if (!p.tester) return json({ error: "forbidden" }, 403);
+    if (!Number.isInteger(body.weight) || body.weight < 1 || body.weight > 99_999) return json({ error: "bad_weight" }, 400);
+    buddy.weight = body.weight;
+  }
   for (const kind of ["hat", "shirt"] as const) {
     if (!(kind in body)) continue;
     const id = body[kind];

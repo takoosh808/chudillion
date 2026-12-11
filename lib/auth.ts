@@ -17,9 +17,11 @@ export async function logOut() {
   (await cookies()).delete(COOKIE);
 }
 
-// TESTING ONLY: usernames in TEST_CASH_USERS (comma-separated, set in the environment) see a huge wallet so every rank can be tried.
+// TESTING ONLY: usernames in TEST_CASH_USERS (comma-separated, set in the environment) are testers: they see a huge wallet and
+// get the dev weight control, so every rank can be tried.
 // The pretend cash is never saved: `savedCash` is what's really in the account. Unset the variable to switch this off.
 const TEST_CASH = 99_999;
+export const isTester = (username: string) => testers().includes(username.toLowerCase());
 const testers = () => (process.env.TEST_CASH_USERS ?? "").toLowerCase().split(",").map((n) => n.trim()).filter(Boolean);
 
 export type SignedIn = Player & { tester: boolean; savedCash: number };
@@ -30,6 +32,6 @@ export async function currentPlayer(): Promise<SignedIn | null> {
   if (!t?.id || !t.exp || t.exp < Date.now()) return null;
   const p = await getPlayer(t.id);
   if (!p) return null;
-  const tester = testers().includes(p.username.toLowerCase());
+  const tester = isTester(p.username);
   return { ...p, cash: tester ? TEST_CASH : p.cash, savedCash: p.cash, tester };
 }

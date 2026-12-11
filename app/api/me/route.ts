@@ -4,5 +4,5 @@ import { currentPlayer } from "@/lib/auth";
 export async function GET() {
   const p = await currentPlayer();
   const headers = { "Cache-Control": "no-store" };
-  return p ? Response.json({ username: p.username, cash: p.cash, buddy: p.buddy }, { headers }) : Response.json({ error: "login" }, { status: 401, headers });
+  return p ? Response.json({ username: p.username, cash: p.cash, buddy: p.buddy, tester: p.tester }, { headers }) : Response.json({ error: "login" }, { status: 401, headers });
 }

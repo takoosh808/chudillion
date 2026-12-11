@@ -11,6 +11,9 @@ const TITLES: [number, string][] = [
   [290, "Hefty"], [380, "Big Boned"], [440, "Chud"], [500, "Mega Unit"], [650, "Absolute Unit"],
 ];
 
+// Every rank and the weight it starts at (Skeleton starts at the starting weight), for the dev weight control.
+export const RANKS = TITLES.map(([from, name]) => ({ name, from: Math.max(from, START_WEIGHT) }));
+
 export function titleFor(weight: number) {
   let stage = 0;
   while (stage + 1 < TITLES.length && weight >= TITLES[stage + 1][0]) stage++;

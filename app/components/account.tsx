@@ -4,7 +4,7 @@ import type { Buddy } from "@/lib/buddy";
 
 // Who is signed in, shared by every screen. The server is the source of truth for the wallet and Buddy;
 // this is just a cache of GET /api/me that screens update when a response hands them something newer.
-export type Me = { username: string; cash: number; buddy: Buddy };
+export type Me = { username: string; cash: number; buddy: Buddy; tester?: boolean };
 type State = { me: Me | null; ready: boolean };
 
 const WAITING: State = { me: null, ready: false };

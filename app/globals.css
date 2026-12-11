@@ -408,8 +408,6 @@ svg { image-rendering: pixelated; flex-shrink: 0; }
 @keyframes idle { 50% { transform: translateY(-3px); } }
 @keyframes munch { 50% { transform: scale(1.08, .94); } }
 @keyframes grew { 0% { transform: scale(.8); } 50% { transform: scale(1.25); } 100% { transform: scale(1); } }
-.feed-bite { position: absolute; left: 10%; top: 40%; animation: bite .45s steps(5) forwards; }
-@keyframes bite { to { left: 44%; top: 18%; transform: scale(.4); opacity: 0; } }
 .feed-level { position: absolute; top: 0; }
 .scale { text-align: left; margin-top: 12px; }
 .scale p { display: flex; justify-content: space-between; gap: 8px; margin: 0; }
@@ -420,7 +418,7 @@ svg { image-rendering: pixelated; flex-shrink: 0; }
 .scale-bar span { height: 10px; background: #3a3a3a; }
 .scale-bar span.on { background: #F8B800; }
 .scale-next { font-size: 16px; opacity: .8; }
-@media (prefers-reduced-motion: reduce) { .feed .buddy, .feed-bite { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .feed .buddy, .mb-bite, .mb-live { animation: none; } }
 
 /* ---------- Shop and wardrobe ---------- */
 .menu-item[aria-pressed="true"] { background: var(--yellow); }
@@ -441,3 +439,25 @@ svg { image-rendering: pixelated; flex-shrink: 0; }
 /* ---------- Account ---------- */
 .account-bar { display: flex; justify-content: center; align-items: center; gap: 16px; flex-wrap: wrap; color: var(--white); text-align: center; }
 .link-btn { appearance: none; background: none; border: 0; padding: 8px; min-height: 44px; font: inherit; color: var(--yellow); text-decoration: underline; cursor: pointer; }
+
+/* ---------- Mukbang: the feeding show ---------- */
+.feed-stage { min-height: 0; }
+.mukbang {
+  position: relative; width: 100%; max-width: 360px; height: 232px; overflow: hidden; margin: 0 auto;
+  /* back wall with a floor line, all flat colour blocks */
+  background: linear-gradient(#3a2a5a 0 76%, #281c40 76%);
+  box-shadow: -4px 0 0 0 var(--ink), 4px 0 0 0 var(--ink), 0 -4px 0 0 var(--ink), 0 4px 0 0 var(--ink);
+}
+.mb-live { position: absolute; left: 8px; top: 8px; z-index: 3; padding: 2px 6px; background: var(--red); color: var(--white); font-family: var(--font-display), monospace; font-size: 10px; animation: blink 1s steps(1) infinite; }
+.mb-viewers { position: absolute; right: 8px; top: 8px; z-index: 3; color: var(--white); font-size: 18px; }
+.mb-buddy { position: absolute; left: 50%; top: 22px; margin-left: -64px; z-index: 1; }
+/* The desk hides the Buddy from the belly down, so it looks seated. */
+.mb-desk {
+  position: absolute; left: 0; right: 0; top: 130px; bottom: 0; z-index: 2;
+  background: linear-gradient(#d29a5c 0 14px, #8b5a2b 14px);
+  border-top: 4px solid var(--ink);
+}
+.mb-food { position: absolute; left: 12px; right: 12px; top: 106px; z-index: 3; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; min-height: 32px; }
+.mb-food span.gone { visibility: hidden; }
+.mb-bite { position: absolute; left: 50%; top: 118px; margin-left: -16px; z-index: 4; animation: mb-bite .45s steps(5) forwards; }
+@keyframes mb-bite { to { top: 84px; transform: scale(.35); opacity: 0; } }

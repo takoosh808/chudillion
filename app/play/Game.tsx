@@ -343,7 +343,7 @@ function Done({ day, lines, bank, placed }: { day: string; lines: Line[]; bank: 
 function shareText(day: string, lines: Line[], bank: number) {
   const marks = markText(lines.map((l) => (l.kind === "trivia" ? (l.pass ? "$" : "x") : calMark(l.cal, l.golden))));
   const cal = lines.reduce((sum, l) => sum + (l.kind === "prompt" ? l.cal : 0), 0);
-  return `Flipillion #${dayNumber(day)}\n${marks}\n${cal} cal of treats, $${bank} earned\n${location.origin}`;
+  return `Chudillion #${dayNumber(day)}\n${marks}\n${cal} cal of treats, $${bank} earned\n${location.origin}`;
 }
 
 function Notice({ title, children }: { title: string; children: React.ReactNode }) {

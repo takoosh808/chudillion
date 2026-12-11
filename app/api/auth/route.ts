@@ -1,10 +1,10 @@
 import { LOCK_MS, MAX_FAILS, PASSWORD_RULE, USERNAME_RULE, cleanUsername, hashPassword, validPassword, verifyPassword } from "@/lib/auth-core";
-import { logIn, logOut } from "@/lib/auth";
+import { isTester, logIn, logOut } from "@/lib/auth";
 import { rejectUnsafe } from "@/lib/guard";
 import { createPlayer, findByUsername, publicPlayer, setFails } from "@/lib/players";
 
 const json = (body: unknown, status = 200) => Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
-const me = (p: { username: string; cash: number; buddy: unknown }) => ({ username: p.username, cash: p.cash, buddy: p.buddy });
+const me = (p: { username: string; cash: number; buddy: unknown }) => ({ username: p.username, cash: p.cash, buddy: p.buddy, tester: isTester(p.username) });
 
 // POST /api/auth { action: "signup" | "login" | "logout", username, password }
 export async function POST(request: Request) {

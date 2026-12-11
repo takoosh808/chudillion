@@ -85,6 +85,10 @@ export function FeedBuddy({ day, ids, weightBefore }: { day: string; ids: string
   const food = ids.map((id) => byId.get(id)).filter((m) => m !== undefined);
   const skip = shown || weightBefore === undefined;
   const weight = skip ? b.weight : weightBefore;
+  // Items still on the desk: all of them before the show, none after, and the ones not yet reached during it.
+  const onDesk = (i: number) => (skip ? false : eating === null ? true : i > eating);
+  const bites = skip ? food.length : eating === null ? 0 : eating + 1;
+  const viewers = 24 + bites * 37;
 
   const start = () => {
     const step = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 450;
@@ -102,14 +106,22 @@ export function FeedBuddy({ day, ids, weightBefore }: { day: string; ids: string
     <section className="panel feed screen-in" aria-label="Feed your Buddy">
       <h2 className="display">Feed your Buddy</h2>
       <div className="feed-stage">
-        <div className={`buddy${eating !== null ? " munch" : ""}${levelUp ? " grew" : ""}`} key={levelUp}>
-          <BuddySprite weight={weight} chomp={eating !== null && eating % 2 === 0} outfit={b} />
+        {/* A mukbang: the Buddy at a desk, food laid out in front, working through it while "viewers" pile in. */}
+        <div className="mukbang" aria-hidden>
+          <span className="mb-live">LIVE</span>
+          <span className="mb-viewers">{viewers} watching</span>
+          <div className={`buddy mb-buddy${eating !== null ? " munch" : ""}${levelUp ? " grew" : ""}`} key={levelUp}>
+            <BuddySprite weight={weight} chomp={eating !== null && eating % 2 === 0} outfit={b} />
+          </div>
+          <div className="mb-desk" />
+          <div className="mb-food">
+            {food.map((m, i) => <span key={i} className={onDesk(i) ? undefined : "gone"}><Sprite name={m.sprite} size={28} /></span>)}
+          </div>
+          {eating !== null && food[eating] && <span className="mb-bite" key={eating}><Sprite name={food[eating].sprite} size={32} /></span>}
         </div>
-        {eating !== null && food[eating] && (
-          <span className="feed-bite" key={eating} aria-hidden><Sprite name={food[eating].sprite} size={40} /></span>
-        )}
         {levelUp && <p className="fx-stamp gold feed-level" role="status">{levelUp}!</p>}
       </div>
+      <p className="sr-only" role="status">{eating !== null ? `Eating ${food[eating]?.name}` : skip ? "All eaten." : ""}</p>
       {!skip && eating === null && (
         <button className="btn big" onClick={start}>
           {food.length ? `Feed ${food.length} item${food.length > 1 ? "s" : ""} (${food.reduce((a, m) => a + m.cal, 0)} cal)` : "Give a cup of water"}

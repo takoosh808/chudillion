@@ -14,7 +14,7 @@ export function Receipt({ day, lines, placed, printing }: {
   const delay = (i: number) => (printing ? { animationDelay: `${i * 120}ms` } : undefined);
   return (
     <section className={`receipt${printing ? " printing" : ""}`} aria-label="Your receipt">
-      <h2>FLIPILLION #{dayNumber(day)}</h2>
+      <h2>CHUDILLION #{dayNumber(day)}</h2>
       {lines.length === 0 && <p className="hint">Your answers print here.</p>}
       <ol>
         {lines.map((l, i) => {
