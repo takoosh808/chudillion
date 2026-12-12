@@ -17,7 +17,7 @@ export function AccountBar() {
   return (
     <>
       <p className="account-bar">
-        <span>Guest: ${me.cash}, saved in this browser only</span>
+        <span>{me.username}: ${me.cash}, saved in this browser only</span>
         <button className="link-btn" onClick={() => setOpen(!open)} aria-expanded={open}>{open ? "Not now" : "Sign in to save"}</button>
       </p>
       {open && <AuthForm />}

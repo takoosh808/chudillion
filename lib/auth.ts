@@ -32,7 +32,7 @@ const GUEST_MAX_AGE_S = 60 * 60 * 24 * 400; // the longest browsers allow
 
 export async function readGuest(): Promise<Player | null> {
   const g = unseal((await cookies()).get(GUEST)?.value) as (Omit<Player, "username"> & { g?: 1 }) | null;
-  return g?.g === 1 ? { id: g.id, username: `Guest${g.id.slice(0, 4)}`, cash: g.cash, buddy: g.buddy, lastDay: g.lastDay } : null;
+  return g?.g === 1 ? { id: g.id, username: `Guest #${String(parseInt(g.id.slice(0, 4), 16) % 10_000).padStart(4, "0")}`, cash: g.cash, buddy: g.buddy, lastDay: g.lastDay } : null;
 }
 
 export async function saveGuest({ id, cash, buddy, lastDay }: Omit<Player, "username">) {

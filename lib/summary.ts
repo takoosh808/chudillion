@@ -41,3 +41,7 @@ export function percentBeaten(score: number, { below, players }: { below: number
   const others = players - (ranked ? 1 : 0);
   return Math.min(100, Math.floor(others < MIN_PLAYERS ? (100 * score) / MAX_SCORE : (100 * below) / others));
 }
+
+// The colour of an answer's pop-up, by the calories it earned. Each bracket includes its lower number.
+export const rarityOf = (cal: number) =>
+  cal >= 200 ? "gold" : cal >= 150 ? "epic" : cal >= 120 ? "rare" : cal >= 80 ? "uncommon" : "common";

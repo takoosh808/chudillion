@@ -237,10 +237,13 @@ svg { image-rendering: pixelated; flex-shrink: 0; }
   border-radius: 0;
   caret-color: var(--red);
 }
-.answer-row input:read-only { background: #e8e8e8; }
 
 .verdict { font-size: 26px; animation: pop-in .3s steps(3); }
-.verdict.good { color: #006800; }
+.verdict.good, .verdict.uncommon { color: #006800; }
+.verdict.common { color: #5c5c5c; }
+.verdict.rare { color: #c01800; }
+.verdict.epic { color: #6a1b9a; }
+.verdict.gold { color: var(--mustard); }
 .verdict.bad { color: var(--ketchup); }
 
 /* ---------- Round intro ---------- */
@@ -274,7 +277,10 @@ svg { image-rendering: pixelated; flex-shrink: 0; }
   white-space: nowrap;
   animation: stamp 1.1s steps(1) both;
 }
-.fx-stamp.good { color: #006800; box-shadow: 6px 6px 0 var(--green); }
+.fx-stamp.good, .fx-stamp.uncommon { color: #006800; box-shadow: 6px 6px 0 var(--green); }
+.fx-stamp.common { color: #5c5c5c; box-shadow: 6px 6px 0 #8c8c8c; }
+.fx-stamp.rare { color: #c01800; box-shadow: 6px 6px 0 var(--red); }
+.fx-stamp.epic { color: #6a1b9a; box-shadow: 6px 6px 0 #9c4dcc; }
 .fx-stamp.gold { color: var(--ink); background: var(--yellow); box-shadow: 6px 6px 0 var(--red); }
 .fx-stamp.bad { color: var(--white); background: var(--ketchup); box-shadow: 6px 6px 0 var(--ink); }
 @keyframes stamp {

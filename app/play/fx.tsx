@@ -10,7 +10,7 @@ export type Fx =
   | { kind: "coins"; from: Point; to: Point; n: number }
   | { kind: "flash"; tone: Tone }
   | { kind: "stars" };
-type Tone = "good" | "bad" | "gold";
+type Tone = "good" | "bad" | "gold" | "common" | "uncommon" | "rare" | "epic";
 
 const LIFE: Record<Fx["kind"], number> = { stamp: 1100, float: 900, coins: 900, flash: 350, stars: 1200 };
 

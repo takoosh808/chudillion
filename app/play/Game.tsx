@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { dayNumber, localDay } from "@/lib/today";
 import { byId } from "@/lib/menu";
-import { calMark, markText } from "@/lib/summary";
+import { calMark, markText, rarityOf } from "@/lib/summary";
 import { beep, useSound, type Sfx } from "./sound";
 import { OrderBuilder, type Placed } from "./OrderBuilder";
 import { AccountBar } from "../components/AccountBar";
@@ -158,7 +158,7 @@ function Run({ day, who }: { day: string; who: string }) {
     const name = o.treat ? byId.get(o.treat)?.name : null;
     addLine({ kind: "prompt", text: o.matched ?? "Time's up", cal: o.cal, treat: o.treat, golden, guesses: misses.length + (o.matched ? 1 : 0) });
     if (o.cal > 0) {
-      fx.add({ kind: "stamp", text: `${name}!`, tone: golden ? "gold" : "good" });
+      fx.add({ kind: "stamp", text: `${name}!`, tone: rarityOf(o.cal) });
       fx.add({ kind: "coins", from: centre(input.current), to: centre(trayEl.current), n: Math.max(1, Math.min(8, Math.round(o.cal / 25))) });
       if (golden) { fx.add({ kind: "stars" }); fx.add({ kind: "flash", tone: "gold" }); }
       sfx(golden ? "golden" : "good");
@@ -275,12 +275,15 @@ function Run({ day, who }: { day: string; who: string }) {
         >
           <label htmlFor="answer" className="sr-only">Your answer</label>
           <input
-            id="answer" ref={input} value={typed} onChange={(e) => setTyped(e.target.value)}
-            readOnly={!!outcome || !live} autoFocus maxLength={80}
+            id="answer" ref={input} value={typed} onChange={(e) => { if (live) setTyped(e.target.value); }}
+            // Never read-only, so the keyboard stays up between questions. Phones only open it from a tap, so
+            // focusing on load there would leave a focused box with no keyboard.
+            autoFocus={matchMedia("(pointer: fine)").matches} maxLength={80}
             autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false} enterKeyHint={outcome ? "next" : "go"}
             placeholder={outcome ? "" : q?.kind === "trivia" ? "One shot" : "Type a guess"}
           />
-          <button className="btn" disabled={busy || (!outcome && !live)}>{outcome ? "Next ▶" : "Go"}</button>
+          {/* preventDefault keeps focus (and the keyboard) in the box when the button is tapped. */}
+            <button className="btn" onPointerDown={(e) => e.preventDefault()} disabled={busy || (!outcome && !live)}>{outcome ? "Next ▶" : "Go"}</button>
         </form>
       </section>
     );
@@ -306,7 +309,7 @@ function Run({ day, who }: { day: string; who: string }) {
 function OutcomeView({ o }: { o: Outcome }) {
   if (o.kind === "prompt") {
     const treat = o.treat ? byId.get(o.treat) : null;
-    if (treat) return <p className="verdict good" role="status">{o.matched}: {treat.name}! +{treat.cal} cal</p>;
+    if (treat) return <p className={`verdict ${rarityOf(treat.cal)}`} role="status">{o.matched}: {treat.name}! +{treat.cal} cal</p>;
     return <p className="verdict bad" role="status">Time&apos;s up. No treat this round. The full answer list unlocks at the end.</p>;
   }
   if (o.pass) return <p className="verdict good" role="status">Correct! +${o.amount} for the shop.</p>;
