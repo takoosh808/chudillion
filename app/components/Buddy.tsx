@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import { titleFor, type Buddy } from "@/lib/buddy";
 import { COSMETICS } from "@/lib/cosmetics";
 import { byId } from "@/lib/menu";
-import { PAL, SIZE, drawBuddy, type Cell, type Outfit } from "@/lib/buddy-art";
+import { GENDERS, PAL, SIZE, SKINS, drawBuddy, type Cell, type Outfit } from "@/lib/buddy-art";
 import { eatPlan } from "@/lib/eating";
 import { Counter } from "../play/fx";
 import { beep, useSound } from "../play/sound";
@@ -12,8 +12,8 @@ import { setMe, useMe } from "./account";
 
 export function BuddySprite({ weight, chomp = false, size = 128, outfit }: { weight: number; chomp?: boolean; size?: number; outfit?: Outfit }) {
   const { stage, name } = titleFor(weight);
-  const { hat, shirt } = outfit ?? {};
-  const cells = useMemo(() => drawBuddy(stage, chomp, { hat, shirt }), [stage, chomp, hat, shirt]);
+  const { hat, shirt, gender, skin } = outfit ?? {};
+  const cells = useMemo(() => drawBuddy(stage, chomp, { hat, shirt, gender, skin }), [stage, chomp, hat, shirt, gender, skin]);
   const rect = (c: Cell) => <rect key={`${c.x},${c.y}`} x={c.x} y={c.y} width={1} height={1} fill={PAL[c.c]} />;
   return (
     <svg className="buddy-sprite" width={size} height={size} viewBox={`0 0 ${SIZE} ${SIZE}`} shapeRendering="crispEdges" role="img" aria-label={`Your Buddy, a ${name}`}>
@@ -48,23 +48,50 @@ export function BuddyCard() {
   );
 }
 
+// Save a change to what the Buddy wears or how it looks.
+function useWear() {
+  const { me } = useMe();
+  return async (change: Partial<Record<"hat" | "shirt" | "gender" | "skin", string | null>>) => {
+    const res = await fetch("/api/buddy", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(change) });
+    if (res.ok && me) setMe({ ...me, buddy: (await res.json()).buddy });
+  };
+}
+
+// Gender and skin colour, free to change any time.
+export function Look({ b }: { b: Buddy }) {
+  const wear = useWear();
+  return (
+    <div className="wardrobe">
+      <div className="wardrobe-row" role="group" aria-label="Gender">
+        {GENDERS.map((g) => (
+          <button type="button" key={g} className="chip" aria-pressed={(b.gender ?? "boy") === g} onClick={() => wear({ gender: g })}>{g === "boy" ? "Boy" : "Girl"}</button>
+        ))}
+      </div>
+      <div className="wardrobe-row" role="group" aria-label="Skin colour">
+        {Object.entries(SKINS).map(([id, s]) => (
+          <button type="button" key={id} className="chip" aria-label={s.name} aria-pressed={(b.skin ?? "light") === id} onClick={() => wear({ skin: id })}>
+            <span className="swatch" style={{ background: PAL[s.skin] }} />
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 // Switch between the cosmetics you own. Nothing owned, nothing shown.
 export function Wardrobe({ b }: { b: Buddy }) {
   const { me } = useMe();
+  const wear = useWear();
   const mine = COSMETICS.filter((c) => b.owned?.includes(c.id));
   if (!me || mine.length === 0) return null;
-  const wear = async (kind: "hat" | "shirt", id: string | null) => {
-    const res = await fetch("/api/buddy", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ [kind]: id }) });
-    if (res.ok) setMe({ ...me, buddy: (await res.json()).buddy });
-  };
   return (
     <div className="wardrobe">
       <h3>Wardrobe</h3>
       {(["hat", "shirt"] as const).map((kind) => (
         <div key={kind} className="wardrobe-row" role="group" aria-label={kind === "hat" ? "Hats" : "Shirts"}>
-          <button type="button" className="chip" aria-pressed={!b[kind]} onClick={() => wear(kind, null)}>{kind === "hat" ? "Rank hat" : "Red tee"}</button>
+          <button type="button" className="chip" aria-pressed={!b[kind]} onClick={() => wear({ [kind]: null })}>{kind === "hat" ? "Rank hat" : "Red tee"}</button>
           {mine.filter((c) => c.kind === kind).map((c) => (
-            <button type="button" key={c.id} className="chip" aria-pressed={b[kind] === c.id} onClick={() => wear(kind, c.id)}>{c.name}</button>
+            <button type="button" key={c.id} className="chip" aria-pressed={b[kind] === c.id} onClick={() => wear({ [kind]: c.id })}>{c.name}</button>
           ))}
         </div>
       ))}
@@ -151,6 +178,7 @@ export function FeedBuddy({ day, ids, weightBefore }: { day: string; ids: string
       </button>
       {shown && !playing && <p className="hint">Fed for today. Come back tomorrow with a new order.</p>}
       <Scale weight={weight} />
+      <Look b={b} />
       <Wardrobe b={b} />
     </section>
   );

@@ -1,6 +1,6 @@
 // The Buddy: a character the player feeds their Order to. It only ever gets bigger.
-// `owned` and the worn `hat`/`shirt` are cosmetic ids from lib/cosmetics.ts.
-export type Buddy = { weight: number; fed: string[]; owned?: string[]; hat?: string; shirt?: string };
+// `owned` and the worn `hat`/`shirt` are cosmetic ids from lib/cosmetics.ts; `gender` and `skin` are free choices (lib/buddy-art.ts).
+export type Buddy = { weight: number; fed: string[]; owned?: string[]; hat?: string; shirt?: string; gender?: "boy" | "girl"; skin?: string };
 
 export const START_WEIGHT = 80;
 const CAL_PER_LB = 100; // wildly unscientific on purpose, so one feast shows

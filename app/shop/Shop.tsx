@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { cosmeticById } from "@/lib/cosmetics";
-import { BuddySprite, Wardrobe } from "../components/Buddy";
+import { BuddySprite, Look, Wardrobe } from "../components/Buddy";
 import { CosmeticPicker } from "../components/CosmeticPicker";
 import { refreshMe, setMe, useMe } from "../components/account";
 import { LoadingScreen } from "../play/fx";
@@ -20,7 +20,7 @@ export function Shop() {
   const total = picked.reduce((sum, id) => sum + (cosmeticById.get(id)?.price ?? 0), 0);
   const left = me.cash - total;
   // Try-on: the last hat and last shirt picked replace what is worn.
-  const tryOn = { hat: me.buddy.hat, shirt: me.buddy.shirt };
+  const tryOn = { ...me.buddy };
   for (const id of picked) { const c = cosmeticById.get(id); if (c) tryOn[c.kind] = id; }
 
   const buy = async () => {
@@ -43,6 +43,7 @@ export function Shop() {
     <section className="panel screen-in" aria-label="Shop">
       <h2 className="display">Shop</h2>
       <div className="shop-buddy"><BuddySprite weight={me.buddy.weight} size={128} outfit={tryOn} /></div>
+      <Look b={me.buddy} />
       <p>You have ${left} to spend{picked.length ? ` (${picked.length} picked)` : ""}. Pick things to try them on.</p>
       <div className="menu-group">
         <h3>For your Buddy</h3>
