@@ -53,7 +53,7 @@ const COSMETIC_HATS: Record<string, string[]> = {
 
 export type Outfit = { hat?: string; shirt?: string };
 
-export function drawBuddy(stage: number, chomp: boolean, outfit: Outfit = {}): Cell[] {
+export function drawBuddy(stage: number, chomp: boolean, outfit: Outfit = {}, arms = true): Cell[] {
   const cells = new Map<string, Cell>();
   const put = (x: number, y: number, c: string, eye = false) => cells.set(`${x},${y}`, { x, y, c, eye });
   const bone = stage === 0, chud = stage === 7;
@@ -84,7 +84,7 @@ export function drawBuddy(stage: number, chomp: boolean, outfit: Outfit = {}): C
     l = 16 - w / 2; r = 15 + w / 2;
     for (let x = l; x <= r; x++) put(x, y, bone ? (y % 2 ? "O" : "W") : y >= 25 ? "U" : y === 20 ? "Y" : shirt);
     if (bone) { put(15, y, "W"); put(16, y, "W"); }
-    if (y >= 20 && y <= 22) { put(l - 1, y, skin); put(r + 1, y, skin); } // little arms
+    if (arms && y >= 20 && y <= 22) { put(l - 1, y, skin); put(r + 1, y, skin); } // little arms
   }
   // Legs and shoes. The stance widens with the body.
   const off = Math.min(6, 2 + stage), lx = 15 - off, rx = 16 + off;
