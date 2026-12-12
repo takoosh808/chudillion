@@ -86,7 +86,7 @@ export function OrderBuilder({ day, bank, onPlaced }: { day: string; bank: numbe
         </div>
       ))}
 
-      <p className="hint">Your name on the Wall: {me?.username}</p>
+      <p className="hint">{me?.guest ? "Guest orders stay off the Wall. To post this one, make an account above before you place it." : `Your name on the Wall: ${me?.username}`}</p>
       {error && <p className="error" role="alert">{error}</p>}
       <button className="btn big" disabled={busy}>{busy ? "Placing…" : "Place order"}</button>
     </form>

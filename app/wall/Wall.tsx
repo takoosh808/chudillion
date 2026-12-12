@@ -5,6 +5,9 @@ import type { RunSummary } from "@/lib/summary";
 import { localDay } from "@/lib/today";
 import { Field, keyOf } from "./Field";
 import { Stats } from "./Stats";
+import { Leaderboard } from "./Leaderboard";
+import { useMe } from "../components/account";
+import { LoadingScreen } from "../play/fx";
 import s from "./wall.module.css";
 
 export type WallOrder = { nickname: string; items: string[]; total: number; created_at: string; run: RunSummary | null };
@@ -17,7 +20,14 @@ const subscribeRM = (cb: () => void) => {
   return () => m.removeEventListener("change", cb);
 };
 
+// Accounts get the Wall of orders; guests aren't on it, so they get the leaderboard.
 export function Wall() {
+  const { me, ready } = useMe();
+  if (!ready) return <LoadingScreen label="Loading the Wall" />;
+  return me?.guest ? <Leaderboard /> : <Bubbles />;
+}
+
+function Bubbles() {
   const [data, setData] = useState<WallData | null>(null);
   const [failed, setFailed] = useState(false);
   // Bubbles only render after the fetch, so reading storage at mount can't cause a hydration mismatch.

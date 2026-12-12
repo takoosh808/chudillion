@@ -143,6 +143,9 @@ svg { image-rendering: pixelated; flex-shrink: 0; }
 .rules { text-align: left; display: grid; gap: 8px; list-style: none; padding: 0; }
 .rules li { display: grid; grid-template-columns: 32px 1fr; align-items: start; }
 .rules .price { color: var(--yellow); }
+.scores { display: grid; gap: 8px; list-style: none; padding: 0; text-align: left; }
+.scores li { display: grid; grid-template-columns: 32px 1fr auto; gap: 8px; }
+.scores .price { color: var(--yellow); }
 .press-start { animation: blink 1s steps(1) infinite; }
 @keyframes blink { 50% { opacity: .35; } }
 .title-actions { display: grid; gap: 12px; }

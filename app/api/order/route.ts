@@ -11,7 +11,7 @@ import { summarize } from "@/lib/summary";
 
 const json = (body: unknown, status = 200) => Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 
-// POST /api/order: spend cash (today's Trivia winnings plus the saved wallet), post the Order to the Wall,
+// POST /api/order: spend cash (today's Trivia winnings plus the saved wallet), post an account's Order to the Wall,
 // feed the Buddy, and settle the Day, all once.
 export async function POST(request: Request) {
   const unsafe = rejectUnsafe(request);
@@ -43,7 +43,8 @@ export async function POST(request: Request) {
 
   try {
     // Run stats come from the signed log, so the Wall can't be fed made-up scores. Safe to retry: one Order per player per Day.
-    await postOrder({ day: s.run.day, device_id: player.id, nickname, items, total: player.tester ? Math.min(food, 70) : food, run: summarize(s.run.log, s.run.bank) });
+    // Guests stay off the Wall: a private window can replay a Day, and only accounts are held to one.
+    if (!player.guest) await postOrder({ day: s.run.day, device_id: player.id, nickname, items, total: player.tester ? Math.min(food, 70) : food, run: summarize(s.run.log, s.run.bank) });
     const settled = player.guest
       ? await saveGuest({ id: player.id, cash, buddy, lastDay: s.run.day })
       : await settleDay(player.id, s.run.day, cash, buddy, player.savedCash);

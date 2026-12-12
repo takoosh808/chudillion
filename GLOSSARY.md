@@ -37,7 +37,7 @@ Optional username and password. With one, the Wallet, the Buddy and its Cosmetic
 _Avoid_: profile, user.
 
 **Guest**
-A player who is not signed in. The Wallet, Buddy and Cosmetics live in that browser only, so another browser starts over. Making an Account keeps the progress.
+A player who is not signed in. The Wallet, Buddy and Cosmetics live in that browser only, so another browser starts over. Making an Account keeps the progress. A Guest's Order never goes on the Wall.
 
 **Cash**
 Money from Trivia Questions, up to $15 a Day. It goes into the Wallet.
@@ -60,7 +60,10 @@ A hat or shirt for the Buddy, bought in the Shop. Owned Cosmetics are kept on th
 Every accepted answer for the Day's Rarity Prompts, with Tiers. Shown only once the player's Run is over.
 
 **Wall**
-The shared board of today's Orders, each shown as a bubble named after the player's username (Guests get a Guest name) and sized by the day's total calories.
+The shared board of today's Orders, each shown as a bubble named after the player's username and sized by the day's total calories.
+
+**Leaderboard**
+What a Guest sees in place of the Wall: today's ten highest scores among Accounts, a score being the calories of the Treats earned.
 
 **Buddy**
 The player's character. Each Day the player may feed their Order (Treats plus bought food) to the Buddy, which gains weight from the food's calories and never loses it. Its Title rises with its weight, from Skeleton to Absolute Unit (Chud sits on the heavy end).

@@ -7,6 +7,7 @@ import { calMark, markText } from "@/lib/summary";
 import { beep, useSound, type Sfx } from "./sound";
 import { OrderBuilder, type Placed } from "./OrderBuilder";
 import { AccountBar } from "../components/AccountBar";
+import { Beat } from "../components/Beat";
 import { refreshMe, useMe } from "../components/account";
 import { FeedBuddy } from "../components/Buddy";
 import { Receipt, type Line } from "./Receipt";
@@ -246,7 +247,7 @@ function Run({ day, who }: { day: string; who: string }) {
 
   let stage: React.ReactNode;
   if (phase === "order") {
-    stage = <OrderBuilder day={day} bank={view.bank} onPlaced={(p) => { save(`fl-order-${day}-${who}`, p); setPlaced(p); sfx("kaching"); fetchRun(day, true).then((v) => (typeof v === "string" ? fail(v) : adopt(v)), fail); }} />;
+    stage = <><AccountBar /><OrderBuilder day={day} bank={view.bank} onPlaced={(p) => { save(`fl-order-${day}-${who}`, p); setPlaced(p); sfx("kaching"); fetchRun(day, true).then((v) => (typeof v === "string" ? fail(v) : adopt(v)), fail); }} /></>;
   } else if (phase === "done") {
     return <Done day={day} lines={lines} bank={view.bank} placed={placed} />;
   } else {
@@ -318,6 +319,7 @@ function OutcomeView({ o }: { o: Outcome }) {
 
 function Done({ day, lines, bank, placed }: { day: string; lines: Line[]; bank: number; placed: Placed | null }) {
   const [shared, setShared] = useState("");
+  const { me } = useMe();
   const share = async () => {
     const text = shareText(day, lines, bank);
     try {
@@ -329,12 +331,13 @@ function Done({ day, lines, bank, placed }: { day: string; lines: Line[]; bank: 
     <div className="done screen-in">
       <h1 className="display done-title">Order up!</h1>
       <Receipt day={day} lines={lines} placed={placed} printing />
+      <Beat day={day} score={lines.reduce((sum, l) => sum + (l.kind === "prompt" ? l.cal : 0), 0)} ranked={!me?.guest} />
       {placed && <FeedBuddy day={day} ids={placed.ids} weightBefore={placed.weightBefore} />}
       <button className="btn big" onClick={share}>Share my receipt</button>
       <p className="wall-note" role="status">{shared}</p>
       <AccountBar />
       <AnswerKey day={day} />
-      <nav className="link-row"><Link className="btn secondary" href="/wall">See the Wall</Link><Link className="btn secondary" href="/shop">Shop</Link><Link href="/">Home</Link></nav>
+      <nav className="link-row"><Link className="btn secondary" href="/wall">{me?.guest ? "Leaderboard" : "See the Wall"}</Link><Link className="btn secondary" href="/shop">Shop</Link><Link href="/">Home</Link></nav>
     </div>
   );
 }

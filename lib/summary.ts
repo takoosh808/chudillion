@@ -31,3 +31,13 @@ export function summarize(log: Entry[], bank: number): RunSummary {
     checkoutsPassed: trivia.filter((e) => e.kind === "trivia" && e.pass).length,
   };
 }
+
+export const MAX_SCORE = 7 * 200; // a Golden answer on all seven Rarity Prompts
+export const MIN_PLAYERS = 30; // below this, a real percentage swings too much to mean anything
+
+// "You beat X% of players". Until the day has enough ranked players, X is the score as a share of the maximum.
+// `below` and `players` count ranked orders; `ranked` says the player's own order is one of them.
+export function percentBeaten(score: number, { below, players }: { below: number; players: number }, ranked: boolean) {
+  const others = players - (ranked ? 1 : 0);
+  return Math.min(100, Math.floor(others < MIN_PLAYERS ? (100 * score) / MAX_SCORE : (100 * below) / others));
+}
