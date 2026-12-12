@@ -1,7 +1,8 @@
 import { LOCK_MS, MAX_FAILS, PASSWORD_RULE, USERNAME_RULE, cleanUsername, hashPassword, validPassword, verifyPassword } from "@/lib/auth-core";
-import { isTester, logIn, logOut } from "@/lib/auth";
+import { dropGuest, isTester, logIn, logOut, readGuest } from "@/lib/auth";
 import { rejectUnsafe } from "@/lib/guard";
 import { createPlayer, findByUsername, publicPlayer, setFails } from "@/lib/players";
+import { readSession, writeSession } from "@/lib/session";
 
 const json = (body: unknown, status = 200) => Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 const me = (p: { username: string; cash: number; buddy: unknown }) => ({ username: p.username, cash: p.cash, buddy: p.buddy, tester: isTester(p.username) });
@@ -30,9 +31,14 @@ async function handle(request: Request) {
   if (body.action === "signup") {
     if (!username) return json({ error: "bad_username", message: `Username: ${USERNAME_RULE}.` }, 400);
     if (!validPassword(body.password)) return json({ error: "bad_password", message: `Password: ${PASSWORD_RULE}.` }, 400);
-    const made = await createPlayer(username, await hashPassword(body.password));
+    const guest = await readGuest();
+    const made = await createPlayer(username, await hashPassword(body.password), guest);
     if (made === "taken") return json({ error: "taken", message: "That username is taken." }, 409);
     await logIn(made.id);
+    // The guest is now this account: hand over today's run, and retire the cookie so it can't seed a second account.
+    const s = await readSession();
+    if (guest && s?.did === guest.id) await writeSession({ ...s, did: made.id });
+    await dropGuest();
     return json(me(made));
   }
 

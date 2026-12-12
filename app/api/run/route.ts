@@ -45,11 +45,10 @@ export async function GET(request: Request) {
   if (error) return error;
 
   const player = await currentPlayer();
-  if (!player) return json({ error: "login" }, 401);
   const now = Date.now();
   const saved = await readSession();
-  const existing = saved?.did === player.id ? saved : null; // a run belongs to the account that started it
-  // One paid Day per account: a cleared cookie can't start the Day over.
+  const existing = saved?.did === player.id ? saved : null; // a run belongs to whoever started it
+  // One paid Day per player: for accounts, a cleared cookie can't start the Day over.
   if (!(existing && existing.run.day === day) && player.lastDay && player.lastDay >= day!) return json({ error: "played" }, 409);
   let s: Session = existing && existing.run.day === day ? existing : { v: 3, did: player.id, step: 0, run: newRun(day!) };
   if (!peek && (s.run.phase === "prompt" || s.run.phase === "trivia")) {
@@ -76,7 +75,6 @@ export async function POST(request: Request) {
   const { content, error } = await load(body.day);
   if (error) return error;
   const player = await currentPlayer();
-  if (!player) return json({ error: "login" }, 401);
   const s = await readSession();
   const now = Date.now();
   if (!s || s.did !== player.id || s.run.day !== body.day) return json({ error: "no_run" }, 409);

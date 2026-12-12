@@ -1,4 +1,4 @@
-import { currentPlayer } from "@/lib/auth";
+import { currentPlayer, saveGuest } from "@/lib/auth";
 import { addCosmetics } from "@/lib/buddy";
 import { cosmeticById, priceCosmetics } from "@/lib/cosmetics";
 import { rejectUnsafe } from "@/lib/guard";
@@ -12,7 +12,6 @@ export async function POST(request: Request) {
   const unsafe = rejectUnsafe(request);
   if (unsafe) return unsafe;
   const player = await currentPlayer();
-  if (!player) return json({ error: "login" }, 401);
   const body = await request.json().catch(() => null);
   const ids: string[] = body?.cosmetics;
   const total = priceCosmetics(ids);
@@ -23,6 +22,7 @@ export async function POST(request: Request) {
   const buddy = addCosmetics(player.buddy, ids.map((id) => ({ id, kind: cosmeticById.get(id)!.kind })));
   // Testers spend pretend cash, so their real wallet stays as it was (see lib/auth.ts).
   const cash = player.tester ? player.savedCash : player.cash - total;
-  if (!(await spendCash(player.id, player.savedCash, cash, buddy))) return json({ error: "busy", message: "Your wallet changed. Try again." }, 409);
+  const spent = player.guest ? await saveGuest({ ...player, cash, buddy }) : await spendCash(player.id, player.savedCash, cash, buddy);
+  if (!spent) return json({ error: "busy", message: "Your wallet changed. Try again." }, 409);
   return json({ cash: player.tester ? player.cash - total : cash, buddy });
 }

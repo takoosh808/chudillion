@@ -2,9 +2,9 @@
 import { useEffect, useSyncExternalStore } from "react";
 import type { Buddy } from "@/lib/buddy";
 
-// Who is signed in, shared by every screen. The server is the source of truth for the wallet and Buddy;
+// Who is playing (account or guest), shared by every screen. The server is the source of truth for the wallet and Buddy;
 // this is just a cache of GET /api/me that screens update when a response hands them something newer.
-export type Me = { username: string; cash: number; buddy: Buddy; tester?: boolean };
+export type Me = { username: string; cash: number; buddy: Buddy; tester?: boolean; guest?: boolean };
 type State = { me: Me | null; ready: boolean };
 
 const WAITING: State = { me: null, ready: false };
@@ -29,5 +29,5 @@ export function useMe(): State {
 
 export async function logOut() {
   await fetch("/api/auth", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "logout" }) }).catch(() => {});
-  setMe(null);
+  await refreshMe(); // back to this browser's guest
 }

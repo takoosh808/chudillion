@@ -2,9 +2,9 @@
 import { useState } from "react";
 import { setMe } from "./account";
 
-// Sign in or create an account. The wallet and Buddy live on the account, so playing needs one.
+// Sign in or create an account. Optional: it saves the wallet and Buddy beyond this browser.
 export function AuthForm() {
-  const [mode, setMode] = useState<"login" | "signup">("login");
+  const [mode, setMode] = useState<"login" | "signup">("signup");
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
@@ -20,6 +20,14 @@ export function AuthForm() {
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) return setError(data.message ?? "Something went wrong. Try again.");
+      // The receipt kept in this browser follows the guest into the new account.
+      if (mode === "signup") try {
+        for (const key of Object.keys(localStorage)) {
+          if (!/^fl-(lines|order)-.*-guest$/.test(key)) continue;
+          localStorage.setItem(key.replace(/guest$/, data.username), localStorage.getItem(key)!);
+          localStorage.removeItem(key);
+        }
+      } catch {}
       setMe(data);
     } catch {
       setError("No connection. Try again.");
@@ -31,7 +39,7 @@ export function AuthForm() {
   return (
     <form className="panel screen-in" onSubmit={submit}>
       <h2 className="display">{mode === "login" ? "Sign in" : "New account"}</h2>
-      <p>{mode === "login" ? "Your cash and Buddy are waiting." : "Your cash and Buddy are saved to your account, so you can pick up on any device."}</p>
+      <p>{mode === "login" ? "Loads that account's cash and Buddy, not the guest progress in this browser." : "Your cash and Buddy are saved to your account, so you can pick up on any device."}</p>
       <label className="field">
         <span>Username</span>
         <input value={username} onChange={(e) => setUsername(e.target.value)} maxLength={16} required autoComplete="username" autoCapitalize="none" spellCheck={false} />

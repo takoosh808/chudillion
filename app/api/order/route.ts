@@ -2,7 +2,7 @@ import { advance } from "@/lib/run";
 import { byId, priceOrder } from "@/lib/menu";
 import { cosmeticById, priceCosmetics } from "@/lib/cosmetics";
 import { addCosmetics, feed } from "@/lib/buddy";
-import { currentPlayer } from "@/lib/auth";
+import { currentPlayer, saveGuest } from "@/lib/auth";
 import { rejectUnsafe } from "@/lib/guard";
 import { getPlayer, settleDay } from "@/lib/players";
 import { readSession, writeSession } from "@/lib/session";
@@ -17,7 +17,6 @@ export async function POST(request: Request) {
   const unsafe = rejectUnsafe(request);
   if (unsafe) return unsafe;
   const player = await currentPlayer();
-  if (!player) return json({ error: "login" }, 401);
   const body = await request.json().catch(() => null);
   const s = await readSession();
   if (!s || s.did !== player.id || !body || s.run.day !== body.day) return json({ error: "no_run" }, 409);
@@ -45,7 +44,10 @@ export async function POST(request: Request) {
   try {
     // Run stats come from the signed log, so the Wall can't be fed made-up scores. Safe to retry: one Order per player per Day.
     await postOrder({ day: s.run.day, device_id: player.id, nickname, items, total: player.tester ? Math.min(food, 70) : food, run: summarize(s.run.log, s.run.bank) });
-    if (!(await settleDay(player.id, s.run.day, cash, buddy, player.savedCash))) {
+    const settled = player.guest
+      ? await saveGuest({ id: player.id, cash, buddy, lastDay: s.run.day })
+      : await settleDay(player.id, s.run.day, cash, buddy, player.savedCash);
+    if (!settled) {
       const now = await getPlayer(player.id); // lost a race: either the Day is already paid, or the wallet moved under us
       return now?.lastDay && now.lastDay >= s.run.day ? json({ error: "played" }, 409) : json({ error: "busy", message: "Your wallet changed. Try placing the order again." }, 409);
     }

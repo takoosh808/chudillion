@@ -10,7 +10,7 @@ export type Credentials = Player & { salt: string; hash: string; fails: number; 
 
 const URL_ = process.env.SUPABASE_URL;
 const KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
-const NEW_BUDDY: Buddy = { weight: 80, fed: [] };
+export const NEW_BUDDY: Buddy = { weight: 80, fed: [] };
 
 // shortcut: dev-only in-memory accounts, lost on restart. Production refuses to run without Supabase.
 const memory = new Map<string, Credentials>();
@@ -30,15 +30,17 @@ const fromRow = (r: Row): Credentials => ({
 });
 export const publicPlayer = ({ id, username, cash, buddy, lastDay }: Credentials): Player => ({ id, username, cash, buddy, lastDay });
 
-export async function createPlayer(username: string, pw: { salt: string; hash: string }): Promise<Player | "taken"> {
+// `start` is the progress made as a guest, carried into the new account.
+export async function createPlayer(username: string, pw: { salt: string; hash: string }, start?: Player | null): Promise<Player | "taken"> {
   const key = username.toLowerCase();
+  const { cash, buddy, lastDay } = start ?? { cash: 0, buddy: NEW_BUDDY, lastDay: null };
   if (!configured()) {
     if ([...memory.values()].some((p) => p.username.toLowerCase() === key)) return "taken";
-    const p: Credentials = { id: randomUUID(), username, ...pw, cash: 0, buddy: NEW_BUDDY, lastDay: null, fails: 0, lockedUntil: 0 };
+    const p: Credentials = { id: randomUUID(), username, ...pw, cash, buddy, lastDay, fails: 0, lockedUntil: 0 };
     memory.set(p.id, p);
     return publicPlayer(p);
   }
-  const res = await rest("", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify({ username, username_key: key, ...pw }) });
+  const res = await rest("", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify({ username, username_key: key, ...pw, cash, buddy, last_day: lastDay }) });
   if (res.status === 409) return "taken"; // unique violation on username_key
   if (!res.ok) throw new Error(`createPlayer ${res.status}`);
   return publicPlayer(fromRow((await res.json())[0]));

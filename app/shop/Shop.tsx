@@ -2,10 +2,9 @@
 import Link from "next/link";
 import { useState } from "react";
 import { cosmeticById } from "@/lib/cosmetics";
-import { AuthForm } from "../components/AuthForm";
 import { BuddySprite, Wardrobe } from "../components/Buddy";
 import { CosmeticPicker } from "../components/CosmeticPicker";
-import { setMe, useMe } from "../components/account";
+import { refreshMe, setMe, useMe } from "../components/account";
 import { LoadingScreen } from "../play/fx";
 
 // Spend the saved wallet on hats and shirts, any time. Picked items show on the Buddy before you buy.
@@ -15,7 +14,7 @@ export function Shop() {
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
   if (!ready) return <LoadingScreen label="Opening the shop" />;
-  if (!me) return <AuthForm />;
+  if (!me) return <p className="panel" role="alert">The shop can&apos;t load right now. <button className="btn" onClick={refreshMe}>Try again</button></p>;
 
   const owned = me.buddy.owned ?? [];
   const total = picked.reduce((sum, id) => sum + (cosmeticById.get(id)?.price ?? 0), 0);

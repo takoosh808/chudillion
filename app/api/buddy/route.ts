@@ -1,4 +1,4 @@
-import { currentPlayer } from "@/lib/auth";
+import { currentPlayer, saveGuest } from "@/lib/auth";
 import { cosmeticById } from "@/lib/cosmetics";
 import { rejectUnsafe } from "@/lib/guard";
 import { setBuddy } from "@/lib/players";
@@ -11,7 +11,6 @@ export async function POST(request: Request) {
   const unsafe = rejectUnsafe(request);
   if (unsafe) return unsafe;
   const p = await currentPlayer();
-  if (!p) return json({ error: "login" }, 401);
   const body = await request.json().catch(() => null);
   if (!body) return json({ error: "bad_request" }, 400);
 
@@ -28,6 +27,6 @@ export async function POST(request: Request) {
     else if (typeof id === "string" && cosmeticById.get(id)?.kind === kind && buddy.owned?.includes(id)) buddy[kind] = id;
     else return json({ error: "not_owned" }, 400);
   }
-  await setBuddy(p.id, buddy);
+  await (p.guest ? saveGuest({ ...p, buddy }) : setBuddy(p.id, buddy));
   return json({ buddy });
 }

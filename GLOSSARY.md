@@ -33,15 +33,18 @@ A question with one factual answer, like "In what year did the first In-N-Out op
 _Avoid_: checkout question.
 
 **Account**
-A username and password. The Wallet, the Buddy and its Cosmetics live on the Account, so progress follows the player to any device. An Account can finish each Day once.
+Optional username and password. With one, the Wallet, the Buddy and its Cosmetics live on the Account, so progress follows the player to any device. An Account can finish each Day once.
 _Avoid_: profile, user.
+
+**Guest**
+A player who is not signed in. The Wallet, Buddy and Cosmetics live in that browser only, so another browser starts over. Making an Account keeps the progress.
 
 **Cash**
 Money from Trivia Questions, up to $15 a Day. It goes into the Wallet.
 _Avoid_: tray, bank, score.
 
 **Wallet**
-An Account's saved Cash. It carries over between Days; the player spends it in the Shop.
+A player's saved Cash. It carries over between Days; the player spends it in the Shop.
 _Avoid_: balance, savings.
 
 **Shop**
@@ -51,13 +54,13 @@ Where Cash is spent at the end of a Run, on food (menu items) or Cosmetics. What
 What a player shows on the Wall: the Treats earned plus any food bought. Cosmetics are not shown.
 
 **Cosmetic**
-A hat or shirt for the Buddy, bought in the Shop. Owned Cosmetics are kept on the player's device, and the Wardrobe switches between them.
+A hat or shirt for the Buddy, bought in the Shop. Owned Cosmetics are kept on the Account (or in the Guest's browser), and the Wardrobe switches between them.
 
 **Answer Key**
 Every accepted answer for the Day's Rarity Prompts, with Tiers. Shown only once the player's Run is over.
 
 **Wall**
-The shared board of today's Orders, each shown as a bubble named after the player's username and sized by the day's total calories.
+The shared board of today's Orders, each shown as a bubble named after the player's username (Guests get a Guest name) and sized by the day's total calories.
 
 **Buddy**
 The player's character. Each Day the player may feed their Order (Treats plus bought food) to the Buddy, which gains weight from the food's calories and never loses it. Its Title rises with its weight, from Skeleton to Absolute Unit (Chud sits on the heavy end).

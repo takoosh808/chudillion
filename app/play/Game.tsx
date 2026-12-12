@@ -6,8 +6,8 @@ import { byId } from "@/lib/menu";
 import { calMark, markText } from "@/lib/summary";
 import { beep, useSound, type Sfx } from "./sound";
 import { OrderBuilder, type Placed } from "./OrderBuilder";
-import { AuthForm } from "../components/AuthForm";
-import { logOut, setMe, useMe } from "../components/account";
+import { AccountBar } from "../components/AccountBar";
+import { refreshMe, useMe } from "../components/account";
 import { FeedBuddy } from "../components/Buddy";
 import { Receipt, type Line } from "./Receipt";
 import { AnswerKey } from "./AnswerKey";
@@ -24,10 +24,9 @@ const LIMIT_MS = 25_000;
 const INTRO_MS = 700;
 const TRIVIA_AFTER = [3, 5, 7];
 
-async function fetchRun(day: string, peek = false): Promise<View | "closed" | "login" | "played"> {
+async function fetchRun(day: string, peek = false): Promise<View | "closed" | "played"> {
   const res = await fetch(`/api/run?day=${day}${peek ? "&peek=1" : ""}`, { cache: "no-store" });
   if (res.status === 404) return "closed";
-  if (res.status === 401) return "login";
   if (res.status === 409) return "played";
   if (!res.ok) throw new Error(`run ${res.status}`);
   return res.json();
@@ -46,17 +45,18 @@ export function Game() {
   const day = useSyncExternalStore(noop, localDay, () => null);
   const { me, ready } = useMe();
   if (!day || !ready) return <LoadingScreen label="Heating the grill" />;
-  if (!me) return <AuthForm />;
-  return <Run key={`${day}-${me.username}`} day={day} />;
+  if (!me) return <Notice title="Connection lost"><button className="btn" onClick={refreshMe}>Try again</button></Notice>;
+  const who = me.guest ? "guest" : me.username;
+  return <Run key={`${day}-${who}`} day={day} who={who} />;
 }
 
-function Run({ day }: { day: string }) {
+function Run({ day, who }: { day: string; who: string }) {
   const [view, setView] = useState<View | null>(null);
   const [failure, setFailure] = useState<"closed" | "played" | "offline" | null>(null);
   const [outcome, setOutcome] = useState<Outcome | null>(null);
   const [intro, setIntro] = useState<{ big: string; small: string } | null>(null);
-  const [lines, setLines] = useState<Line[]>(() => load(`fl-lines-${day}`, []));
-  const [placed, setPlaced] = useState<Placed | null>(() => load(`fl-order-${day}`, null));
+  const [lines, setLines] = useState<Line[]>(() => load(`fl-lines-${day}-${who}`, []));
+  const [placed, setPlaced] = useState<Placed | null>(() => load(`fl-order-${day}-${who}`, null));
   const [typed, setTyped] = useState("");
   const [misses, setMisses] = useState<string[]>([]);
   const [busy, setBusy] = useState(false);
@@ -84,9 +84,8 @@ function Run({ day }: { day: string }) {
     }
   }, []);
 
-  // Every fetchRun outcome that isn't a View ends up here: "login" sends the player back to the sign-in screen.
+  // Every fetchRun outcome that isn't a View ends up here.
   const fail = useCallback((e: unknown) => {
-    if (e === "login") return setMe(null);
     setFailure(e === "closed" || e === "played" ? e : "offline");
   }, []);
 
@@ -114,7 +113,6 @@ function Run({ day }: { day: string }) {
         body: JSON.stringify({ day, step: view.step, action, value }),
       });
       const data = await res.json();
-      if (res.status === 401) { setMe(null); return null; }
       if (res.status === 409 && data.state) { adopt(data.state); return null; } // another tab moved on
       if (!res.ok) throw new Error();
       adopt(data.state);
@@ -128,7 +126,7 @@ function Run({ day }: { day: string }) {
   }, [view, day, adopt]);
 
   const addLine = useCallback((line: Line) =>
-    setLines((prev) => { const next = [...prev, line]; save(`fl-lines-${day}`, next); return next; }), [day]);
+    setLines((prev) => { const next = [...prev, line]; save(`fl-lines-${day}-${who}`, next); return next; }), [day, who]);
 
   const bump = () => setShake((n) => n + 1);
 
@@ -248,7 +246,7 @@ function Run({ day }: { day: string }) {
 
   let stage: React.ReactNode;
   if (phase === "order") {
-    stage = <OrderBuilder day={day} bank={view.bank} onPlaced={(p) => { save(`fl-order-${day}`, p); setPlaced(p); sfx("kaching"); fetchRun(day, true).then((v) => (typeof v === "string" ? fail(v) : adopt(v)), fail); }} />;
+    stage = <OrderBuilder day={day} bank={view.bank} onPlaced={(p) => { save(`fl-order-${day}-${who}`, p); setPlaced(p); sfx("kaching"); fetchRun(day, true).then((v) => (typeof v === "string" ? fail(v) : adopt(v)), fail); }} />;
   } else if (phase === "done") {
     return <Done day={day} lines={lines} bank={view.bank} placed={placed} />;
   } else {
@@ -334,8 +332,9 @@ function Done({ day, lines, bank, placed }: { day: string; lines: Line[]; bank: 
       {placed && <FeedBuddy day={day} ids={placed.ids} weightBefore={placed.weightBefore} />}
       <button className="btn big" onClick={share}>Share my receipt</button>
       <p className="wall-note" role="status">{shared}</p>
+      <AccountBar />
       <AnswerKey day={day} />
-      <nav className="link-row"><Link className="btn secondary" href="/wall">See the Wall</Link><Link className="btn secondary" href="/shop">Shop</Link><Link href="/">Home</Link><button className="link-btn" onClick={logOut}>Log out</button></nav>
+      <nav className="link-row"><Link className="btn secondary" href="/wall">See the Wall</Link><Link className="btn secondary" href="/shop">Shop</Link><Link href="/">Home</Link></nav>
     </div>
   );
 }

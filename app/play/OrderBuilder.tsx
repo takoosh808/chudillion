@@ -35,7 +35,7 @@ export function OrderBuilder({ day, bank, onPlaced }: { day: string; bank: numbe
       const data = await res.json().catch(() => ({}));
       if (res.status === 503) return setError("The Wall is busy right now. Your order is still here, so try placing it again.");
       if (!res.ok) return setError(data.message ?? "That order couldn't be placed. Check it and try again.");
-      setMe({ username: me?.username ?? "", cash: data.cash, buddy: data.buddy });
+      setMe({ ...me!, cash: data.cash, buddy: data.buddy });
       const all: string[] = data.items; // the treats earned plus what was bought
       onPlaced({
         nickname: data.nickname, ids: all, total: data.total, change: data.cash, dressed: dress, weightBefore: data.weightBefore,
